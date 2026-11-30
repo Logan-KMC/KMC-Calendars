@@ -88,6 +88,9 @@ Memory does not carry between people or computers, so track anything dated here.
 
 - **Summit Watch Party banner (added Nov 23, 2026): REMOVE after Wed Dec 2, 2026.** All 11 student calendars show a purple/pink "SUMMIT WATCH PARTY - DECEMBER 1 & 2!" banner (`cwk-sum` / `kmcal-sum`) right below the Thanksgiving banner (9:00 AM PST, Zoom register link `...register/r1s_7qOUSDaJsL3aB1WD6w`). On the two Marketing Boss pages it was removed Nov 30, 2026 at the user's request (the other 9 calendars still show it). No calls were added or changed. After Dec 2 tell the user it is ready to remove.
 
+
+- **Marketing BOSS: no Monday Advanced Office Hours (Nov 30, 2026).** Warren's Monday 3-5 pm PT Advanced Office Hours was removed from Week 4 on both Marketing BOSS pages, and the user said it stays off all future Mondays. When adding new weeks, do NOT include it on Mondays (Beginner Office Hours Monday and Advanced on Wed/Thu are unchanged). The past Week 3 (Nov 23) Monday card was left as is.
+
 ## Creating a new calendar
 
 Copy the simplest similar file (`boss-support-calendar.html` is a good template), then change the `<title>`, the `<h1>`, and the calls. Use a descriptive filename like `<name>-support-calendar.html`. After it is pushed, the page is live at the URL pattern above. Give the user the embed snippet for GHL, and add the file to the table in this document.
