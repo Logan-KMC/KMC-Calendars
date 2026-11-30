@@ -86,7 +86,7 @@ Memory does not carry between people or computers, so track anything dated here.
 
 - **Thanksgiving week 2026: REMOVED on Nov 30, 2026 from Success Plan, Mastery, Elite, CAB, Boss, AI Mastermind and KMO (banner reverted, Wed-Fri calls restored); the Wed BOSS training link on Boss + AI Mastermind was updated to `…register/eG2Y5JwWSRytxmp54sIL1g`. On the two Marketing Boss pages the banner was removed and only the Week 3 (Nov 23-27) 'No Classes Thanksgiving' cards and note remain, since that week is past. Still carrying the Thanksgiving banner and trimmed Wed-Fri (not requested yet): AI For Agents and BOSS Training and Support. Ask the user.**
 
-- **Summit Watch Party banner (added Nov 23, 2026): REMOVE after Wed Dec 2, 2026.** All 11 student calendars show a purple/pink "SUMMIT WATCH PARTY - DECEMBER 1 & 2!" banner (`cwk-sum` / `kmcal-sum`) right below the Thanksgiving banner (9:00 AM PST, Zoom register link `...register/r1s_7qOUSDaJsL3aB1WD6w`). On the two Marketing Boss pages it is in both the Week 3 and Week 4 tabs. No calls were added or changed. After Dec 2 tell the user it is ready to remove.
+- **Summit Watch Party banner (added Nov 23, 2026): REMOVE after Wed Dec 2, 2026.** All 11 student calendars show a purple/pink "SUMMIT WATCH PARTY - DECEMBER 1 & 2!" banner (`cwk-sum` / `kmcal-sum`) right below the Thanksgiving banner (9:00 AM PST, Zoom register link `...register/r1s_7qOUSDaJsL3aB1WD6w`). On the two Marketing Boss pages it was removed Nov 30, 2026 at the user's request (the other 9 calendars still show it). No calls were added or changed. After Dec 2 tell the user it is ready to remove.
 
 ## Creating a new calendar
 
