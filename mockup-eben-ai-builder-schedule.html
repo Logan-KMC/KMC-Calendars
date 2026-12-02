@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOCKUP - Eben A.I. Builder Schedule</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --h: 56px; }
+  * { box-sizing: border-box; }
+  body { font-family: 'Poppins', Arial, sans-serif; background: #f4f5f9; color: #1c2340; margin: 0; padding: 16px; }
+  .wrap { max-width: 1100px; margin: 0 auto; }
+  .mock { background: #fff3cd; border: 2px dashed #d4a000; border-radius: 10px; padding: 10px 14px; font-size: 13px; margin-bottom: 14px; }
+  h1 { font-size: 24px; margin: 6px 0 2px; }
+  h2 { font-size: 17px; margin: 26px 0 10px; }
+  .sub { color: #5b6485; font-size: 13px; margin-bottom: 8px; }
+  .welcome { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+  .wcard { border-radius: 12px; padding: 12px; color: #fff; font-size: 13px; }
+  .wcard b { display: block; font-size: 15px; margin-bottom: 2px; }
+  .wcard .d { font-weight: 700; font-size: 12px; opacity: .9; text-transform: uppercase; letter-spacing: .4px; }
+  .krista { background: #e0457b; border: 2px solid #1c2340; }
+  .orient { background: #7a3fd1; } .boot { background: #e0457b; }
+  .grid { display: grid; grid-template-columns: 62px repeat(4, 1fr); background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+  .hd { background: #1c2340; color: #fff; text-align: center; font-weight: 700; padding: 10px 4px; font-size: 14px; }
+  .times div { height: var(--h); font-size: 11px; color: #5b6485; text-align: right; padding: 2px 6px 0 0; border-top: 1px solid #e6e8f1; }
+  .col { position: relative; height: calc(var(--h) * 10); border-left: 1px solid #e6e8f1;
+         background: repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--h) - 1px), #e6e8f1 calc(var(--h) - 1px), #e6e8f1 var(--h)); }
+  .ev { position: absolute; border-radius: 8px; padding: 5px 7px; font-size: 11.5px; line-height: 1.25; color: #fff; overflow: hidden; border: 1px solid rgba(255,255,255,.6); }
+  .ev b { display: block; font-size: 12px; }
+  .ev span { opacity: .92; }
+  .half { width: calc(50% - 4px); }
+  .eb { background: #1f4fd8; } .wa { background: #12906a; } .ma { background: #d9822b; } .to { background: #7a3fd1; } .lm { background: #c0392b; } .kr { background: #e0457b; }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; margin: 10px 0 0; }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+  .notes { background: #fff; border-radius: 12px; padding: 4px 18px 12px; font-size: 13px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+  .notes li { margin: 7px 0; }
+  .teach { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+  .t { background: #fff; border-radius: 12px; padding: 12px 14px; font-size: 12.5px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+  .t b { font-size: 14px; display: block; } .t ul { margin: 6px 0 0; padding-left: 18px; }
+  @media (max-width: 700px) { .ev { font-size: 10px; padding: 3px; } .ev b { font-size: 10.5px; } .grid { grid-template-columns: 44px repeat(3, 1fr); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mock"><b>MOCKUP ONLY.</b> Built from Evan's email so the team can see it visually. Not a live calendar, not linked, not pushed. All times are shown as Pacific (Eastern in parentheses).</div>
+
+  <h1>Eben's New A.I. Group: Proposed Teaching Schedule</h1>
+  <div class="sub">Everything in Evan's email with a date or time, laid out visually.</div>
+
+  <h2>Welcome Classes (one-time dates)</h2>
+  <div class="welcome">
+    <div class="wcard orient"><span class="d">Tue, Nov 10</span><b>Welcome &amp; Orientation with Eben</b>9:00 AM PT (Noon ET)</div>
+    <div class="wcard orient"><span class="d">Fri, Nov 13</span><b>Welcome &amp; Orientation with Eben</b>Time to be confirmed</div>
+    <div class="wcard boot"><span class="d">Nov 18 - 19</span><b>2-Day A.I. Builder Bootcamp with Eben</b>All day, both days (email says "Thursday-Friday")</div>
+  </div>
+
+  <h2>Regular Weekly Class Schedule (Mon - Thu)</h2>
+  <div class="grid">
+    <div class="hd"></div><div class="hd">MONDAY</div><div class="hd">TUESDAY</div><div class="hd">WEDNESDAY</div><div class="hd">THURSDAY</div>
+    <div class="times">
+      <div>8 AM</div><div>9 AM</div><div>10 AM</div><div>11 AM</div><div>12 PM</div>
+      <div>1 PM</div><div>2 PM</div><div>3 PM</div><div>4 PM</div><div>5 PM</div>
+    </div>
+
+    <!-- Monday: top = (hour-8)*56px -->
+    <div class="col">
+      <div class="ev ma half" style="top:0;left:2px;height:56px"><b>Creative Video &amp; Content With A.I.</b><span>Manny Garavito<br>8 AM PT / 11 ET</span></div>
+      <div class="ev to half" style="top:0;right:2px;height:56px"><b>Professional Branding With A.I.</b><span>Tom Gilmartin<br>8 AM PT / 11 ET</span></div>
+      <div class="ev wa" style="top:56px;left:2px;right:2px;height:112px"><b>Funnels, Ads, Sales, Marketing</b><span>Warren McKee &middot; 120 min<br>9 AM PT / Noon ET</span></div>
+      <div class="ev wa" style="top:224px;left:2px;right:2px;height:112px"><b>Beginner Office Hours</b><span>Warren McKee &middot; 120 min<br>Noon PT / 3 ET</span></div>
+      <div class="ev wa" style="top:392px;left:2px;right:2px;height:112px"><b>Advanced Office Hours</b><span>Warren McKee &middot; 120 min<br>3 PM PT / 6 ET</span></div>
+    </div>
+
+    <!-- Tuesday -->
+    <div class="col">
+      <div class="ev eb" style="top:0;left:2px;right:2px;height:112px"><b>Eben Teaches Marketing &amp; A.I.</b><span>60 min class + 60 min Gym<br>8 AM PT / 11 ET</span></div>
+      <div class="ev lm half" style="top:280px;left:2px;height:56px"><b>One to Many Marketing Training</b><span>Logan &amp; Amanda<br>1 PM PT / 4 ET</span></div>
+      <div class="ev kr half" style="top:280px;right:2px;height:56px"><b>BOSS Office Hours &amp; Support</b><span>1-2 PM PT (Wk 1: 3-hr install help)</span></div>
+    </div>
+
+    <!-- Wednesday -->
+    <div class="col">
+      <div class="ev wa" style="top:0;left:2px;right:2px;height:112px"><b>Funnels, Ads, Sales, Marketing</b><span>Warren McKee &middot; 120 min<br>8 AM PT / 11 ET</span></div>
+      <div class="ev wa half" style="top:168px;left:2px;height:112px"><b>Advanced Office Hours</b><span>Warren McKee &middot; 120 min<br>11 AM PT / 2 ET</span></div>
+      <div class="ev lm half" style="top:224px;right:2px;height:56px"><b>One to Many Marketing Training</b><span>12 PM PT / 3 ET</span></div>
+      <div class="ev wa" style="top:336px;left:2px;right:2px;height:112px"><b>Beginner Office Hours</b><span>Warren McKee &middot; 120 min<br>2 PM PT / 5 ET</span></div>
+    </div>
+
+    <!-- Thursday -->
+    <div class="col">
+      <div class="ev kr" style="top:56px;left:2px;right:2px;height:56px"><b>BOSS Training</b><span>Krista<br>9 AM PT / 12 ET</span></div>
+      <div class="ev lm" style="top:280px;left:2px;right:2px;height:56px"><b>One to Many Marketing Training</b><span>Logan &amp; Amanda<br>1 PM PT / 4 ET</span></div>
+    </div>
+  </div>
+  <div class="legend">
+    <span><i style="background:#1f4fd8"></i>Eben</span>
+    <span><i style="background:#12906a"></i>Warren McKee</span>
+    <span><i style="background:#d9822b"></i>Manny Garavito</span>
+    <span><i style="background:#7a3fd1"></i>Tom Gilmartin</span>
+    <span><i style="background:#c0392b"></i>Logan &amp; Amanda</span>
+    <span><i style="background:#e0457b"></i>BOSS / Krista</span>
+  </div>
+  <div class="sub" style="margin-top:6px">Monday 8 AM classes had no length in the email; shown as 60 min as a placeholder. Friday has no regular classes. Logan &amp; Amanda's Tue/Thu 1 PM calls were added by you (not in Evan's email); length not given, shown as 60 min.</div>
+
+  <h2>What each coach teaches (from the email)</h2>
+  <div class="teach">
+    <div class="t"><b>Tom Gilmartin: Professional Branding With A.I.</b><ul><li>World Class Branding &amp; Marketing</li><li>Professional Presentations &amp; Skills</li><li>Building A Unique Personal Brand</li></ul></div>
+    <div class="t"><b>Manny Garavito: Creative Videos &amp; Content With A.I.</b><ul><li>Making Beautiful &amp; Compelling Videos</li><li>Vibe Coding &amp; Automations</li><li>Accelerated Social Media Content</li></ul></div>
+    <div class="t"><b>Warren: Office Hours, Marketing, Funnels &amp; Ads With A.I.</b><ul><li>Marketing Funnels</li><li>Ad Designs</li><li>Sales Presentations</li><li>Coaching &amp; Support Office Hours Mon &amp; Wed</li></ul></div>
+    <div class="t"><b>Eben: Advanced Marketing With A.I.</b><ul><li>Webinar Design</li><li>Social Media Content</li><li>Funnels &amp; Ads</li><li>Offers &amp; Package Design</li><li>Affluent Client Network Building</li><li>Marketing Psychology</li><li>Advanced A.I. Prompting</li></ul></div>
+  </div>
+
+  <h2>Things to double-check before deciding</h2>
+  <ul class="notes">
+    <li><b>Bootcamp day names don't match the dates.</b> The email says "Thursday-Friday, November 18-19," but in 2026 Nov 18 is a Wednesday and Nov 19 is a Thursday. Evan needs to confirm which is right.</li>
+    <li><b>Nov 10 overlaps our team retreat.</b> The first Welcome &amp; Orientation (Tue Nov 10) falls inside the Nov 10-13 team retreat already announced on the calendars. The Nov 17 date is clear.</li>
+    <li><b>BOSS Office Hours (Tue 1 PM)</b> overlaps Logan &amp; Amanda's call; week 1 is a 3-hour installation help (1-4 PM), then 1-2 PM. The Wed 12 PM One to Many (no host given) overlaps Warren's Advanced Office Hours. BOSS Training with Krista is Thu 9 AM. Start date of BOSS not given.</li>
+    <li><b>Monday 8 AM has two classes at the same time</b> (Manny and Tom). Likely intentional (students pick one), but worth confirming.</li>
+    <li><b>Bootcamp week vs. regular schedule:</b> if the bootcamp is Wed-Thu, it collides with Wednesday's all-day Warren classes.</li>
+    <li><b>Eben's Welcome on Fri Nov 13 has no time yet</b> (added by you, not in Evan's email), and it also falls inside the Nov 10-13 team retreat.</li>
+    <li>Welcome class length and Monday 8 AM class length were not given.</li>
+  </ul>
+</div>
+</body>
+</html>
