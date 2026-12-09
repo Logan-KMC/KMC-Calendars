@@ -72,10 +72,10 @@ html,body{margin:0;padding:0;background:#F3F1FA;}
 .cwk-tablist label{cursor:pointer;display:flex;flex-direction:column;gap:1px;padding:8px 16px;border-radius:12px;border:2px solid #D0D5DD;background:#fff;color:#344054;transition:all .15s ease;}
 .cwk-tablist label b{font-size:14px;font-weight:800;}
 .cwk-tablist label span{font-size:11px;font-weight:600;}
-#cwk-wk5:checked~.cwk-tablist label[for="cwk-wk5"], #cwk-wk6:checked~.cwk-tablist label[for="cwk-wk6"], #cwk-wk7:checked~.cwk-tablist label[for="cwk-wk7"] {background:#EC1C82;border-color:#EC1C82;color:#fff;}
-#cwk-wk5:focus-visible~.cwk-tablist label[for="cwk-wk5"], #cwk-wk6:focus-visible~.cwk-tablist label[for="cwk-wk6"], #cwk-wk7:focus-visible~.cwk-tablist label[for="cwk-wk7"] {outline:3px solid #29ABE2;outline-offset:2px;}
+#cwk-wk4:checked~.cwk-tablist label[for="cwk-wk4"], #cwk-wk5:checked~.cwk-tablist label[for="cwk-wk5"], #cwk-wk6:checked~.cwk-tablist label[for="cwk-wk6"], #cwk-wk7:checked~.cwk-tablist label[for="cwk-wk7"] {background:#EC1C82;border-color:#EC1C82;color:#fff;}
+#cwk-wk4:focus-visible~.cwk-tablist label[for="cwk-wk4"], #cwk-wk5:focus-visible~.cwk-tablist label[for="cwk-wk5"], #cwk-wk6:focus-visible~.cwk-tablist label[for="cwk-wk6"], #cwk-wk7:focus-visible~.cwk-tablist label[for="cwk-wk7"] {outline:3px solid #29ABE2;outline-offset:2px;}
 .cwk-pane{display:none;}
-#cwk-wk5:checked~.cwk-p5, #cwk-wk6:checked~.cwk-p6, #cwk-wk7:checked~.cwk-p7 {display:block;}
+#cwk-wk4:checked~.cwk-p4, #cwk-wk5:checked~.cwk-p5, #cwk-wk6:checked~.cwk-p6, #cwk-wk7:checked~.cwk-p7 {display:block;}
 .cwk-dayhd small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.04em;opacity:.85;margin-top:1px;}
 .cwk-call.cwk-off.cwk-off-sm{min-height:90px;padding:16px 8px;}
 .cwk-call.cwk-off.cwk-off-sm .cwk-n{font-size:15px;}
@@ -117,13 +117,49 @@ html,body{height:100%;overflow:hidden;}
 <div class="cwk-card">
 
   <div class="cwk-tabs">
-    <input type="radio" name="cwk-wk" id="cwk-wk5" class="cwk-r" checked>
+    <input type="radio" name="cwk-wk" id="cwk-wk4" class="cwk-r" checked>
+    <input type="radio" name="cwk-wk" id="cwk-wk5" class="cwk-r">
     <input type="radio" name="cwk-wk" id="cwk-wk6" class="cwk-r">
     <input type="radio" name="cwk-wk" id="cwk-wk7" class="cwk-r">
     <div class="cwk-tablist">
+      <label for="cwk-wk4"><b>Week 4</b><span>Dec 7 &ndash; 11</span></label>
       <label for="cwk-wk5"><b>Week 5</b><span>Dec 14 &ndash; 18</span></label>
       <label for="cwk-wk6"><b>Week 6</b><span>Dec 21 &ndash; 25</span></label>
       <label for="cwk-wk7"><b>Week 7</b><span>Dec 28 &ndash; Jan 1</span></label>
+    </div>
+<div class="cwk-pane cwk-p4">
+  <div class="cwk-week">
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd">MON<small>Dec 7</small></div>
+      <a class="cwk-call cwk-orange" href="https://us02web.zoom.us/meeting/register/wnPDT9A-T166w-ifsMBP2Q" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-video"/></svg><div class="cwk-body"><div class="cwk-n">Creative Video &amp; Content With A.I.</div><div class="cwk-t">with Manny Garavito</div><div class="cwk-t">8:00 am PT<br>(11:00 am ET)</div></div></a>
+      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87105462090?pwd=kFeDYTMXptm5NNDqtHHaxhZa3FXj4q.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-headset"/></svg><div class="cwk-body"><div class="cwk-n">Marketing BOSS Support Hours</div><div class="cwk-t">with Amanda</div><div class="cwk-t">9:30 &ndash; 10:30 am PT<br>(12:30 &ndash; 1:30 pm ET)</div></div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd">TUE<small>Dec 8</small></div>
+      <a class="cwk-call cwk-navy" href="https://us02web.zoom.us/meeting/register/tZ0tdemqpjwjHtHX1GTmkGamzFwkpA_ny7E0" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cap"/></svg><div class="cwk-body"><div class="cwk-n">Eben Teaches Marketing &amp; A.I.</div><div class="cwk-t">with Eben</div><div class="cwk-t">9:00 &ndash; 11:00 am PT<br>(12:00 &ndash; 2:00 pm ET)</div><div class="cwk-badge">60 min class + 60 min Gym</div></div></a>
+      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87236310294?pwd=aYQFCGKga2BhcXbrgb7dJ7ApJm1hfR.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-headset"/></svg><div class="cwk-body"><div class="cwk-n">BOSS Office Hours &amp; Support</div><div class="cwk-t">11:00 am &ndash; 12:00 pm PT<br>(2:00 &ndash; 3:00 pm ET)</div></div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd">WED<small>Dec 9</small></div>
+      <a class="cwk-call cwk-blue" href="https://zoom.us/meeting/register/tmSmSehERuy4Jz0QJZ3xxg" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chart"/></svg><div class="cwk-body"><div class="cwk-n">Funnels, Ads, Sales, Marketing</div><div class="cwk-t">with Warren McKee</div><div class="cwk-t">8:00 &ndash; 10:00 am PT<br>(11:00 am &ndash; 1:00 pm ET)</div></div></a>
+      <a class="cwk-call cwk-blue" href="https://zoom.us/meeting/register/scJ-u8VrTdiQCevB_Am09w" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-headset"/></svg><div class="cwk-body"><div class="cwk-n">Accelerator Office Hours</div><div class="cwk-t">with Warren McKee</div><div class="cwk-t">11:00 am &ndash; 1:00 pm PT<br>(2:00 &ndash; 4:00 pm ET)</div></div></a>
+      <a class="cwk-call cwk-cyan" href="https://us06web.zoom.us/j/85154174133?pwd=xb1hnaNfqqwWdawqAMrJNvfD8b1VkC.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-people"/></svg><div class="cwk-body"><div class="cwk-n">One-to-Many Marketing Training</div><div class="cwk-t">with Logan &amp; Amanda</div><div class="cwk-t">12:00 &ndash; 1:00 pm PT<br>(3:00 &ndash; 4:00 pm ET)</div></div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd">THU<small>Dec 10</small></div>
+      <a class="cwk-call cwk-pink" href="https://us06web.zoom.us/j/87272789582?pwd=HBcCLosQcslGvrBEnmPFKV4hmwgmtA.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-laptop"/></svg><div class="cwk-body"><div class="cwk-n">BOSS Training with Krista</div><div class="cwk-t">9:00 am PT<br>(12:00 pm ET)</div></div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd">FRI<small>Dec 11</small></div>
+      <div class="cwk-call cwk-off cwk-off-sm"><svg class="cwk-ic-lg" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cal"/></svg><div class="cwk-n">No Regular Classes</div></div>
+    </div>
+
+  </div>
     </div>
 <div class="cwk-pane cwk-p5">
   <div class="cwk-week">
@@ -242,7 +278,7 @@ html,body{height:100%;overflow:hidden;}
 </div>
 
 <script>
-try { var n = new Date(); if (n >= new Date(2026, 11, 27)) document.getElementById('cwk-wk7').checked = true; else if (n >= new Date(2026, 11, 20)) document.getElementById('cwk-wk6').checked = true; } catch (e) {}
+try { var n = new Date(); if (n >= new Date(2026, 11, 12)) { var r4=document.getElementById('cwk-wk4'),l4=document.querySelector('label[for="cwk-wk4"]'),p4=document.querySelector('.cwk-p4'); if(r4)r4.remove(); if(l4)l4.remove(); if(p4)p4.remove(); document.getElementById('cwk-wk5').checked = true; } if (n >= new Date(2026, 11, 27)) document.getElementById('cwk-wk7').checked = true; else if (n >= new Date(2026, 11, 20)) document.getElementById('cwk-wk6').checked = true; } catch (e) {}
 </script>
 <script>
 (function(){var h=document.getElementById('cwk-scrollhint'),w=document.querySelector('.cwk-wrap');if(!h||!w)return;
