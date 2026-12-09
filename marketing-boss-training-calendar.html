@@ -72,10 +72,10 @@ html,body{margin:0;padding:0;background:#F3F1FA;}
 .cwk-tablist label{cursor:pointer;display:flex;flex-direction:column;gap:1px;padding:8px 16px;border-radius:12px;border:2px solid #D0D5DD;background:#fff;color:#344054;transition:all .15s ease;}
 .cwk-tablist label b{font-size:14px;font-weight:800;}
 .cwk-tablist label span{font-size:11px;font-weight:600;}
-#cwk-wk2:checked~.cwk-tablist label[for="cwk-wk2"],#cwk-wk3:checked~.cwk-tablist label[for="cwk-wk3"],#cwk-wk4:checked~.cwk-tablist label[for="cwk-wk4"], #cwk-wk5:checked~.cwk-tablist label[for="cwk-wk5"]{background:#EC1C82;border-color:#EC1C82;color:#fff;}
-#cwk-wk2:focus-visible~.cwk-tablist label[for="cwk-wk2"],#cwk-wk3:focus-visible~.cwk-tablist label[for="cwk-wk3"],#cwk-wk4:focus-visible~.cwk-tablist label[for="cwk-wk4"], #cwk-wk5:focus-visible~.cwk-tablist label[for="cwk-wk5"]{outline:3px solid #29ABE2;outline-offset:2px;}
+#cwk-wk2:checked~.cwk-tablist label[for="cwk-wk2"],#cwk-wk3:checked~.cwk-tablist label[for="cwk-wk3"],#cwk-wk4:checked~.cwk-tablist label[for="cwk-wk4"], #cwk-wk5:checked~.cwk-tablist label[for="cwk-wk5"], #cwk-wk6:checked~.cwk-tablist label[for="cwk-wk6"]{background:#EC1C82;border-color:#EC1C82;color:#fff;}
+#cwk-wk2:focus-visible~.cwk-tablist label[for="cwk-wk2"],#cwk-wk3:focus-visible~.cwk-tablist label[for="cwk-wk3"],#cwk-wk4:focus-visible~.cwk-tablist label[for="cwk-wk4"], #cwk-wk5:focus-visible~.cwk-tablist label[for="cwk-wk5"], #cwk-wk6:focus-visible~.cwk-tablist label[for="cwk-wk6"]{outline:3px solid #29ABE2;outline-offset:2px;}
 .cwk-pane{display:none;}
-#cwk-wk2:checked~.cwk-p2,#cwk-wk3:checked~.cwk-p3,#cwk-wk4:checked~.cwk-p4, #cwk-wk5:checked~.cwk-p5{display:block;}
+#cwk-wk2:checked~.cwk-p2,#cwk-wk3:checked~.cwk-p3,#cwk-wk4:checked~.cwk-p4, #cwk-wk5:checked~.cwk-p5, #cwk-wk6:checked~.cwk-p6{display:block;}
 .cwk-dayhd small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.04em;opacity:.85;margin-top:1px;}
 .cwk-call.cwk-off.cwk-off-sm{min-height:90px;padding:16px 8px;}
 .cwk-call.cwk-off.cwk-off-sm .cwk-n{font-size:15px;}
@@ -112,11 +112,13 @@ html,body{height:100%;overflow:hidden;}
     <input type="radio" name="cwk-wk" id="cwk-wk3" class="cwk-r">
     <input type="radio" name="cwk-wk" id="cwk-wk4" class="cwk-r">
     <input type="radio" name="cwk-wk" id="cwk-wk5" class="cwk-r">
+    <input type="radio" name="cwk-wk" id="cwk-wk6" class="cwk-r">
     <div class="cwk-tablist">
       <label for="cwk-wk2"><b>Week 2</b><span>Nov 16 &ndash; 20 &middot; Installation</span></label>
       <label for="cwk-wk3"><b>Week 3</b><span>Nov 23 &ndash; 27</span></label>
       <label for="cwk-wk4"><b>Week 4</b><span>Nov 30 &ndash; Dec 4</span></label>
       <label for="cwk-wk5"><b>Week 5</b><span>Dec 7 &ndash; 11</span></label>
+      <label for="cwk-wk6"><b>Week 6</b><span>Dec 14 &ndash; 18</span></label>
     </div>
 <div class="cwk-pane cwk-p2">
   <p class="cwk-note"><b>This week:</b> Monday, students receive BOSS installation instructions and can begin self-installing. Tuesday, our Welcome &amp; BOSS Installation Workshop. Thursday and Friday, Eben&rsquo;s 2-Day A.I. Builder Bootcamp.</p>
@@ -221,6 +223,7 @@ html,body{height:100%;overflow:hidden;}
   </div>
     </div>
 <div class="cwk-pane cwk-p5">
+  <p class="cwk-note"><b>New:</b> Mashore Method &ndash; Drop-In Office Hours are being added to this calendar beginning Monday, Dec 14 (Mon, Tue &amp; Thu, 9:00 &ndash; 10:00 am PT / 12:00 &ndash; 1:00 pm ET). These optional drop-in office hours are specifically for students who need assistance building and setting up their Mashore Method CRM. This is not a structured training call or a BOSS support session.</p>
   <div class="cwk-week">
 
     <div class="cwk-day">
@@ -254,6 +257,44 @@ html,body{height:100%;overflow:hidden;}
 
   </div>
     </div>
+<div class="cwk-pane cwk-p6">
+  <p class="cwk-note"><b>New:</b> Mashore Method &ndash; Drop-In Office Hours are being added to this calendar beginning Monday, Dec 14 (Mon, Tue &amp; Thu, 9:00 &ndash; 10:00 am PT / 12:00 &ndash; 1:00 pm ET). These optional drop-in office hours are specifically for students who need assistance building and setting up their Mashore Method CRM. This is not a structured training call or a BOSS support session.</p>
+  <div class="cwk-week">
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd">MON<small>Dec 14</small></div>
+      <a class="cwk-call cwk-dark" href="https://us02web.zoom.us/meeting/register/wnPDT9A-T166w-ifsMBP2Q" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-laptop"/></svg><div class="cwk-body"><div class="cwk-n">Professional Branding With A.I.</div><div class="cwk-t">with Tom Gilmartin</div><div class="cwk-t">8:00 am PT<br>(11:00 am ET)</div></div></a>
+      <a class="cwk-call cwk-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-laptop"/></svg><div class="cwk-body"><div class="cwk-n">Mashore Method &ndash; Drop-In Office Hours</div><div class="cwk-t">9:00 &ndash; 10:00 am PT<br>(12:00 &ndash; 1:00 pm ET)</div><div class="cwk-badge">Optional drop-in &middot; Mashore Method CRM help</div></div></a>
+      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87105462090?pwd=kFeDYTMXptm5NNDqtHHaxhZa3FXj4q.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-headset"/></svg><div class="cwk-body"><div class="cwk-n">Marketing BOSS Support Hours</div><div class="cwk-t">with Amanda</div><div class="cwk-t">9:30 &ndash; 10:30 am PT<br>(12:30 &ndash; 1:30 pm ET)</div></div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd">TUE<small>Dec 15</small></div>
+      <a class="cwk-call cwk-navy" href="https://us02web.zoom.us/meeting/register/tZ0tdemqpjwjHtHX1GTmkGamzFwkpA_ny7E0" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cap"/></svg><div class="cwk-body"><div class="cwk-n">Eben Teaches Marketing &amp; A.I.</div><div class="cwk-t">with Eben</div><div class="cwk-t">9:00 &ndash; 11:00 am PT<br>(12:00 &ndash; 2:00 pm ET)</div><div class="cwk-badge">60 min class + 60 min Gym</div></div></a>
+      <a class="cwk-call cwk-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-laptop"/></svg><div class="cwk-body"><div class="cwk-n">Mashore Method &ndash; Drop-In Office Hours</div><div class="cwk-t">9:00 &ndash; 10:00 am PT<br>(12:00 &ndash; 1:00 pm ET)</div><div class="cwk-badge">Optional drop-in &middot; Mashore Method CRM help</div></div></a>
+      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87236310294?pwd=aYQFCGKga2BhcXbrgb7dJ7ApJm1hfR.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-headset"/></svg><div class="cwk-body"><div class="cwk-n">BOSS Office Hours &amp; Support</div><div class="cwk-t">11:00 am &ndash; 12:00 pm PT<br>(2:00 &ndash; 3:00 pm ET)</div></div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd">WED<small>Dec 16</small></div>
+      <a class="cwk-call cwk-blue" href="https://zoom.us/meeting/register/tmSmSehERuy4Jz0QJZ3xxg" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chart"/></svg><div class="cwk-body"><div class="cwk-n">Funnels, Ads, Sales, Marketing</div><div class="cwk-t">with Warren McKee</div><div class="cwk-t">8:00 &ndash; 10:00 am PT<br>(11:00 am &ndash; 1:00 pm ET)</div></div></a>
+      <a class="cwk-call cwk-blue" href="https://zoom.us/meeting/register/scJ-u8VrTdiQCevB_Am09w" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-headset"/></svg><div class="cwk-body"><div class="cwk-n">Accelerator Office Hours</div><div class="cwk-t">with Warren McKee</div><div class="cwk-t">11:00 am &ndash; 1:00 pm PT<br>(2:00 &ndash; 4:00 pm ET)</div></div></a>
+      <a class="cwk-call cwk-cyan" href="https://us06web.zoom.us/j/85154174133?pwd=xb1hnaNfqqwWdawqAMrJNvfD8b1VkC.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-people"/></svg><div class="cwk-body"><div class="cwk-n">One-to-Many Marketing Training</div><div class="cwk-t">with Logan &amp; Amanda</div><div class="cwk-t">12:00 &ndash; 1:00 pm PT<br>(3:00 &ndash; 4:00 pm ET)</div></div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd">THU<small>Dec 17</small></div>
+      <a class="cwk-call cwk-pink" href="https://us06web.zoom.us/j/87272789582?pwd=HBcCLosQcslGvrBEnmPFKV4hmwgmtA.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-laptop"/></svg><div class="cwk-body"><div class="cwk-n">BOSS Training with Krista</div><div class="cwk-t">9:00 am PT<br>(12:00 pm ET)</div></div></a>
+      <a class="cwk-call cwk-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer"><svg class="cwk-ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-laptop"/></svg><div class="cwk-body"><div class="cwk-n">Mashore Method &ndash; Drop-In Office Hours</div><div class="cwk-t">9:00 &ndash; 10:00 am PT<br>(12:00 &ndash; 1:00 pm ET)</div><div class="cwk-badge">Optional drop-in &middot; Mashore Method CRM help</div></div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd">FRI<small>Dec 18</small></div>
+      <div class="cwk-call cwk-off cwk-off-sm"><svg class="cwk-ic-lg" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cal"/></svg><div class="cwk-n">No Regular Classes</div></div>
+    </div>
+
+  </div>
+    </div>
   </div>
 
   <p class="cwk-foot">**All calls are subject to change or removal at any time based on student need and team capacity.</p>
@@ -262,7 +303,7 @@ html,body{height:100%;overflow:hidden;}
 </div>
 
 <script>
-try { var n = new Date(); if (n >= new Date(2026, 11, 5)) document.getElementById('cwk-wk5').checked = true; else if (n >= new Date(2026, 10, 28)) document.getElementById('cwk-wk4').checked = true; else if (n >= new Date(2026, 10, 21)) document.getElementById('cwk-wk3').checked = true; else if (n >= new Date(2026, 10, 14)) document.getElementById('cwk-wk2').checked = true; } catch (e) {}
+try { var n = new Date(); if (n >= new Date(2026, 11, 12)) document.getElementById('cwk-wk6').checked = true; else if (n >= new Date(2026, 11, 5)) document.getElementById('cwk-wk5').checked = true; else if (n >= new Date(2026, 10, 28)) document.getElementById('cwk-wk4').checked = true; else if (n >= new Date(2026, 10, 21)) document.getElementById('cwk-wk3').checked = true; else if (n >= new Date(2026, 10, 14)) document.getElementById('cwk-wk2').checked = true; } catch (e) {}
 </script>
 <script>
 (function(){var h=document.getElementById('cwk-scrollhint'),w=document.querySelector('.cwk-wrap');if(!h||!w)return;
