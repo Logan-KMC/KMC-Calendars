@@ -96,6 +96,13 @@ a.cwk-call:hover { transform: translateY(-3px); }
 .cwk-call.cwk-soon .cwk-badge.cwk-first { background: #FDE3F0; color: #A81E64; text-transform: none; letter-spacing: 0; }
 .cwk-none { padding: clamp(8px,.9vw,12px); border-radius: 10px; border: 1px dashed #C3CCDB; background: #F8FAFD;
   font-size: clamp(9.5px,.9vw,11.5px); line-height: 1.4; font-weight: 600; color: #667085; text-align: center; }
+.cwk-none.cwk-holiday{text-align:center;padding:clamp(10px,1vw,14px) clamp(6px,.7vw,10px);border:2px solid;border-radius:12px;}
+.cwk-holiday .cwk-hol-e{font-size:clamp(22px,2.4vw,30px);line-height:1;margin-bottom:4px;}
+.cwk-holiday .cwk-hol-n{font-size:clamp(11px,1.1vw,14px);line-height:1.2;font-weight:800;margin-bottom:5px;}
+.cwk-holiday .cwk-hol-d{font-size:clamp(9.5px,.9vw,11.5px);line-height:1.35;font-weight:600;color:#344054;}
+.cwk-none.cwk-hol-xmas{background:linear-gradient(180deg,#F1FBF3,#D6F0DB);border-color:#2E9B4F;} .cwk-hol-xmas .cwk-hol-n{color:#B3122E;}
+.cwk-none.cwk-hol-ny{background:linear-gradient(180deg,#FFF9E6,#FBE7A6);border-color:#D9A514;} .cwk-hol-ny .cwk-hol-n{color:#7A4B00;}
+
 .cwk-foot { margin: clamp(10px,1.2vw,18px) 0 0; padding-top: clamp(6px,.8vw,12px); border-top: 2px solid #EAECF0;
   font-size: clamp(9px,.82vw,11px); line-height: 1.5; font-weight: 600; color: #344054; }
 @media (max-width: 620px) {
@@ -112,10 +119,10 @@ a.cwk-call:hover { transform: translateY(-3px); }
   border: 2px solid #D0D5DD; background: #fff; color: #344054; transition: all .15s ease; }
 .cwk-tablist label b { font-size: clamp(12px,1.2vw,15px); font-weight: 800; }
 .cwk-tablist label span { font-size: clamp(9.5px,.9vw,11.5px); font-weight: 600; }
-#cwk-wk2:checked ~ .cwk-tablist label[for="cwk-wk2"], #cwk-wk3:checked ~ .cwk-tablist label[for="cwk-wk3"], #cwk-wk4:checked ~ .cwk-tablist label[for="cwk-wk4"], #cwk-wk5:checked ~ .cwk-tablist label[for="cwk-wk5"], #cwk-wk6:checked ~ .cwk-tablist label[for="cwk-wk6"] { background: #1D5FD6; border-color: #1D5FD6; color: #fff; }
-#cwk-wk2:focus-visible ~ .cwk-tablist label[for="cwk-wk2"], #cwk-wk3:focus-visible ~ .cwk-tablist label[for="cwk-wk3"], #cwk-wk4:focus-visible ~ .cwk-tablist label[for="cwk-wk4"], #cwk-wk5:focus-visible ~ .cwk-tablist label[for="cwk-wk5"], #cwk-wk6:focus-visible ~ .cwk-tablist label[for="cwk-wk6"] { outline: 3px solid #E0338A; outline-offset: 2px; }
+#cwk-wk5:checked ~ .cwk-tablist label[for="cwk-wk5"], #cwk-wk6:checked ~ .cwk-tablist label[for="cwk-wk6"], #cwk-wk7:checked ~ .cwk-tablist label[for="cwk-wk7"] { background: #1D5FD6; border-color: #1D5FD6; color: #fff; }
+#cwk-wk5:focus-visible ~ .cwk-tablist label[for="cwk-wk5"], #cwk-wk6:focus-visible ~ .cwk-tablist label[for="cwk-wk6"], #cwk-wk7:focus-visible ~ .cwk-tablist label[for="cwk-wk7"] { outline: 3px solid #E0338A; outline-offset: 2px; }
 .cwk-pane { display: none; }
-#cwk-wk2:checked ~ .cwk-p2, #cwk-wk3:checked ~ .cwk-p3, #cwk-wk4:checked ~ .cwk-p4, #cwk-wk5:checked ~ .cwk-p5, #cwk-wk6:checked ~ .cwk-p6 { display: block; }
+#cwk-wk5:checked ~ .cwk-p5, #cwk-wk6:checked ~ .cwk-p6, #cwk-wk7:checked ~ .cwk-p7 { display: block; }
 .cwk-dayhd span { font-size: clamp(9.5px,.9vw,11.5px); font-weight: 700; color: #667085; }
 </style>
 </head>
@@ -137,221 +144,15 @@ a.cwk-call:hover { transform: translateY(-3px); }
   <p class="cwk-note"><b>Reminder:</b> Have your camera on or full name displayed to avoid removal. Names like &ldquo;iPhone,&rdquo; and AI notetakers are not allowed. Raise your hand for help and have the platform you need open and ready.</p>
 
   <div class="cwk-tabs">
-    <input type="radio" name="cwk-wk" id="cwk-wk2" class="cwk-r" checked>
-    <input type="radio" name="cwk-wk" id="cwk-wk3" class="cwk-r">
-    <input type="radio" name="cwk-wk" id="cwk-wk4" class="cwk-r">
-    <input type="radio" name="cwk-wk" id="cwk-wk5" class="cwk-r">
+    <input type="radio" name="cwk-wk" id="cwk-wk5" class="cwk-r" checked>
     <input type="radio" name="cwk-wk" id="cwk-wk6" class="cwk-r">
+    <input type="radio" name="cwk-wk" id="cwk-wk7" class="cwk-r">
     <div class="cwk-tablist">
-      <label for="cwk-wk2"><b>Week 2</b><span>Nov 16 &ndash; 20 &middot; Installation</span></label>
-      <label for="cwk-wk3"><b>Week 3</b><span>Nov 23 &ndash; 27</span></label>
-      <label for="cwk-wk4"><b>Week 4</b><span>Nov 30 &ndash; Dec 4</span></label>
-      <label for="cwk-wk5"><b>Week 5</b><span>Dec 7 &ndash; 11</span></label>
-      <label for="cwk-wk6"><b>Week 6</b><span>Dec 14 &ndash; 18</span></label>
-    </div>
-<div class="cwk-pane cwk-p2">
-  <p class="cwk-note"><b>This week:</b> Monday, students receive BOSS installation instructions and can begin self-installing. Tuesday, our Welcome &amp; BOSS Installation Workshop. Thursday and Friday, Eben's 2-Day A.I. Builder Bootcamp.</p>
-  <div class="cwk-week">
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>MON</b><span>Nov 16</span></div>
-      <div class="cwk-call cwk-soon cwk-sky">
-        <div class="cwk-n">BOSS Installation Instructions</div>
-        <div class="cwk-h">Students receive instructions and can begin self-installing</div></div>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>TUE</b><span>Nov 17</span></div>
-      <a class="cwk-call cwk-blue" href="https://us06web.zoom.us/j/85486042207?pwd=aXLdJYXYynTDYpyAJlCOHCrcZJFqSR.1" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">Welcome &amp; BOSS Installation Workshop</div>
-        <div class="cwk-t">2:00 pm PT</div><div class="cwk-t">5:00 pm ET</div></a>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>WED</b><span>Nov 18</span></div>
-      <div class="cwk-none">No regular classes</div>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>THU</b><span>Nov 19</span></div>
-      <a class="cwk-call cwk-black" href="https://builderbootcamp.ai/live" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">2-Day A.I. Builder Bootcamp</div><div class="cwk-h">Day 1 &middot; with Eben</div>
-        <div class="cwk-t">All day</div></a>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>FRI</b><span>Nov 20</span></div>
-      <a class="cwk-call cwk-black" href="https://builderbootcamp.ai/live" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">2-Day A.I. Builder Bootcamp</div><div class="cwk-h">Day 2 &middot; with Eben</div>
-        <div class="cwk-t">All day</div></a>
-    </div>
-
-  </div>
-    </div>
-    <div class="cwk-pane cwk-p3">
-  <p class="cwk-note"><b>This week:</b> Regular coaching schedule begins Monday. No classes Wednesday&ndash;Friday, Nov 25&ndash;27, due to Thanksgiving.</p>
-
-  <div class="cwk-week">
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>MON</b><span>Nov 23</span></div>
-      <a class="cwk-call cwk-purple" href="https://us02web.zoom.us/meeting/register/wnPDT9A-T166w-ifsMBP2Q" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">Creative Video &amp; Content With A.I.</div><div class="cwk-h">Manny Garavito</div>
-        <div class="cwk-t">8:00 am PT</div><div class="cwk-t">11:00 am ET</div></a>
-      <div class="cwk-call cwk-soon cwk-blue">
-        <div class="cwk-n">Funnels, Ads, Sales, Marketing</div><div class="cwk-h">Warren McKee</div>
-        <div class="cwk-t">9:00 &ndash; 11:00 am PT</div><div class="cwk-t">12:00 &ndash; 2:00 pm ET</div>
-        <div class="cwk-badge">Link Coming Soon</div></div>
-      <div class="cwk-call cwk-soon cwk-navy">
-        <div class="cwk-n">Beginner Office Hours</div><div class="cwk-h">Warren McKee</div>
-        <div class="cwk-t">12:00 &ndash; 2:00 pm PT</div><div class="cwk-t">3:00 &ndash; 5:00 pm ET</div>
-        <div class="cwk-badge">Link Coming Soon</div></div>
-      <div class="cwk-call cwk-soon cwk-navy">
-        <div class="cwk-n">Advanced Office Hours</div><div class="cwk-h">Warren McKee</div>
-        <div class="cwk-t">3:00 &ndash; 5:00 pm PT</div><div class="cwk-t">6:00 &ndash; 8:00 pm ET</div>
-        <div class="cwk-badge">Link Coming Soon</div></div>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>TUE</b><span>Nov 24</span></div>
-      <a class="cwk-call cwk-black" href="https://us02web.zoom.us/meeting/register/tZ0tdemqpjwjHtHX1GTmkGamzFwkpA_ny7E0" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">Eben Teaches Marketing &amp; A.I.</div><div class="cwk-h">Eben</div>
-        <div class="cwk-t">9:00 &ndash; 11:00 am PT</div><div class="cwk-t">12:00 &ndash; 2:00 pm ET</div>
-        <div class="cwk-badge">60 min class + 60 min Gym</div></a>
-      <div class="cwk-call cwk-soon cwk-navy">
-        <div class="cwk-n">BOSS Office Hours</div>
-        <div class="cwk-t">1:00 &ndash; 2:00 pm PT</div><div class="cwk-t">4:00 &ndash; 5:00 pm ET</div>
-        <div class="cwk-badge">Link Coming Soon</div></div>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>WED</b><span>Nov 25</span></div>
-      <div class="cwk-none">No classes<br>Thanksgiving</div>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>THU</b><span>Nov 26</span></div>
-      <div class="cwk-none">No classes<br>Thanksgiving</div>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>FRI</b><span>Nov 27</span></div>
-      <div class="cwk-none">No classes<br>Thanksgiving</div>
-    </div>
-
-  </div>
-    </div>
-    <div class="cwk-pane cwk-p4">
-    <div class="cwk-week">
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>MON</b><span>Nov 30</span></div>
-      <a class="cwk-call cwk-purple" href="https://us02web.zoom.us/meeting/register/wnPDT9A-T166w-ifsMBP2Q" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">Professional Branding With A.I.</div><div class="cwk-h">Tom Gilmartin</div>
-        <div class="cwk-t">8:00 am PT</div><div class="cwk-t">11:00 am ET</div></a>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>TUE</b><span>Dec 1</span></div>
-      <a class="cwk-call cwk-black" href="https://us02web.zoom.us/meeting/register/tZ0tdemqpjwjHtHX1GTmkGamzFwkpA_ny7E0" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">Eben Teaches Marketing &amp; A.I.</div><div class="cwk-h">Eben</div>
-        <div class="cwk-t">9:00 &ndash; 11:00 am PT</div><div class="cwk-t">12:00 &ndash; 2:00 pm ET</div>
-        <div class="cwk-badge">60 min class + 60 min Gym</div></a>
-      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87236310294?pwd=aYQFCGKga2BhcXbrgb7dJ7ApJm1hfR.1" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">BOSS Office Hours &amp; Support</div>
-        <div class="cwk-t">11:00 am &ndash; 12:00 pm PT</div><div class="cwk-t">2:00 &ndash; 3:00 pm ET</div></a>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>WED</b><span>Dec 2</span></div>
-      <div class="cwk-call cwk-soon cwk-blue">
-        <div class="cwk-n">Funnels, Ads, Sales, Marketing</div><div class="cwk-h">Warren McKee</div>
-        <div class="cwk-t">8:00 &ndash; 10:00 am PT</div><div class="cwk-t">11:00 am &ndash; 1:00 pm ET</div>
-        <div class="cwk-badge">Link Coming Soon</div></div>
-      <div class="cwk-call cwk-soon cwk-navy">
-        <div class="cwk-n">Advanced Office Hours</div><div class="cwk-h">Warren McKee</div>
-        <div class="cwk-t">11:00 am &ndash; 1:00 pm PT</div><div class="cwk-t">2:00 &ndash; 4:00 pm ET</div>
-        <div class="cwk-badge">Link Coming Soon</div></div>
-      <a class="cwk-call cwk-sky" href="https://us06web.zoom.us/j/85154174133?pwd=xb1hnaNfqqwWdawqAMrJNvfD8b1VkC.1" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">One to Many Marketing Training</div><div class="cwk-h">Logan &amp; Amanda</div>
-        <div class="cwk-t">12:00 &ndash; 1:00 pm PT</div><div class="cwk-t">3:00 &ndash; 4:00 pm ET</div></a>
-      <div class="cwk-call cwk-soon cwk-navy">
-        <div class="cwk-n">Beginner Office Hours</div><div class="cwk-h">Warren McKee</div>
-        <div class="cwk-t">2:00 &ndash; 4:00 pm PT</div><div class="cwk-t">5:00 &ndash; 7:00 pm ET</div>
-        <div class="cwk-badge">Link Coming Soon</div></div>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>THU</b><span>Dec 3</span></div>
-      <a class="cwk-call cwk-pink" href="https://us06web.zoom.us/j/87272789582?pwd=HBcCLosQcslGvrBEnmPFKV4hmwgmtA.1" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">BOSS Training with Krista</div>
-        <div class="cwk-t">9:00 am PT</div><div class="cwk-t">12:00 pm ET</div></a>
-      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87236310294?pwd=aYQFCGKga2BhcXbrgb7dJ7ApJm1hfR.1" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">BOSS Office Hours &amp; Support</div>
-        <div class="cwk-t">11:00 am &ndash; 12:00 pm PT</div><div class="cwk-t">2:00 &ndash; 3:00 pm ET</div></a>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>FRI</b><span>Dec 4</span></div>
-      <div class="cwk-none">No regular classes</div>
-    </div>
-
-  </div>
+      <label for="cwk-wk5"><b>Week 5</b><span>Dec 14 &ndash; 18</span></label>
+      <label for="cwk-wk6"><b>Week 6</b><span>Dec 21 &ndash; 25</span></label>
+      <label for="cwk-wk7"><b>Week 7</b><span>Dec 28 &ndash; Jan 1</span></label>
     </div>
 <div class="cwk-pane cwk-p5">
-    <div class="cwk-week">
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>MON</b><span>Dec 7</span></div>
-      <a class="cwk-call cwk-purple" href="https://us02web.zoom.us/meeting/register/wnPDT9A-T166w-ifsMBP2Q" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">Creative Video &amp; Content With A.I.</div><div class="cwk-h">Manny Garavito</div>
-        <div class="cwk-t">8:00 am PT</div><div class="cwk-t">11:00 am ET</div></a>
-      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87105462090?pwd=kFeDYTMXptm5NNDqtHHaxhZa3FXj4q.1" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">Marketing BOSS Support Hours</div><div class="cwk-h">Amanda</div>
-        <div class="cwk-t">9:30 &ndash; 10:30 am PT</div><div class="cwk-t">12:30 &ndash; 1:30 pm ET</div></a>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>TUE</b><span>Dec 8</span></div>
-      <a class="cwk-call cwk-black" href="https://us02web.zoom.us/meeting/register/tZ0tdemqpjwjHtHX1GTmkGamzFwkpA_ny7E0" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">Eben Teaches Marketing &amp; A.I.</div><div class="cwk-h">Eben</div>
-        <div class="cwk-t">9:00 &ndash; 11:00 am PT</div><div class="cwk-t">12:00 &ndash; 2:00 pm ET</div>
-        <div class="cwk-badge">60 min class + 60 min Gym</div></a>
-      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87236310294?pwd=aYQFCGKga2BhcXbrgb7dJ7ApJm1hfR.1" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">BOSS Office Hours &amp; Support</div>
-        <div class="cwk-t">11:00 am &ndash; 12:00 pm PT</div><div class="cwk-t">2:00 &ndash; 3:00 pm ET</div></a>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>WED</b><span>Dec 9</span></div>
-      <div class="cwk-call cwk-soon cwk-blue">
-        <div class="cwk-n">Funnels, Ads, Sales, Marketing</div><div class="cwk-h">Warren McKee</div>
-        <div class="cwk-t">8:00 &ndash; 10:00 am PT</div><div class="cwk-t">11:00 am &ndash; 1:00 pm ET</div>
-        <div class="cwk-badge">Link Coming Soon</div></div>
-      <div class="cwk-call cwk-soon cwk-navy">
-        <div class="cwk-n">Accelerator Office Hours</div><div class="cwk-h">Warren McKee</div>
-        <div class="cwk-t">11:00 am &ndash; 1:00 pm PT</div><div class="cwk-t">2:00 &ndash; 4:00 pm ET</div>
-        <div class="cwk-badge">Link Coming Soon</div></div>
-      <a class="cwk-call cwk-sky" href="https://us06web.zoom.us/j/85154174133?pwd=xb1hnaNfqqwWdawqAMrJNvfD8b1VkC.1" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">One to Many Marketing Training</div><div class="cwk-h">Logan &amp; Amanda</div>
-        <div class="cwk-t">12:00 &ndash; 1:00 pm PT</div><div class="cwk-t">3:00 &ndash; 4:00 pm ET</div></a>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>THU</b><span>Dec 10</span></div>
-      <a class="cwk-call cwk-pink" href="https://us06web.zoom.us/j/87272789582?pwd=HBcCLosQcslGvrBEnmPFKV4hmwgmtA.1" target="_blank" rel="noopener noreferrer">
-        <div class="cwk-n">BOSS Training with Krista</div>
-        <div class="cwk-t">9:00 am PT</div><div class="cwk-t">12:00 pm ET</div></a>
-    </div>
-
-    <div class="cwk-day">
-      <div class="cwk-dayhd"><b>FRI</b><span>Dec 11</span></div>
-      <div class="cwk-none">No regular classes</div>
-    </div>
-
-  </div>
-    </div>
-<div class="cwk-pane cwk-p6">
     <div class="cwk-week">
 
     <div class="cwk-day">
@@ -419,6 +220,124 @@ a.cwk-call:hover { transform: translateY(-3px); }
 
   </div>
     </div>
+<div class="cwk-pane cwk-p6">
+    <div class="cwk-week">
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd"><b>MON</b><span>Dec 21</span></div>
+      <a class="cwk-call cwk-purple" href="https://us02web.zoom.us/meeting/register/wnPDT9A-T166w-ifsMBP2Q" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">Creative Video &amp; Content With A.I.</div><div class="cwk-h">Manny Garavito</div>
+        <div class="cwk-t">8:00 am PT</div><div class="cwk-t">11:00 am ET</div></a>
+      <a class="cwk-call cwk-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">Mashore Method &ndash; Drop-In Office Hours</div>
+        <div class="cwk-t">9:00 &ndash; 10:00 am PT</div><div class="cwk-t">12:00 &ndash; 1:00 pm ET</div>
+        <div class="cwk-badge">Optional drop-in &middot; Mashore Method CRM help</div></a>
+      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87105462090?pwd=kFeDYTMXptm5NNDqtHHaxhZa3FXj4q.1" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">Marketing BOSS Support Hours</div><div class="cwk-h">Amanda</div>
+        <div class="cwk-t">9:30 &ndash; 10:30 am PT</div><div class="cwk-t">12:30 &ndash; 1:30 pm ET</div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd"><b>TUE</b><span>Dec 22</span></div>
+      <a class="cwk-call cwk-black" href="https://us02web.zoom.us/meeting/register/tZ0tdemqpjwjHtHX1GTmkGamzFwkpA_ny7E0" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">Eben Teaches Marketing &amp; A.I.</div><div class="cwk-h">Eben</div>
+        <div class="cwk-t">9:00 &ndash; 11:00 am PT</div><div class="cwk-t">12:00 &ndash; 2:00 pm ET</div>
+        <div class="cwk-badge">60 min class + 60 min Gym</div></a>
+      <a class="cwk-call cwk-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">Mashore Method &ndash; Drop-In Office Hours</div>
+        <div class="cwk-t">9:00 &ndash; 10:00 am PT</div><div class="cwk-t">12:00 &ndash; 1:00 pm ET</div>
+        <div class="cwk-badge">Optional drop-in &middot; Mashore Method CRM help</div></a>
+      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87236310294?pwd=aYQFCGKga2BhcXbrgb7dJ7ApJm1hfR.1" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">BOSS Office Hours &amp; Support</div>
+        <div class="cwk-t">11:00 am &ndash; 12:00 pm PT</div><div class="cwk-t">2:00 &ndash; 3:00 pm ET</div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd"><b>WED</b><span>Dec 23</span></div>
+      <div class="cwk-call cwk-soon cwk-blue">
+        <div class="cwk-n">Funnels, Ads, Sales, Marketing</div><div class="cwk-h">Warren McKee</div>
+        <div class="cwk-t">8:00 &ndash; 10:00 am PT</div><div class="cwk-t">11:00 am &ndash; 1:00 pm ET</div>
+        <div class="cwk-badge">Link Coming Soon</div></div>
+      <div class="cwk-call cwk-soon cwk-navy">
+        <div class="cwk-n">Accelerator Office Hours</div><div class="cwk-h">Warren McKee</div>
+        <div class="cwk-t">11:00 am &ndash; 1:00 pm PT</div><div class="cwk-t">2:00 &ndash; 4:00 pm ET</div>
+        <div class="cwk-badge">Link Coming Soon</div></div>
+      <a class="cwk-call cwk-sky" href="https://us06web.zoom.us/j/85154174133?pwd=xb1hnaNfqqwWdawqAMrJNvfD8b1VkC.1" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">One to Many Marketing Training</div><div class="cwk-h">Logan &amp; Amanda</div>
+        <div class="cwk-t">12:00 &ndash; 1:00 pm PT</div><div class="cwk-t">3:00 &ndash; 4:00 pm ET</div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd"><b>THU</b><span>Dec 24</span></div>
+      <div class="cwk-none cwk-holiday cwk-hol-xmas"><div class="cwk-hol-e" aria-hidden="true">🎄</div><div class="cwk-hol-n">Holiday Closure &ndash; Merry Christmas!</div><div class="cwk-hol-d">No live coaching calls, training sessions, or office hours. Enjoy the holiday with your family and loved ones!</div></div>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd"><b>FRI</b><span>Dec 25</span></div>
+      <div class="cwk-none cwk-holiday cwk-hol-xmas"><div class="cwk-hol-e" aria-hidden="true">🎄</div><div class="cwk-hol-n">Holiday Closure &ndash; Merry Christmas!</div><div class="cwk-hol-d">No live coaching calls, training sessions, or office hours. Enjoy the holiday with your family and loved ones!</div></div>
+    </div>
+
+  </div>
+    </div>
+<div class="cwk-pane cwk-p7">
+    <div class="cwk-week">
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd"><b>MON</b><span>Dec 28</span></div>
+      <a class="cwk-call cwk-purple" href="https://us02web.zoom.us/meeting/register/wnPDT9A-T166w-ifsMBP2Q" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">Professional Branding With A.I.</div><div class="cwk-h">Tom Gilmartin</div>
+        <div class="cwk-t">8:00 am PT</div><div class="cwk-t">11:00 am ET</div></a>
+      <a class="cwk-call cwk-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">Mashore Method &ndash; Drop-In Office Hours</div>
+        <div class="cwk-t">9:00 &ndash; 10:00 am PT</div><div class="cwk-t">12:00 &ndash; 1:00 pm ET</div>
+        <div class="cwk-badge">Optional drop-in &middot; Mashore Method CRM help</div></a>
+      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87105462090?pwd=kFeDYTMXptm5NNDqtHHaxhZa3FXj4q.1" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">Marketing BOSS Support Hours</div><div class="cwk-h">Amanda</div>
+        <div class="cwk-t">9:30 &ndash; 10:30 am PT</div><div class="cwk-t">12:30 &ndash; 1:30 pm ET</div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd"><b>TUE</b><span>Dec 29</span></div>
+      <a class="cwk-call cwk-black" href="https://us02web.zoom.us/meeting/register/tZ0tdemqpjwjHtHX1GTmkGamzFwkpA_ny7E0" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">Eben Teaches Marketing &amp; A.I.</div><div class="cwk-h">Eben</div>
+        <div class="cwk-t">9:00 &ndash; 11:00 am PT</div><div class="cwk-t">12:00 &ndash; 2:00 pm ET</div>
+        <div class="cwk-badge">60 min class + 60 min Gym</div></a>
+      <a class="cwk-call cwk-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">Mashore Method &ndash; Drop-In Office Hours</div>
+        <div class="cwk-t">9:00 &ndash; 10:00 am PT</div><div class="cwk-t">12:00 &ndash; 1:00 pm ET</div>
+        <div class="cwk-badge">Optional drop-in &middot; Mashore Method CRM help</div></a>
+      <a class="cwk-call cwk-green" href="https://us06web.zoom.us/j/87236310294?pwd=aYQFCGKga2BhcXbrgb7dJ7ApJm1hfR.1" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">BOSS Office Hours &amp; Support</div>
+        <div class="cwk-t">11:00 am &ndash; 12:00 pm PT</div><div class="cwk-t">2:00 &ndash; 3:00 pm ET</div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd"><b>WED</b><span>Dec 30</span></div>
+      <div class="cwk-call cwk-soon cwk-blue">
+        <div class="cwk-n">Funnels, Ads, Sales, Marketing</div><div class="cwk-h">Warren McKee</div>
+        <div class="cwk-t">8:00 &ndash; 10:00 am PT</div><div class="cwk-t">11:00 am &ndash; 1:00 pm ET</div>
+        <div class="cwk-badge">Link Coming Soon</div></div>
+      <div class="cwk-call cwk-soon cwk-navy">
+        <div class="cwk-n">Accelerator Office Hours</div><div class="cwk-h">Warren McKee</div>
+        <div class="cwk-t">11:00 am &ndash; 1:00 pm PT</div><div class="cwk-t">2:00 &ndash; 4:00 pm ET</div>
+        <div class="cwk-badge">Link Coming Soon</div></div>
+      <a class="cwk-call cwk-sky" href="https://us06web.zoom.us/j/85154174133?pwd=xb1hnaNfqqwWdawqAMrJNvfD8b1VkC.1" target="_blank" rel="noopener noreferrer">
+        <div class="cwk-n">One to Many Marketing Training</div><div class="cwk-h">Logan &amp; Amanda</div>
+        <div class="cwk-t">12:00 &ndash; 1:00 pm PT</div><div class="cwk-t">3:00 &ndash; 4:00 pm ET</div></a>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd"><b>THU</b><span>Dec 31</span></div>
+      <div class="cwk-none cwk-holiday cwk-hol-ny"><div class="cwk-hol-e" aria-hidden="true">🎉</div><div class="cwk-hol-n">Holiday Closure &ndash; Happy New Year!</div><div class="cwk-hol-d">No live coaching calls, training sessions, or office hours. Wishing you a wonderful New Year!</div></div>
+    </div>
+
+    <div class="cwk-day">
+      <div class="cwk-dayhd"><b>FRI</b><span>Jan 1</span></div>
+      <div class="cwk-none cwk-holiday cwk-hol-ny"><div class="cwk-hol-e" aria-hidden="true">🎉</div><div class="cwk-hol-n">Holiday Closure &ndash; Happy New Year!</div><div class="cwk-hol-d">No live coaching calls, training sessions, or office hours. Wishing you a wonderful New Year!</div></div>
+    </div>
+
+  </div>
+    </div>
   </div>
 
   <p class="cwk-foot">All times are Pacific (PT) with Eastern (ET) shown. All calls are subject to change or removal at any time based on student need and team capacity.</p>
@@ -427,7 +346,7 @@ a.cwk-call:hover { transform: translateY(-3px); }
 </div>
 
 <script>
-try { var n = new Date(); if (n >= new Date(2026, 11, 12)) document.getElementById('cwk-wk6').checked = true; else if (n >= new Date(2026, 11, 5)) document.getElementById('cwk-wk5').checked = true; else if (n >= new Date(2026, 10, 28)) document.getElementById('cwk-wk4').checked = true; else if (n >= new Date(2026, 10, 21)) document.getElementById('cwk-wk3').checked = true; else if (n >= new Date(2026, 10, 14)) document.getElementById('cwk-wk2').checked = true; } catch (e) {}
+try { var n = new Date(); if (n >= new Date(2026, 11, 27)) document.getElementById('cwk-wk7').checked = true; else if (n >= new Date(2026, 11, 20)) document.getElementById('cwk-wk6').checked = true; } catch (e) {}
 </script>
 <script>
 (function(){var h=document.getElementById('cwk-scrollhint');if(!h)return;
