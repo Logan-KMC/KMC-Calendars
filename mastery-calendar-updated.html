@@ -64,26 +64,38 @@ html,body{margin:0;padding:0;background:#F6F4FA;}
   white-space: nowrap; color: #fff; background: rgba(255,255,255,.18); padding: 4px 9px; border-radius: 999px; }
 .kmcal-banner .kmcal-ttl { font-size: clamp(12px,1.2vw,16px); font-weight: 700; color: #fff; letter-spacing: -.01em; }
 .kmcal-banner .kmcal-txt { font-size: clamp(9.5px,.92vw,12px); font-weight: 500; color: rgba(255,255,255,.82); }
+/* 3D look for the Skin in the Game banner */
+.kmcal-banner { position: relative; overflow: hidden; border-radius: 14px; background: linear-gradient(180deg,#6A3AA0 0%,#4B2270 55%,#341650 100%);
+  box-shadow: 0 4px 0 #24103A, 0 12px 18px -8px rgba(40,15,70,.55), inset 0 1px 0 rgba(255,255,255,.35), inset 0 -6px 10px rgba(0,0,0,.14); }
+.kmcal-banner::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 46%; background: linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0)); pointer-events: none; }
+.kmcal-banner > * { position: relative; z-index: 1; }
+.kmcal-banner:hover { transform: translateY(-2px); box-shadow: 0 6px 0 #24103A, 0 14px 20px -8px rgba(40,15,70,.55), inset 0 1px 0 rgba(255,255,255,.35), inset 0 -6px 10px rgba(0,0,0,.14); }
 .kmcal-week { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(6px,.7vw,11px);
   margin-top: clamp(8px,1.1vw,16px); align-items: start; }
-.kmcal-day { display: flex; flex-direction: column; gap: clamp(4px,.5vw,7px); }
-.kmcal-dayhd { display: flex; align-items: baseline; justify-content: space-between; gap: 4px;
-  padding: 0 1px clamp(4px,.6vw,8px); border-bottom: 2px solid #EAECF0; }
-.kmcal-dayhd b { font-size: clamp(12px,1.35vw,17px); font-weight: 800; letter-spacing: .04em; }
-.kmcal-dayhd i { font-style: normal; font-size: clamp(8.5px,.75vw,10.5px); font-weight: 700; letter-spacing: .08em; color: #475467; }
-.kmcal-call { display: block; padding: clamp(7px,.85vw,11px) clamp(8px,.9vw,12px); border-radius: 10px;
-  text-decoration: none; color: #fff; box-shadow: 0 1px 3px rgba(16,24,40,.09); transition: transform .16s ease, box-shadow .16s ease; }
-.kmcal-call:hover { transform: translateY(-3px); }
-.kmcal-call .kmcal-n { font-size: clamp(10.5px,1.02vw,13.5px); line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
-.kmcal-call .kmcal-t { font-size: clamp(9.5px,.9vw,11.5px); line-height: 1.35; font-weight: 500; margin-top: 2px; color: rgba(255,255,255,.88); }
-.kmcal-call .kmcal-badge { display: inline-block; margin-top: 5px; padding: 2px 7px; border-radius: 999px;
-  background: rgba(255,255,255,.22); font-size: clamp(8.5px,.74vw,10px); font-weight: 600; letter-spacing: .03em; }
-.kmcal-pink { background: #EC1C82; } .kmcal-pink:hover { box-shadow: 0 12px 24px rgba(236,28,130,.32); }
-.kmcal-navy { background: #2E3192; } .kmcal-navy:hover { box-shadow: 0 12px 24px rgba(46,49,146,.32); }
-.kmcal-green { background: #7CB929; } .kmcal-green:hover { box-shadow: 0 12px 24px rgba(124,185,41,.36); }
-.kmcal-purple { background: #7B5AA6; } .kmcal-purple:hover { box-shadow: 0 12px 24px rgba(123,90,166,.34); }
-.kmcal-orange { background: #F7861F; } .kmcal-orange:hover { box-shadow: 0 12px 24px rgba(247,134,31,.34); }
-.kmcal-blue { background: #29ABE2; } .kmcal-blue:hover { box-shadow: 0 12px 24px rgba(41,171,226,.34); }
+.kmcal-day { display: flex; flex-direction: column; gap: clamp(6px,.7vw,9px); }
+/* 3D glossy look (Dec 2026): raised gradient call blocks + navy day bars, same style as the Marketing BOSS page */
+.kmcal-dayhd { display: flex; align-items: center; justify-content: space-between; gap: 4px;
+  padding: clamp(6px,.8vw,10px) clamp(8px,1vw,12px); border-radius: 10px; color: #fff;
+  background: linear-gradient(180deg,#27508F 0%,#0F2B5C 55%,#0A1D45 100%);
+  box-shadow: 0 3px 0 #061330, 0 8px 14px -6px rgba(10,29,69,.55), inset 0 1px 0 rgba(255,255,255,.28); text-shadow: 0 1px 2px rgba(0,0,0,.35); }
+.kmcal-dayhd b { font-size: clamp(12px,1.35vw,17px); font-weight: 800; letter-spacing: .06em; }
+.kmcal-dayhd i { font-style: normal; font-size: clamp(9px,.8vw,11px); font-weight: 700; letter-spacing: .06em; color: rgba(255,255,255,.8); }
+.kmcal-call { position: relative; display: block; overflow: hidden; text-align: center; padding: clamp(8px,.95vw,12px) clamp(8px,.9vw,12px) clamp(9px,1.1vw,14px);
+  border-radius: 14px; text-decoration: none; color: #fff; --c1:#4FC3F2; --c2:#1A8CC4; --edge:#0F6490;
+  background: linear-gradient(180deg,var(--c1) 0%,var(--c2) 100%);
+  box-shadow: 0 4px 0 var(--edge), 0 12px 18px -8px rgba(15,30,70,.55), inset 0 1px 0 rgba(255,255,255,.5), inset 0 -6px 10px rgba(0,0,0,.14);
+  transition: transform .12s ease, box-shadow .12s ease; }
+.kmcal-call::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 46%;
+  background: linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,0)); border-radius: 14px 14px 40% 40% / 14px 14px 18px 18px; pointer-events: none; }
+.kmcal-call > * { position: relative; z-index: 1; }
+a.kmcal-call:hover { transform: translateY(-2px); }
+a.kmcal-call:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge), 0 6px 10px -6px rgba(15,30,70,.5), inset 0 1px 0 rgba(255,255,255,.5), inset 0 -6px 10px rgba(0,0,0,.14); }
+.kmcal-call .kmcal-n { font-size: clamp(10.5px,1.02vw,13.5px); line-height: 1.2; font-weight: 800; letter-spacing: -.01em; text-shadow: 0 1px 2px rgba(0,0,0,.3); }
+.kmcal-call .kmcal-t { font-size: clamp(9.5px,.9vw,11.5px); line-height: 1.35; font-weight: 500; margin-top: 3px; color: rgba(255,255,255,.92); }
+.kmcal-call .kmcal-badge { display: inline-block; margin-top: 6px; padding: 2px 9px; border-radius: 10px; background: rgba(255,255,255,.95); color: #12285E;
+  font-size: clamp(8.5px,.76vw,10px); line-height: 1.35; font-weight: 800; letter-spacing: .02em; text-shadow: none; box-shadow: 0 1px 2px rgba(0,0,0,.2); }
+.kmcal-blue{--c1:#4FC3F2;--c2:#1A8CC4;--edge:#0F6490;} .kmcal-pink{--c1:#FF4DA6;--c2:#D4107A;--edge:#98085A;} .kmcal-navy{--c1:#4A4FC4;--c2:#272A87;--edge:#181A5C;} .kmcal-green{--c1:#9BD43E;--c2:#5E9A12;--edge:#437008;} .kmcal-purple{--c1:#9877C4;--c2:#5E3F8A;--edge:#3F2862;} .kmcal-orange{--c1:#FFA03F;--c2:#EE6F0A;--edge:#B24E00;} .kmcal-indigo{--c1:#6A3AA0;--c2:#4B2270;--edge:#2C1346;} .kmcal-red{--c1:#FF6A55;--c2:#D12E19;--edge:#8F1B0C;} .kmcal-lime{--c1:#C3DE3A;--c2:#8FAE0E;--edge:#637A07;}
+.kmcal-call.kmcal-soon::before { display: none; }
 .kmcal-call.kmcal-soon { background: #F2F2F4; border: 1px dashed #C9CDD4; color: #475467; box-shadow: none; }
 .kmcal-call.kmcal-soon:hover { transform: none; }
 .kmcal-call.kmcal-soon .kmcal-n { color: #344054; }

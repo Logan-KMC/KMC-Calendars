@@ -23,15 +23,21 @@ html,body{margin:0;padding:0;background:#F3F1FA;}
 .cwk-brand b{font-size:13px;font-weight:800;}
 .cwk-brand em{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#29ABE2;}
 .cwk-week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px;margin-top:16px;align-items:start;}
-.cwk-day{display:flex;flex-direction:column;gap:7px;}
-.cwk-dayhd{text-align:center;padding-bottom:8px;border-bottom:2px solid #EAECF0;font-size:15px;font-weight:800;letter-spacing:.06em;color:#101828;}
-.cwk-call{display:block;padding:10px 12px;border-radius:10px;text-decoration:none;color:#fff;box-shadow:0 1px 3px rgba(16,24,40,.09);}
-.cwk-call .cwk-n{font-size:12.5px;line-height:1.25;font-weight:700;}
-.cwk-call .cwk-t{font-size:11px;line-height:1.35;font-weight:500;margin-top:2px;color:rgba(255,255,255,.88);}
-.cwk-call .cwk-badge{display:inline-block;margin-top:5px;padding:2px 7px;border-radius:999px;background:rgba(255,255,255,.22);font-size:9.5px;font-weight:600;}
-.cwk-pink{background:#EC1C82;} .cwk-navy{background:#2E3192;} .cwk-green{background:#7CB929;}
-.cwk-purple{background:#7B5AA6;} .cwk-orange{background:#F7861F;} .cwk-blue{background:#29ABE2;}
-.cwk-indigo{background:#4B2270;} .cwk-red{background:#E4432D;}
+.cwk-day{display:flex;flex-direction:column;gap:9px;}
+/* 3D glossy look (Dec 2026): raised gradient call blocks + navy day bars, same style as the Marketing BOSS page */
+.cwk-dayhd{text-align:center;padding:10px 6px;border-radius:10px;font-size:15px;font-weight:800;letter-spacing:.08em;color:#fff;background:linear-gradient(180deg,#27508F 0%,#0F2B5C 55%,#0A1D45 100%);box-shadow:0 3px 0 #061330,0 8px 14px -6px rgba(10,29,69,.55),inset 0 1px 0 rgba(255,255,255,.28);text-shadow:0 1px 2px rgba(0,0,0,.35);}
+.cwk-call{position:relative;display:block;overflow:hidden;text-align:center;padding:12px 12px 14px;border-radius:14px;text-decoration:none;color:#fff;--c1:#4FC3F2;--c2:#1A8CC4;--edge:#0F6490;background:linear-gradient(180deg,var(--c1) 0%,var(--c2) 100%);box-shadow:0 4px 0 var(--edge),0 12px 18px -8px rgba(15,30,70,.55),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -6px 10px rgba(0,0,0,.14);transition:transform .12s ease,box-shadow .12s ease;}
+.cwk-call::before{content:"";position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,0));border-radius:14px 14px 40% 40% / 14px 14px 18px 18px;pointer-events:none;}
+.cwk-call>*{position:relative;z-index:1;}
+a.cwk-call:hover{transform:translateY(-2px);}
+a.cwk-call:active{transform:translateY(3px);box-shadow:0 1px 0 var(--edge),0 6px 10px -6px rgba(15,30,70,.5),inset 0 1px 0 rgba(255,255,255,.5),inset 0 -6px 10px rgba(0,0,0,.14);}
+.cwk-call .cwk-n{font-size:13px;line-height:1.2;font-weight:800;text-shadow:0 1px 2px rgba(0,0,0,.3);}
+.cwk-call .cwk-t{font-size:11.5px;line-height:1.35;font-weight:500;margin-top:3px;color:rgba(255,255,255,.92);}
+.cwk-call .cwk-badge{display:inline-block;margin-top:6px;padding:2px 9px;border-radius:10px;background:rgba(255,255,255,.95);color:#12285E;font-size:9.5px;line-height:1.35;font-weight:800;letter-spacing:.02em;text-shadow:none;box-shadow:0 1px 2px rgba(0,0,0,.2);}
+.cwk-blue{--c1:#4FC3F2;--c2:#1A8CC4;--edge:#0F6490;} .cwk-pink{--c1:#FF4DA6;--c2:#D4107A;--edge:#98085A;} .cwk-navy{--c1:#4A4FC4;--c2:#272A87;--edge:#181A5C;} .cwk-green{--c1:#9BD43E;--c2:#5E9A12;--edge:#437008;} .cwk-purple{--c1:#9877C4;--c2:#5E3F8A;--edge:#3F2862;} .cwk-orange{--c1:#FFA03F;--c2:#EE6F0A;--edge:#B24E00;} .cwk-indigo{--c1:#6A3AA0;--c2:#4B2270;--edge:#2C1346;} .cwk-red{--c1:#FF6A55;--c2:#D12E19;--edge:#8F1B0C;} .cwk-lime{--c1:#C3DE3A;--c2:#8FAE0E;--edge:#637A07;}
+.cwk-call.cwk-soon::before,.cwk-call.cwk-alert::before{display:none;}
+.cwk-call.cwk-alert{text-align:left;}
+@media (min-width:621px) and (max-width:900px){.cwk-dayhd{font-size:12px;letter-spacing:.03em;padding:8px 2px;} .cwk-call{padding:9px 7px 11px;border-radius:12px;} .cwk-call .cwk-n{font-size:11.5px;} .cwk-call .cwk-t{font-size:10px;} .cwk-call .cwk-badge{font-size:8.5px;padding:1px 6px;}}
 .cwk-call.cwk-soon{background:#F2F2F4;border:1px dashed #C9CDD4;color:#475467;box-shadow:none;}
 .cwk-call.cwk-soon .cwk-n{color:#344054;}
 .cwk-call.cwk-soon .cwk-t{color:#667085;}
@@ -44,6 +50,11 @@ html,body{margin:0;padding:0;background:#F3F1FA;}
 .cwk-banner .cwk-tag{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:#fff;background:rgba(255,255,255,.18);padding:4px 9px;border-radius:999px;}
 .cwk-banner .cwk-ttl{font-size:14px;font-weight:700;color:#fff;letter-spacing:-.01em;}
 .cwk-banner .cwk-txt{font-size:11.5px;font-weight:500;color:rgba(255,255,255,.82);}
+/* 3D look for the Skin in the Game banner */
+.cwk-banner{position:relative;overflow:hidden;border-radius:14px;background:linear-gradient(180deg,#6A3AA0 0%,#4B2270 55%,#341650 100%);box-shadow:0 4px 0 #24103A,0 12px 18px -8px rgba(40,15,70,.55),inset 0 1px 0 rgba(255,255,255,.35),inset 0 -6px 10px rgba(0,0,0,.14);}
+.cwk-banner::before{content:"";position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0));pointer-events:none;}
+.cwk-banner>*{position:relative;z-index:1;}
+.cwk-banner:hover{transform:translateY(-2px);box-shadow:0 6px 0 #24103A,0 14px 20px -8px rgba(40,15,70,.55),inset 0 1px 0 rgba(255,255,255,.35),inset 0 -6px 10px rgba(0,0,0,.14);}
 .cwk-modal-overlay{display:none;position:fixed;inset:0;background:rgba(16,24,40,.55);z-index:999;align-items:center;justify-content:center;padding:20px;}
 .cwk-modal-overlay.cwk-open{display:flex;}
 .cwk-modal{position:relative;width:100%;max-width:640px;max-height:86vh;overflow-y:auto;background:#fff;border-radius:16px;padding:clamp(18px,2.4vw,28px);font-family:Poppins,"Segoe UI",Helvetica,Arial,sans-serif;box-shadow:0 30px 60px -20px rgba(16,24,40,.5);}

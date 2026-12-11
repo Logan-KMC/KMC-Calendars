@@ -46,6 +46,8 @@ Every file except Mastery uses the `cwk-` class prefix. Mastery uses `kmcal-` fo
 
 Five day columns (`cwk-day`, MON to FRI). Each call is `<a class="cwk-call cwk-<color>" href="...">` containing a name (`cwk-n`), a time (`cwk-t`), and optionally a `cwk-badge`. Order calls in a day by start time. Convention: Coaching Calls are `cwk-pink`, Mashore Method Office Hours are `cwk-navy`.
 
+**3D look (added Dec 11, 2026, user request).** Every calendar except `marketing-boss-training-calendar.html` and the mockup files has the raised glossy style from the Marketing BOSS page: gradient call blocks with a dark bottom edge and a shine, navy 3D day bars, and a 3D Skin in the Game banner. It is all CSS (the HTML of the calls did not change). Colors are set per class with three variables (`--c1` top, `--c2` bottom, `--edge` bottom edge) in the `/* 3D glossy look */` block of each file; to add a new color, add one `.cwk-<name>{--c1:..;--c2:..;--edge:..;}` rule there. `cwk-soon` and `cwk-alert` cards are deliberately flat. The Marketing BOSS training page was left out because its background image was still being decided, so restyle it only when the user asks. The KMO page has tighter card padding than the others so its full height still fits a 1000 px iframe; check page height when adding calls to it.
+
 For time zones, match the label the file already uses (`PT` in most files, `PST` in Boss and 30 Day Success Plan).
 
 ## Hard rules (each one prevents a bug that already happened)
