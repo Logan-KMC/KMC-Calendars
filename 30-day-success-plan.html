@@ -67,7 +67,8 @@ html,body{margin:0;padding:0;background:#F3F1FA;}
 
   <p class="cwk-note"><b>Reminder:</b> Have your camera on or full name displayed to avoid removal. Names like &ldquo;iPhone,&rdquo; and AI notetakers are not allowed. Raise your hand for help and have the platform you need open and ready.</p>
 
-  <a class="cwk-banner" href="https://us06web.zoom.us/j/86544260603?pwd=LpoFV0XuKS5f14wSyCTcCI9ZPvHOF7.1" target="_blank" rel="noopener noreferrer">
+  <!-- SKIN IN THE GAME: hidden until Mon Jan 4, 2027 (user request Dec 11, 2026). The script at the bottom shows it automatically on Jan 4. -->
+  <a class="cwk-banner" id="cwk-sitg" style="display:none" href="https://us06web.zoom.us/j/86544260603?pwd=LpoFV0XuKS5f14wSyCTcCI9ZPvHOF7.1" target="_blank" rel="noopener noreferrer">
     <span class="cwk-tag">Every Day</span>
     <span class="cwk-ttl">Skin in the Game</span>
     <span class="cwk-txt">Host: Sarah Arlington &middot; 7:30 am &ndash; click to join</span>
@@ -110,6 +111,14 @@ html,body{margin:0;padding:0;background:#F3F1FA;}
 
 </div>
 </div>
+
+<script>
+  // Show the Skin in the Game banner starting Monday, Jan 4, 2027 (month index 0 = January).
+  (function () {
+    var b = document.getElementById('cwk-sitg');
+    if (b && new Date() >= new Date(2027, 0, 4)) { b.style.display = ''; }
+  })();
+</script>
 
 </body>
 </html>
