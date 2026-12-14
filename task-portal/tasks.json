@@ -1,6 +1,6 @@
 {
- "updatedAt": 1797272922455,
- "appliedThrough": 0,
+ "updatedAt": 1797273471759,
+ "appliedThrough": 1797273326761,
  "tasks": {
   "g-jackie-dns": {
    "title": "Message Jerry about Jackie Tidmarsh's DNS records (Measure Method to Vercel)",
@@ -30,14 +30,6 @@
    "from": "Dina",
    "due": "2026-12-17",
    "createdAt": 1796945071000
-  },
-  "g-portal-build": {
-   "title": "Build my task portal (this page): auto-refresh from Slack, email and meetings, plus my pictures",
-   "status": "working",
-   "note": "v1 is live. Next: scheduled refresh, add my AI pictures, decide how Dina and the team get view access.",
-   "source": "granola",
-   "from": "Dina, Dec 10",
-   "createdAt": 1796945067000
   },
   "g-success-cal": {
    "title": "Update the Success Plan calendar after Sarah's call: remove Dec 11, add back Jan 4",
