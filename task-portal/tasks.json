@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797283423472,
+ "updatedAt": 1797283503805,
  "appliedThrough": 1797273326761,
  "tasks": {
   "g-jackie-dns": {
@@ -515,51 +515,51 @@
  },
  "events": {
   "e0": {
-   "title": "Huddle",
-   "start": 1797004800000,
-   "end": 1797008400000,
+   "title": "Regular Mastery Office Hours",
+   "start": 1797530400000,
+   "end": 1797534000000,
    "hidden": false
   },
   "e1": {
-   "title": "Mastermind BOSS Office Hours with Jerry",
-   "start": 1797004800000,
-   "end": 1797008400000,
+   "title": "Regular Mastery Office Hours",
+   "start": 1797615000000,
+   "end": 1797620400000,
    "hidden": false
   },
   "e2": {
-   "title": "Regular Mastery Office Hours",
-   "start": 1797010200000,
-   "end": 1797015600000,
+   "title": "Magazine Skill Follow-Up (Doug and Ronnie)",
+   "start": 1797620400000,
+   "end": 1797624000000,
    "hidden": false
   },
   "e3": {
-   "title": "Magazine Skill Follow-Up (Doug and Ronnie)",
-   "start": 1797015600000,
-   "end": 1797019200000,
+   "title": "KMC AI Showcase",
+   "start": 1797534000000,
+   "end": 1797537600000,
    "hidden": false
   },
   "e4": {
-   "title": "Ads Creation Masterclass",
-   "start": 1797019200000,
-   "end": 1797022800000,
+   "title": "Huddle",
+   "start": 1797609600000,
+   "end": 1797613200000,
    "hidden": false
   },
   "e5": {
-   "title": "Monday Huddle with Dina, Logan, & Amanda",
-   "start": 1797264000000,
-   "end": 1797267600000,
+   "title": "Ads Creation Masterclass",
+   "start": 1797624000000,
+   "end": 1797627600000,
    "hidden": false
   },
   "e6": {
-   "title": "Huddle",
-   "start": 1797282000000,
-   "end": 1797283800000,
-   "hidden": false
-  },
-  "e7": {
    "title": "Weekly Working MM Cleanup",
    "start": 1797361200000,
    "end": 1797364800000,
+   "hidden": false
+  },
+  "e7": {
+   "title": "Mastermind Q&A",
+   "start": 1797526800000,
+   "end": 1797530400000,
    "hidden": false
   },
   "e8": {
@@ -569,87 +569,51 @@
    "hidden": false
   },
   "e9": {
-   "title": "One-to-Many Marketing Training (with Amanda)",
-   "start": 1797451200000,
-   "end": 1797454800000,
-   "hidden": false
-  },
-  "e10": {
-   "title": "AI Alignment",
-   "start": 1797523200000,
-   "end": 1797525000000,
-   "hidden": false
-  },
-  "e11": {
-   "title": "Team Handoff",
-   "start": 1797525000000,
-   "end": 1797526800000,
-   "hidden": false
-  },
-  "e12": {
-   "title": "Mastermind Q&A",
-   "start": 1797526800000,
-   "end": 1797530400000,
-   "hidden": false
-  },
-  "e13": {
-   "title": "Regular Mastery Office Hours",
-   "start": 1797530400000,
-   "end": 1797534000000,
-   "hidden": false
-  },
-  "e14": {
-   "title": "KMC AI Showcase",
-   "start": 1797534000000,
-   "end": 1797537600000,
-   "hidden": false
-  },
-  "e15": {
    "title": "BOSS Office Hours",
    "start": 1797534000000,
    "end": 1797537600000,
    "hidden": false
   },
-  "e16": {
-   "title": "Huddle",
-   "start": 1797609600000,
-   "end": 1797613200000,
-   "hidden": false
-  },
-  "e17": {
-   "title": "Mastermind BOSS Office Hours with Jerry",
-   "start": 1797609600000,
-   "end": 1797613200000,
-   "hidden": false
-  },
-  "e18": {
-   "title": "Regular Mastery Office Hours",
-   "start": 1797615000000,
-   "end": 1797620400000,
-   "hidden": false
-  },
-  "e19": {
-   "title": "Magazine Skill Follow-Up (Doug and Ronnie)",
-   "start": 1797620400000,
-   "end": 1797624000000,
-   "hidden": false
-  },
-  "e20": {
-   "title": "Ads Creation Masterclass",
-   "start": 1797624000000,
-   "end": 1797627600000,
-   "hidden": false
-  },
-  "ecoq7tskojbrn8r3gq1tflbnias": {
+  "e10": {
    "title": "Power Hour with Vickee (covering)",
    "start": 1797861600000,
    "end": 1797865200000,
    "hidden": false
   },
-  "eqajc3s1gorgh8lejsnv9m7d19220261221t160000z": {
+  "e11": {
+   "title": "One-to-Many Marketing Training (with Amanda)",
+   "start": 1797451200000,
+   "end": 1797454800000,
+   "hidden": false
+  },
+  "e12": {
+   "title": "Mastermind BOSS Office Hours with Jerry",
+   "start": 1797609600000,
+   "end": 1797613200000,
+   "hidden": false
+  },
+  "e13": {
+   "title": "Team Handoff",
+   "start": 1797525000000,
+   "end": 1797526800000,
+   "hidden": false
+  },
+  "e14": {
+   "title": "Monday Huddle with Dina, Logan, & Amanda",
+   "start": 1797264000000,
+   "end": 1797267600000,
+   "hidden": false
+  },
+  "e15": {
    "title": "Monday Huddle with Dina, Logan, & Amanda",
    "start": 1797868800000,
    "end": 1797872400000,
+   "hidden": false
+  },
+  "e16": {
+   "title": "AI Alignment",
+   "start": 1797523200000,
+   "end": 1797525000000,
    "hidden": false
   }
  }
