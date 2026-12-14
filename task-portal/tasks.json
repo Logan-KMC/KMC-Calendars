@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797283269521,
+ "updatedAt": 1797283423472,
  "appliedThrough": 1797273326761,
  "tasks": {
   "g-jackie-dns": {
@@ -650,12 +650,6 @@
    "title": "Monday Huddle with Dina, Logan, & Amanda",
    "start": 1797868800000,
    "end": 1797872400000,
-   "hidden": false
-  },
-  "e2ldu6dmgjk3bbd3olm0ahtpvve20261221t210000z": {
-   "title": "Huddle",
-   "start": 1797886800000,
-   "end": 1797888600000,
    "hidden": false
   }
  }
