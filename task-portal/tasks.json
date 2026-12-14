@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797274284495,
+ "updatedAt": 1797278766648,
  "appliedThrough": 1797273326761,
  "tasks": {
   "g-jackie-dns": {
@@ -87,25 +87,26 @@
   "sp-l16-submit-self": {
    "key": "plan:l16-submit-self",
    "title": "Record Lesson 16 video: how to submit self-edited videos",
-   "status": "todo",
+   "status": "done",
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000,
-   "due": "2026-12-14"
+   "updatedAt": 1797277000000,
+   "due": "2026-12-14",
+   "doneAt": 1797277000000
   },
   "sp-l16-submit-team": {
    "key": "plan:l16-submit-team",
    "title": "Record Lesson 16 video: how to submit for our editing team (separate so it can be removed later)",
-   "status": "todo",
-   "note": "",
+   "status": "help",
+   "note": "Blocked: needs a payment link added to the video submission form (Jerry) before I record.",
    "source": "manual",
    "from": "Success Plan Rebuild",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000,
+   "updatedAt": 1797277000000,
    "due": "2026-12-14"
   },
   "sp-l15-editor-install": {
@@ -634,6 +635,24 @@
    "title": "Ads Creation Masterclass",
    "start": 1797624000000,
    "end": 1797627600000,
+   "hidden": false
+  },
+  "ecoq7tskojbrn8r3gq1tflbnias": {
+   "title": "Power Hour with Vickee (covering)",
+   "start": 1797861600000,
+   "end": 1797865200000,
+   "hidden": false
+  },
+  "eqajc3s1gorgh8lejsnv9m7d19220261221t160000z": {
+   "title": "Monday Huddle with Dina, Logan, & Amanda",
+   "start": 1797868800000,
+   "end": 1797872400000,
+   "hidden": false
+  },
+  "e2ldu6dmgjk3bbd3olm0ahtpvve20261221t210000z": {
+   "title": "Huddle",
+   "start": 1797886800000,
+   "end": 1797888600000,
    "hidden": false
   }
  }
