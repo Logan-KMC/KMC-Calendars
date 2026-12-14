@@ -1,29 +1,25 @@
 {
- "updatedAt": 1797271081812,
+ "updatedAt": 1797271787344,
  "tasks": {
   "g-jackie-dns": {
    "title": "Message Jerry about Jackie Tidmarsh's DNS records (Measure Method to Vercel)",
-   "status": "todo",
+   "status": "done",
    "note": "I emailed Measure Method already and have no reply yet.",
    "source": "granola",
    "from": "Team Handoff",
-   "createdAt": 1796920227000
+   "createdAt": 1796920227000,
+   "doneAt": 1797271444510,
+   "updatedAt": 1797271444510
   },
   "g-kim-loom": {
    "title": "Record a Loom of the Kim Hattaway access check so Dina can learn how to review student access",
-   "status": "todo",
-   "note": "",
+   "status": "done",
+   "note": "Done but with Dereck Hill instead, sent to her via Voxer",
    "source": "granola",
    "from": "Dina",
-   "createdAt": 1796945069000
-  },
-  "g-krista-thu": {
-   "title": "Tell Krista the Thursday call is confirmed for 11 AM",
-   "status": "todo",
-   "note": "Owner wasn't named in the notes. Confirm this one is mine.",
-   "source": "granola",
-   "from": "Dina",
-   "createdAt": 1796945070000
+   "createdAt": 1796945069000,
+   "doneAt": 1797271489593,
+   "updatedAt": 1797271489593
   },
   "g-onetomany": {
    "title": "Decide what happens to the One-to-Many Marketing call after next Thursday's session (drop for the break or keep to end of Feb)",
@@ -34,14 +30,6 @@
    "due": "2026-12-17",
    "createdAt": 1796945071000
   },
-  "g-pics": {
-   "title": "Send Claude my AI-generated pictures for the portal (working, thumbs-up, panic)",
-   "status": "todo",
-   "note": "",
-   "source": "granola",
-   "from": "Dina, Dec 10",
-   "createdAt": 1796945067000
-  },
   "g-portal-build": {
    "title": "Build my task portal (this page): auto-refresh from Slack, email and meetings, plus my pictures",
    "status": "working",
@@ -50,54 +38,36 @@
    "from": "Dina, Dec 10",
    "createdAt": 1796945067000
   },
-  "g-rex-hours": {
-   "title": "Contact Rex to find out who is hosting the Measure Method office hours",
-   "status": "todo",
-   "note": "",
-   "source": "granola",
-   "from": "Team Handoff",
-   "createdAt": 1796920228000
-  },
-  "g-san-diego": {
-   "title": "Ask Chrissy to reschedule the San Diego event briefing and get me up to speed",
-   "status": "todo",
-   "note": "From Dec 4. Keep Dina in the loop.",
-   "source": "granola",
-   "from": "Dina, Dec 4",
-   "createdAt": 1796417189000
-  },
   "g-success-cal": {
    "title": "Update the Success Plan calendar after Sarah's call: remove Dec 11, add back Jan 4",
-   "status": "todo",
+   "status": "done",
    "note": "",
    "source": "granola",
    "from": "Dina",
    "due": "2026-12-11",
-   "createdAt": 1796945068000
+   "createdAt": 1796945068000,
+   "doneAt": 1797271465606,
+   "updatedAt": 1797271465606
   },
   "g-zoom-links": {
    "title": "Audit and renew the Zoom links that expire at the end of the month, ahead of January",
-   "status": "todo",
+   "status": "working",
    "note": "From Dec 4. Confirm whether this is already done.",
    "source": "granola",
    "from": "Dina, Dec 4",
-   "createdAt": 1796417188000
-  },
-  "g-zoom-loom": {
-   "title": "Film a Loom on Zoom host tools (spotlight, timer, breakout rooms) for Brian, Jennifer and Dina",
-   "status": "todo",
-   "note": "From Dec 4. Confirm whether this is already done.",
-   "source": "granola",
-   "from": "Dina, Dec 4",
-   "createdAt": 1796417187000
+   "createdAt": 1796417188000,
+   "doneAt": null,
+   "updatedAt": 1797271430007
   },
   "s-brittany-login": {
    "title": "Look into Brittany's academy login: she says her email isn't registered",
-   "status": "todo",
+   "status": "working",
    "note": "",
    "source": "slack",
    "from": "Sheril Ackley",
-   "createdAt": 1797005127000
+   "createdAt": 1797005127000,
+   "doneAt": null,
+   "updatedAt": 1797271514420
   },
   "sp-reply-worksheets": {
    "key": "plan:reply-worksheets",
@@ -106,6 +76,7 @@
    "note": "Vickee is holding her intro scripts until she hears back.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000
   },
@@ -116,6 +87,7 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000
   },
@@ -126,8 +98,10 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-l16-submit-team": {
    "key": "plan:l16-submit-team",
@@ -136,8 +110,10 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-l15-editor-install": {
    "key": "plan:l15-editor-install",
@@ -146,6 +122,7 @@
    "note": "ON HOLD. Vincent (Dec 9): he and Jerry are moving the editor onto the server, so students will use a different route instead of the .exe installers. Record after they finish.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000
   },
@@ -156,6 +133,7 @@
    "note": "It is still on Jerry's Dec 10 list.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000
   },
@@ -166,6 +144,7 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000
   },
@@ -176,8 +155,10 @@
    "note": "Scripts written: My-Work/BOSS-Homework-Help-Video-Scripts.md. Videos: Dream Client Blueprint, Brand Kit, Why Choose You, Pick Your Neighborhood, Daily Sheet. R.O.A.D.S. and R.A.C.E.S. was cut, so no video. Test each phrase on a student BOSS install first.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-l29-intro": {
    "key": "plan:l29-intro",
@@ -186,8 +167,10 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-edit-welcome": {
    "key": "plan:edit-welcome",
@@ -196,6 +179,7 @@
    "note": "If the cut is not clean, tell Vickee.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000
   },
@@ -206,8 +190,10 @@
    "note": "If the cut is not clean, tell Vickee.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-edit-enthusiasm": {
    "key": "plan:edit-enthusiasm",
@@ -216,8 +202,10 @@
    "note": "If the cut is not clean, tell Vickee.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-meet-amanda-film": {
    "key": "plan:meet-amanda-film",
@@ -226,6 +214,7 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000
   },
@@ -236,6 +225,7 @@
    "note": "Video: https://share.voomly.com/v/Zp1IgV7gnh7O0lnNAosztIjVCkgYgTO9DIx0GTd2AMagFiVsa",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000
   },
@@ -246,8 +236,10 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-l4-orientation": {
    "key": "plan:l4-orientation",
@@ -256,8 +248,10 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-empty-lesson-files": {
    "key": "plan:empty-lesson-files",
@@ -266,8 +260,10 @@
    "note": "With Amanda. Match by lesson name, since numbers may shift (the plan may grow to 47 to 49 lessons).",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-offer-niche": {
    "key": "plan:offer-niche",
@@ -276,8 +272,10 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-scripts-doc": {
    "key": "plan:scripts-doc",
@@ -286,8 +284,10 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-attach-files": {
    "key": "plan:attach-files",
@@ -296,18 +296,22 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-remove-leftovers": {
    "key": "plan:remove-leftovers",
    "title": "Remove leftovers students can see: \"ALEX ADD LINK HERE\", \"EDIT THIS ONE\", \"fillable PDF or Google Docs?\", the diet-book link, internal labels (Edison, Vincent, KMCV, KMRV), \"Copy of\" in file names",
    "status": "todo",
-   "note": "",
+   "note": "Vickee (Dec 14): disregard the diet book link.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-dupes": {
    "key": "plan:dupes",
@@ -316,8 +320,10 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-submit-link": {
    "key": "plan:submit-link",
@@ -326,6 +332,7 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000
   },
@@ -336,8 +343,10 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-resource-list": {
    "key": "plan:resource-list",
@@ -346,8 +355,10 @@
    "note": "Vickee assigned this to me in #success-plan-rebuild on Dec 9. Questions go to Jerry.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797098000000,
+   "due": "2026-12-14"
   },
   "sp-old-replay": {
    "key": "plan:old-replay",
@@ -356,6 +367,7 @@
    "note": "Vickee is recording the new one.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000
   },
@@ -366,6 +378,7 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000,
    "doneAt": 1796850000000
@@ -377,6 +390,7 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000,
    "doneAt": 1796914800000
@@ -388,6 +402,7 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000,
    "doneAt": 1796916600000
@@ -399,6 +414,7 @@
    "note": "Sent Dec 9, 4:55 PM.",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000,
    "doneAt": 1796856900000
@@ -410,6 +426,7 @@
    "note": "Video: https://share.voomly.com/v/Zp1IgV7gnh7O0lnNAosztIjVCkgYgTO9DIx0GTd2AMagFiVsa",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000,
    "doneAt": 1796868000000
@@ -421,6 +438,7 @@
    "note": "Live in onboarding (Dec 8).",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000,
    "doneAt": 1796752800000
@@ -432,9 +450,81 @@
    "note": "",
    "source": "manual",
    "from": "Success Plan Rebuild",
+   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000,
    "doneAt": 1796752800000
+  },
+  "s-sandiego-meeting": {
+   "status": "todo",
+   "note": "Tue Dec 15 or Wed Dec 16; time not set yet. Anthony is bringing a checklist: access, tracking, the ads, pages, follow-up and budget decisions. I'm free Tue except 11-12 PT and Wed after 10 PT.",
+   "source": "slack",
+   "createdAt": 1797271700000,
+   "updatedAt": 1797271700000,
+   "key": "slack:C0CSCBS3TNJ:sandiego-ads-meeting",
+   "title": "Meet with Chelsea, Kerri and Anthony on Zoom to plan the micro-budget ads for the San Diego in-person event",
+   "from": "Chelsea Hilt",
+   "sourceUrl": "https://kmchbk.slack.com/archives/C0CSCBS3TNJ/p1797262628348499",
+   "due": "2026-12-16"
+  },
+  "s-sandiego-ads": {
+   "status": "todo",
+   "note": "Starts after the planning meeting. Access, tracking, the ads, pages, follow-up and budget decisions need to be in place first.",
+   "source": "slack",
+   "createdAt": 1797271700000,
+   "updatedAt": 1797271700000,
+   "key": "slack:C0CSCBS3TNJ:sandiego-ads-run",
+   "title": "Run the micro-budget ads for the San Diego event (Jan 28-29)",
+   "from": "Chelsea Hilt",
+   "sourceUrl": "https://kmchbk.slack.com/archives/C0CSCBS3TNJ/p1797262628348499"
+  },
+  "s-replay-link": {
+   "status": "todo",
+   "note": "Dina asked in a group DM on Dec 14. No owner was named, so confirm this one is mine.",
+   "source": "slack",
+   "createdAt": 1797271700000,
+   "updatedAt": 1797271700000,
+   "key": "slack:C0CQ35UKLDR:replay-link-1214",
+   "title": "Add the boss-setup lesson 18-1 link with the 12/14 Mastermind recording replay",
+   "from": "Dina",
+   "sourceUrl": "https://kmchbk.slack.com/archives/C0CQ35UKLDR/p1797270255877439",
+   "due": "2026-12-14"
+  },
+  "sp-resources-tile": {
+   "status": "todo",
+   "note": "On Vickee's Dec 14 list for me.",
+   "source": "slack",
+   "createdAt": 1797271700000,
+   "updatedAt": 1797271700000,
+   "key": "plan:resources-tile",
+   "title": "Decide what goes in the BOSS Resources tile (it's empty right now) and send it to Jerry",
+   "from": "Success Plan Rebuild",
+   "sourceUrl": "https://kmchbk.slack.com/archives/C0CFDLYMUG3",
+   "due": "2026-12-14"
+  },
+  "sp-send-jimmy": {
+   "status": "todo",
+   "note": "On Vickee's Dec 14 list for me.",
+   "source": "slack",
+   "createdAt": 1797271700000,
+   "updatedAt": 1797271700000,
+   "key": "plan:send-jimmy-scripts",
+   "title": "Send Jimmy the 12 scripts so he can check that Krista's example videos are still current",
+   "from": "Success Plan Rebuild",
+   "sourceUrl": "https://kmchbk.slack.com/archives/C0CFDLYMUG3",
+   "due": "2026-12-14"
+  },
+  "sp-fb-rename": {
+   "status": "todo",
+   "note": "On Vickee's Dec 14 lists for me and Amanda.",
+   "source": "slack",
+   "createdAt": 1797271700000,
+   "updatedAt": 1797271700000,
+   "key": "plan:fb-rename",
+   "title": "Rename the Facebook group page to \"The KMC Success Plan\" (with Amanda)",
+   "from": "Success Plan Rebuild",
+   "sourceUrl": "https://kmchbk.slack.com/archives/C0CFDLYMUG3",
+   "due": "2026-12-14"
   }
  },
  "events": {
