@@ -1,0 +1,568 @@
+{
+ "updatedAt": 1797271081812,
+ "tasks": {
+  "g-jackie-dns": {
+   "title": "Message Jerry about Jackie Tidmarsh's DNS records (Measure Method to Vercel)",
+   "status": "todo",
+   "note": "I emailed Measure Method already and have no reply yet.",
+   "source": "granola",
+   "from": "Team Handoff",
+   "createdAt": 1796920227000
+  },
+  "g-kim-loom": {
+   "title": "Record a Loom of the Kim Hattaway access check so Dina can learn how to review student access",
+   "status": "todo",
+   "note": "",
+   "source": "granola",
+   "from": "Dina",
+   "createdAt": 1796945069000
+  },
+  "g-krista-thu": {
+   "title": "Tell Krista the Thursday call is confirmed for 11 AM",
+   "status": "todo",
+   "note": "Owner wasn't named in the notes. Confirm this one is mine.",
+   "source": "granola",
+   "from": "Dina",
+   "createdAt": 1796945070000
+  },
+  "g-onetomany": {
+   "title": "Decide what happens to the One-to-Many Marketing call after next Thursday's session (drop for the break or keep to end of Feb)",
+   "status": "todo",
+   "note": "Soft final session Dec 17. Promote it first.",
+   "source": "granola",
+   "from": "Dina",
+   "due": "2026-12-17",
+   "createdAt": 1796945071000
+  },
+  "g-pics": {
+   "title": "Send Claude my AI-generated pictures for the portal (working, thumbs-up, panic)",
+   "status": "todo",
+   "note": "",
+   "source": "granola",
+   "from": "Dina, Dec 10",
+   "createdAt": 1796945067000
+  },
+  "g-portal-build": {
+   "title": "Build my task portal (this page): auto-refresh from Slack, email and meetings, plus my pictures",
+   "status": "working",
+   "note": "v1 is live. Next: scheduled refresh, add my AI pictures, decide how Dina and the team get view access.",
+   "source": "granola",
+   "from": "Dina, Dec 10",
+   "createdAt": 1796945067000
+  },
+  "g-rex-hours": {
+   "title": "Contact Rex to find out who is hosting the Measure Method office hours",
+   "status": "todo",
+   "note": "",
+   "source": "granola",
+   "from": "Team Handoff",
+   "createdAt": 1796920228000
+  },
+  "g-san-diego": {
+   "title": "Ask Chrissy to reschedule the San Diego event briefing and get me up to speed",
+   "status": "todo",
+   "note": "From Dec 4. Keep Dina in the loop.",
+   "source": "granola",
+   "from": "Dina, Dec 4",
+   "createdAt": 1796417189000
+  },
+  "g-success-cal": {
+   "title": "Update the Success Plan calendar after Sarah's call: remove Dec 11, add back Jan 4",
+   "status": "todo",
+   "note": "",
+   "source": "granola",
+   "from": "Dina",
+   "due": "2026-12-11",
+   "createdAt": 1796945068000
+  },
+  "g-zoom-links": {
+   "title": "Audit and renew the Zoom links that expire at the end of the month, ahead of January",
+   "status": "todo",
+   "note": "From Dec 4. Confirm whether this is already done.",
+   "source": "granola",
+   "from": "Dina, Dec 4",
+   "createdAt": 1796417188000
+  },
+  "g-zoom-loom": {
+   "title": "Film a Loom on Zoom host tools (spotlight, timer, breakout rooms) for Brian, Jennifer and Dina",
+   "status": "todo",
+   "note": "From Dec 4. Confirm whether this is already done.",
+   "source": "granola",
+   "from": "Dina, Dec 4",
+   "createdAt": 1796417187000
+  },
+  "s-brittany-login": {
+   "title": "Look into Brittany's academy login: she says her email isn't registered",
+   "status": "todo",
+   "note": "",
+   "source": "slack",
+   "from": "Sheril Ackley",
+   "createdAt": 1797005127000
+  },
+  "sp-reply-worksheets": {
+   "key": "plan:reply-worksheets",
+   "title": "Reply in #success-plan-rebuild: are we making the Confidence worksheet and 10-day thought log, and is the newest Daily Sheet ready? (with Amanda)",
+   "status": "todo",
+   "note": "Vickee is holding her intro scripts until she hears back.",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-vickee-zoom-uploads": {
+   "key": "plan:vickee-zoom-uploads",
+   "title": "Check whether Vickee's four Dec 3 Zoom recordings were uploaded to Mashore Method; if not, upload them or tell her",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-l16-submit-self": {
+   "key": "plan:l16-submit-self",
+   "title": "Record Lesson 16 video: how to submit self-edited videos",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-l16-submit-team": {
+   "key": "plan:l16-submit-team",
+   "title": "Record Lesson 16 video: how to submit for our editing team (separate so it can be removed later)",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-l15-editor-install": {
+   "key": "plan:l15-editor-install",
+   "title": "Record Lesson 15 video: how to install the video editor",
+   "status": "help",
+   "note": "ON HOLD. Vincent (Dec 9): he and Jerry are moving the editor onto the server, so students will use a different route instead of the .exe installers. Record after they finish.",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-l15-tell-hold": {
+   "key": "plan:l15-tell-hold",
+   "title": "Tell Jerry and Vickee the editor install video is on hold and why",
+   "status": "todo",
+   "note": "It is still on Jerry's Dec 10 list.",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-l15-ask-vincent": {
+   "key": "plan:l15-ask-vincent",
+   "title": "Ask Vincent for the new editor walkthrough (the Dec 8 one in #success-plan-rebuild is out of date)",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-l4-boss-homework": {
+   "key": "plan:l4-boss-homework",
+   "title": "Record the BOSS homework-help videos for Lesson 4 (5 videos)",
+   "status": "working",
+   "note": "Scripts written: My-Work/BOSS-Homework-Help-Video-Scripts.md. Videos: Dream Client Blueprint, Brand Kit, Why Choose You, Pick Your Neighborhood, Daily Sheet. R.O.A.D.S. and R.A.C.E.S. was cut, so no video. Test each phrase on a student BOSS install first.",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-l29-intro": {
+   "key": "plan:l29-intro",
+   "title": "Record Lesson 29 intro video: Competitive Analysis + Market Research (1 to 2 min, explain that day's homework)",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-edit-welcome": {
+   "key": "plan:edit-welcome",
+   "title": "Edit \"Welcome to the Program\": cut the line crediting another coach for the success cycle",
+   "status": "todo",
+   "note": "If the cut is not clean, tell Vickee.",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-edit-dcb": {
+   "key": "plan:edit-dcb",
+   "title": "Edit \"Dream Client Blueprint\": cut the \"Julie\" avatar story",
+   "status": "todo",
+   "note": "If the cut is not clean, tell Vickee.",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-edit-enthusiasm": {
+   "key": "plan:edit-enthusiasm",
+   "title": "Edit \"Enthusiasm\": cut \"we've already done the seven levers\" and \"our next training is confidence\"",
+   "status": "todo",
+   "note": "If the cut is not clean, tell Vickee.",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-meet-amanda-film": {
+   "key": "plan:meet-amanda-film",
+   "title": "Meet with Amanda to split How to Film (she records her half)",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-film-send-jerry": {
+   "key": "plan:film-send-jerry",
+   "title": "Send the How to Film link to Jerry and tick it on the Task Force doc",
+   "status": "todo",
+   "note": "Video: https://share.voomly.com/v/Zp1IgV7gnh7O0lnNAosztIjVCkgYgTO9DIx0GTd2AMagFiVsa",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-l14-most-asked": {
+   "key": "plan:l14-most-asked",
+   "title": "Make Lesson 14: Most-Asked Video Questions (with Amanda)",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-l4-orientation": {
+   "key": "plan:l4-orientation",
+   "title": "Make Lesson 4: BOSS Orientation video (with Amanda; replaces Dina's stand-in tour)",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-empty-lesson-files": {
+   "key": "plan:empty-lesson-files",
+   "title": "Create the files for four empty lessons: Confidence worksheet (L18), 10-day thought log (L19), budget spreadsheet (L42), graduation checklist (L44)",
+   "status": "todo",
+   "note": "With Amanda. Match by lesson name, since numbers may shift (the plan may grow to 47 to 49 lessons).",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-offer-niche": {
+   "key": "plan:offer-niche",
+   "title": "Answer: does an \"Offer Niche\" lesson exist? (closest: \"Niche: Validate Before You Build\" and \"Riches Are in the Niches\")",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-scripts-doc": {
+   "key": "plan:scripts-doc",
+   "title": "Update the Scripts doc: \"Choose any 8 of these 12\", one set of placeholders ([Name], [Brokerage], [City]), label every hook",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-attach-files": {
+   "key": "plan:attach-files",
+   "title": "Attach the files the videos promise (Daily Sheet, Stop Snap & Switch book, Red/Blue Ocean part 1 slides, Dream Client prompt doc, slogan slides, budget spreadsheet) and Vickee's worksheets once she approves them",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-remove-leftovers": {
+   "key": "plan:remove-leftovers",
+   "title": "Remove leftovers students can see: \"ALEX ADD LINK HERE\", \"EDIT THIS ONE\", \"fillable PDF or Google Docs?\", the diet-book link, internal labels (Edison, Vincent, KMCV, KMRV), \"Copy of\" in file names",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-dupes": {
+   "key": "plan:dupes",
+   "title": "Delete duplicate files, drop the extra videos (keep one \"Why Use Video\"), and move the Facebook ad-budget slides out of Budgeting",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-submit-link": {
+   "key": "plan:submit-link",
+   "title": "Make \"Submit Videos Here\" easy to find on the submit lesson and in the Resource Links tile",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-success-calendar": {
+   "key": "plan:success-calendar",
+   "title": "Add every live call and its Zoom link to the Success Calendar",
+   "status": "todo",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-resource-list": {
+   "key": "plan:resource-list",
+   "title": "Write the Resource Links & Downloads list",
+   "status": "todo",
+   "note": "Vickee assigned this to me in #success-plan-rebuild on Dec 9. Questions go to Jerry.",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-old-replay": {
+   "key": "plan:old-replay",
+   "title": "Check the old orientation replay Dina spotted (Dec 9); make sure it is removed or clearly a placeholder",
+   "status": "todo",
+   "note": "Vickee is recording the new one.",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000
+  },
+  "sp-login": {
+   "key": "plan:login",
+   "title": "Get a login for the new Success Plan portal",
+   "status": "done",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000,
+   "doneAt": 1796850000000
+  },
+  "sp-review-day4": {
+   "key": "plan:review-day4",
+   "title": "Review Day 4 (BOSS install) in the Success Plan portal",
+   "status": "done",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000,
+   "doneAt": 1796914800000
+  },
+  "sp-review-resource": {
+   "key": "plan:review-resource",
+   "title": "Review the Resource & Links tile (placeholder videos)",
+   "status": "done",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000,
+   "doneAt": 1796916600000
+  },
+  "sp-mindset-link": {
+   "key": "plan:mindset-link",
+   "title": "Send Jerry the Mashore Method course link for Vickee's mindset recordings",
+   "status": "done",
+   "note": "Sent Dec 9, 4:55 PM.",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000,
+   "doneAt": 1796856900000
+  },
+  "sp-how-to-film": {
+   "key": "plan:how-to-film",
+   "title": "Record How to Film video (my half, Lessons 12-13)",
+   "status": "done",
+   "note": "Video: https://share.voomly.com/v/Zp1IgV7gnh7O0lnNAosztIjVCkgYgTO9DIx0GTd2AMagFiVsa",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000,
+   "doneAt": 1796868000000
+  },
+  "sp-fb-link": {
+   "key": "plan:fb-link",
+   "title": "Send Jerry the Facebook group link",
+   "status": "done",
+   "note": "Live in onboarding (Dec 8).",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000,
+   "doneAt": 1796752800000
+  },
+  "sp-orientation-zoom": {
+   "key": "plan:orientation-zoom",
+   "title": "Orientation Zoom link and time (Amanda sent it: Monday 8 AM Pacific)",
+   "status": "done",
+   "note": "",
+   "source": "manual",
+   "from": "Success Plan Rebuild",
+   "createdAt": 1797098000000,
+   "updatedAt": 1797098000000,
+   "doneAt": 1796752800000
+  }
+ },
+ "events": {
+  "e0": {
+   "title": "Huddle",
+   "start": 1797004800000,
+   "end": 1797008400000,
+   "hidden": false
+  },
+  "e1": {
+   "title": "Mastermind BOSS Office Hours with Jerry",
+   "start": 1797004800000,
+   "end": 1797008400000,
+   "hidden": false
+  },
+  "e2": {
+   "title": "Regular Mastery Office Hours",
+   "start": 1797010200000,
+   "end": 1797015600000,
+   "hidden": false
+  },
+  "e3": {
+   "title": "Magazine Skill Follow-Up (Doug and Ronnie)",
+   "start": 1797015600000,
+   "end": 1797019200000,
+   "hidden": false
+  },
+  "e4": {
+   "title": "Ads Creation Masterclass",
+   "start": 1797019200000,
+   "end": 1797022800000,
+   "hidden": false
+  },
+  "e5": {
+   "title": "Monday Huddle with Dina, Logan, & Amanda",
+   "start": 1797264000000,
+   "end": 1797267600000,
+   "hidden": false
+  },
+  "e6": {
+   "title": "Huddle",
+   "start": 1797282000000,
+   "end": 1797283800000,
+   "hidden": false
+  },
+  "e7": {
+   "title": "Weekly Working MM Cleanup",
+   "start": 1797361200000,
+   "end": 1797364800000,
+   "hidden": false
+  },
+  "e8": {
+   "title": "BOSS Office Hours",
+   "start": 1797361200000,
+   "end": 1797364800000,
+   "hidden": false
+  },
+  "e9": {
+   "title": "One-to-Many Marketing Training (with Amanda)",
+   "start": 1797451200000,
+   "end": 1797454800000,
+   "hidden": false
+  },
+  "e10": {
+   "title": "AI Alignment",
+   "start": 1797523200000,
+   "end": 1797525000000,
+   "hidden": false
+  },
+  "e11": {
+   "title": "Team Handoff",
+   "start": 1797525000000,
+   "end": 1797526800000,
+   "hidden": false
+  },
+  "e12": {
+   "title": "Mastermind Q&A",
+   "start": 1797526800000,
+   "end": 1797530400000,
+   "hidden": false
+  },
+  "e13": {
+   "title": "Regular Mastery Office Hours",
+   "start": 1797530400000,
+   "end": 1797534000000,
+   "hidden": false
+  },
+  "e14": {
+   "title": "KMC AI Showcase",
+   "start": 1797534000000,
+   "end": 1797537600000,
+   "hidden": false
+  },
+  "e15": {
+   "title": "BOSS Office Hours",
+   "start": 1797534000000,
+   "end": 1797537600000,
+   "hidden": false
+  },
+  "e16": {
+   "title": "Huddle",
+   "start": 1797609600000,
+   "end": 1797613200000,
+   "hidden": false
+  },
+  "e17": {
+   "title": "Mastermind BOSS Office Hours with Jerry",
+   "start": 1797609600000,
+   "end": 1797613200000,
+   "hidden": false
+  },
+  "e18": {
+   "title": "Regular Mastery Office Hours",
+   "start": 1797615000000,
+   "end": 1797620400000,
+   "hidden": false
+  },
+  "e19": {
+   "title": "Magazine Skill Follow-Up (Doug and Ronnie)",
+   "start": 1797620400000,
+   "end": 1797624000000,
+   "hidden": false
+  },
+  "e20": {
+   "title": "Ads Creation Masterclass",
+   "start": 1797624000000,
+   "end": 1797627600000,
+   "hidden": false
+  }
+ }
+}

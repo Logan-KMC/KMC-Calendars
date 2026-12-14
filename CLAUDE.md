@@ -101,3 +101,24 @@ Copy the simplest similar file (`boss-support-calendar.html` is a good template)
 - **TEMPORARY, Thu Dec 10, 2026 only: Boss Office Hours moved from 11:00 am-12:00 pm PST to 1:00-2:00 pm PST** on the Thursday of Boss (`boss-support-calendar.html`) and AI Mastermind. These pages are not dated, so the change must be reverted to 11:00 am-12:00 pm PST right after today (Dec 10). Revert it, then delete this line. Not changed: the two Marketing BOSS pages (their Week 4 Thursday Dec 10 has no office hours card) and BOSS Training and Support (its Thursday has no office hours card).
 
 - **30 Day Success Plan: Skin in the Game banner hidden until Mon Jan 4, 2027 (user request Dec 11, 2026).** The banner (Zoom `…j/86544260603`, host Sarah Arlington, 7:30 am) is still in `30-day-success-plan.html` as `<a id="cwk-sitg" style="display:none">`; a small script at the bottom shows it automatically on Jan 4, 2027, so no manual change is needed. After Jan 4, tidy up by removing the `style="display:none"`, the `id`, the HTML comment above it and the script, then delete this line. The Orientation Call note still mentions "Skin in the Game" (left as is); ask the user if that wording should change while the banner is hidden.
+
+## Logan's Task Portal (`task-portal/`, added Dec 14, 2026)
+
+A live, read-only page showing what Logan Vertiz (KMC Support) is working on: a checklist in four columns (To do, Working on it, Needs help, Done), notes on tasks, and today's calls. It is a normal page in this repo, so it goes live the same way as the calendars.
+
+- **Live link:** `https://logan-kmc.github.io/KMC-Calendars/task-portal/`
+- **Files:** `task-portal/index.html` (the page), `task-portal/tasks.json` (Logan's tasks and calls), `task-portal/added-by-team.json` (tasks teammates ask to add), `task-portal/img/` (Logan's four column pictures).
+
+**When someone says "open Logan's task portal", "open Logan's tasks" or "what's Logan working on":**
+1. Run `git pull --rebase` so you have the latest.
+2. Open the live link above in their browser (Claude in Chrome or the built-in browser, whichever you have). If you have no browser tool, give the link as a clickable link.
+3. Also answer in the chat from `task-portal/tasks.json` and `added-by-team.json`: what is in Working on it, what Needs help, how many are To do (name the top few, soonest due first), anything done in the last 7 days, and today's calls in Central time. Say when it was last updated (`updatedAt` in `tasks.json`, a millisecond timestamp). If that is more than about 3 days old, say it may be out of date and that Logan can refresh it.
+
+**When a teammate asks to add a task for Logan ("add this task to Logan's list: ..."):** there is no add button on the page on purpose; it happens here.
+1. `git pull --rebase`, then add one entry to the `tasks` object in `task-portal/added-by-team.json`. Use a unique id such as `team-<short-slug>-<yyyymmdd>`. Fields: `key` (`team:<same slug>`), `title` (the task in plain words, as they said it), `status` `"todo"`, `note` `""` (or what they added), `source` `"manual"`, `from` (who asked, for example `"Dina"`), `createdAt` and `updatedAt` (milliseconds since 1970, now). Keep the JSON valid and change nothing else.
+2. Commit it. Follow the normal rule above: do not push until the person says to push it live; then pull again and push.
+3. Tell them it shows on the portal within a couple of minutes of the push, that Logan picks it up the next time he updates his portal, and that they can also message him on Slack or email. Do not message Logan for them unless they ask.
+
+**Never edit `index.html`, `tasks.json` or `img/` in `task-portal/` by hand.** Logan's own session rebuilds them from his private working portal when he says "update the portal and push it live" (his build script is in his TeamOS folder, `My-Work/Task-Portal/`). A hand edit would be overwritten.
+
+**This repo is public.** Anyone who has the link can read this page. Keep task titles and notes free of passwords, student private details and anything sensitive.
