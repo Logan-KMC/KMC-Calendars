@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797278766648,
+ "updatedAt": 1797283269521,
  "appliedThrough": 1797273326761,
  "tasks": {
   "g-jackie-dns": {
@@ -169,37 +169,40 @@
   "sp-edit-welcome": {
    "key": "plan:edit-welcome",
    "title": "Edit \"Welcome to the Program\": cut the line crediting another coach for the success cycle",
-   "status": "todo",
-   "note": "If the cut is not clean, tell Vickee.",
+   "status": "done",
+   "note": "Edited and sent in #success-plan-rebuild (Dec 14).",
    "source": "manual",
    "from": "Success Plan Rebuild",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797285000000,
+   "doneAt": 1797285000000
   },
   "sp-edit-dcb": {
    "key": "plan:edit-dcb",
    "title": "Edit \"Dream Client Blueprint\": cut the \"Julie\" avatar story",
-   "status": "todo",
-   "note": "If the cut is not clean, tell Vickee.",
+   "status": "done",
+   "note": "Edited and sent in #success-plan-rebuild (Dec 14).",
    "source": "manual",
    "from": "Success Plan Rebuild",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000,
-   "due": "2026-12-14"
+   "updatedAt": 1797285000000,
+   "due": "2026-12-14",
+   "doneAt": 1797285000000
   },
   "sp-edit-enthusiasm": {
    "key": "plan:edit-enthusiasm",
    "title": "Edit \"Enthusiasm\": cut \"we've already done the seven levers\" and \"our next training is confidence\"",
-   "status": "todo",
-   "note": "If the cut is not clean, tell Vickee.",
+   "status": "done",
+   "note": "Edited and sent in #success-plan-rebuild (Dec 14).",
    "source": "manual",
    "from": "Success Plan Rebuild",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000,
-   "due": "2026-12-14"
+   "updatedAt": 1797285000000,
+   "due": "2026-12-14",
+   "doneAt": 1797285000000
   },
   "sp-meet-amanda-film": {
    "key": "plan:meet-amanda-film",
