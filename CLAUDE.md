@@ -121,4 +121,6 @@ A live, read-only page showing what Logan Vertiz (KMC Support) is working on: a 
 
 **Never edit `index.html`, `tasks.json` or `img/` in `task-portal/` by hand.** Logan's own session rebuilds them from his private working portal when he says "update the portal and push it live" (his build script is in his TeamOS folder, `My-Work/Task-Portal/`). A hand edit would be overwritten. (Tasks added through `added-by-team.json` are the exception: that file is yours to edit.) Logan pushes updates often; GitHub Pages shows a new push within a minute or two.
 
+**Logan's own edits on the page.** Logan can switch on "Edit mode" on the page and check tasks off, move them and write notes. Those edits are saved only in his own browser until his Claude session shares them, so they never show for anyone else until he says he is done and pushes. Ignore any edit controls you see; teammates add tasks through `added-by-team.json` as described above. What `tasks.json` says is always the latest shared version.
+
 **This repo is public**, so anyone with the link can read the page. Logan decided (Dec 14, 2026) that Dina, his boss, should see everything, including notes and source links, so nothing is hidden on purpose. Still keep passwords and anything truly sensitive out of task titles and notes.

@@ -109,7 +109,7 @@ a.chip:hover{background:rgba(47,207,192,.35);color:#fff}
 @media (max-width:860px){.sched{grid-template-columns:1fr}.now{transform:none}}
 @media (max-width:560px){.wrap{padding:14px 12px 56px}header.top{padding:20px 16px}.art{flex-basis:84px;width:84px;height:84px}.stat{transform:none}.col{transform:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.col,.stat{transform:none}.card{transform:none!important}}
-</style>
+#editToggle{margin-left:auto}#draftbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:-6px 0 18px;padding:10px 14px;border:1px solid rgba(240,24,120,.55);background:rgba(240,24,120,.12);border-radius:12px;font:500 13px/1.4 "Geist Mono",monospace;color:#fff}#draftbar[hidden]{display:none}#draftbar button{font:inherit;cursor:pointer;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:4px 10px}</style>
 </head>
 <body>
 <div class="floor" aria-hidden="true"><i></i></div>
@@ -140,20 +140,57 @@ a.chip:hover{background:rgba(47,207,192,.35);color:#fff}
 
 <script>(function(){
 var IMG={todo:"img/todo.webp",working:"img/working.webp",help:"img/help.webp",done:"img/done.webp"};
+var LS="kmcTaskDraft",EL="kmcTaskEdit";
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function getDraft(){try{return JSON.parse(lsGet(LS))||{}}catch(e){return{}}}
 function load(f){return fetch(f+"?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(f+" "+r.status);return r.json()})}
+var state=null;
 var ready=Promise.all([load("tasks.json"),load("added-by-team.json").catch(function(){return{tasks:{}}})]).then(function(r){
   var base=r[0],team=(r[1]&&r[1].tasks)||{},tasks=Object.assign({},base.tasks),keys={};
   Object.keys(tasks).forEach(function(id){if(tasks[id].key)keys[tasks[id].key]=1});
   Object.keys(team).forEach(function(id){var t=team[id];if(tasks[id]||(t.key&&keys[t.key]))return;tasks[id]=t});
-  return{tasks:tasks,events:base.events||{},updatedAt:base.updatedAt};
+  state={tasks:tasks,events:base.events||{},updatedAt:base.updatedAt,applied:base.appliedThrough||0};
+  return state;
 });
+function pending(){var d=getDraft(),n=0,keep={};Object.keys(d).forEach(function(id){if(state&&d[id].at<=state.applied)return;keep[id]=d[id];n++});return{d:keep,n:n}}
+function merged(){var p=pending(),t=Object.assign({},state.tasks);
+  Object.keys(p.d).forEach(function(id){var e=p.d[id];if(e.del){delete t[id];return}if(t[id])t[id]=Object.assign({},t[id],e.patch)});
+  lsSet(LS,JSON.stringify(p.d));return t}
+var tl=[];
 function sd(id,d){return{id:id,exists:!!d,data:function(){return d}}}
-function fail(e,cb){if(cb)cb(e)}
+function emit(){if(!state)return;var t=merged();tl.forEach(function(cb){cb({docs:Object.keys(t).map(function(k){return sd(k,t[k])})})});bar()}
+function write(path,patch,del){var m=/^tasks\/(.+)$/.exec(path);if(!m)return Promise.resolve();var d=getDraft(),id=m[1];
+  if(del)d[id]={at:Date.now(),del:true};else d[id]={at:Date.now(),patch:Object.assign({},d[id]&&d[id].patch,patch)};
+  lsSet(LS,JSON.stringify(d));emit();return Promise.resolve()}
 var db={
- collection:function(n){return{onSnapshot:function(cb,err){ready.then(function(s){var src=n==="events"?s.events:s.tasks;cb({docs:Object.keys(src).map(function(k){return sd(k,src[k])})})},function(e){fail(e,err)})}}},
- doc:function(p){return{onSnapshot:function(cb){ready.then(function(s){cb(p==="config/images"?sd(p,IMG):p==="config/meta"?sd(p,{refreshedAt:s.updatedAt}):sd(p,null))},function(){cb(sd(p,null))})}}}
+ collection:function(n){return{onSnapshot:function(cb,err){ready.then(function(s){
+   if(n==="events"){cb({docs:Object.keys(s.events).map(function(k){return sd(k,s.events[k])})});return}
+   tl.push(cb);var t=merged();cb({docs:Object.keys(t).map(function(k){return sd(k,t[k])})});bar()},function(e){if(err)err(e)})}}},
+ doc:function(p){return{
+   onSnapshot:function(cb){ready.then(function(s){cb(p==="config/images"?sd(p,IMG):p==="config/meta"?sd(p,{refreshedAt:s.updatedAt}):sd(p,null))},function(){cb(sd(p,null))})},
+   update:function(x){return write(p,x,false)},set:function(x){return write(p,x,false)},delete:function(){return write(p,null,true)}}}
 };
-window.claude={use:function(n){return Promise.resolve(n==="db"?db:n==="user"?{canEdit:function(){return Promise.resolve(false)}}:null)}};
+var editOn=lsGet(EL)==="1";
+window.claude={use:function(n){return Promise.resolve(n==="db"?db:n==="user"?{canEdit:function(){return Promise.resolve(editOn)}}:null)}};
+/* edit-mode switch and the "changes not shared yet" bar */
+var bx=null;
+function ui(){
+  var bar0=document.querySelector(".bar");if(!bar0||bx)return;
+  var tg=document.createElement("button");tg.type="button";tg.id="editToggle";tg.textContent=editOn?"Edit mode: on":"Edit mode";tg.title="Turn on to check tasks off, move them, and write notes (saved on this computer until Claude shares them)";
+  tg.onclick=function(){lsSet(EL,editOn?"0":"1");location.reload()};
+  bar0.appendChild(tg);
+  bx=document.createElement("div");bx.id="draftbar";bx.hidden=true;bx.setAttribute("role","status");
+  bx.innerHTML='<span id="draftmsg"></span> <button type="button" id="draftcopy">Copy changes</button> <button type="button" id="draftundo">Undo all</button>';
+  bar0.parentNode.insertBefore(bx,bar0.nextSibling);
+  document.getElementById("draftcopy").onclick=function(){var b=this,p=pending();var txt=JSON.stringify({kmcTaskDraft:p.d});
+    try{navigator.clipboard.writeText(txt).then(function(){b.textContent="Copied"},function(){b.textContent="Couldn't copy"})}catch(e){b.textContent="Couldn't copy"}setTimeout(function(){b.textContent="Copy changes"},2200)};
+  document.getElementById("draftundo").onclick=function(){if(confirm("Undo all changes that are not shared yet?")){lsSet(LS,"{}");location.reload()}};
+}
+function bar(){ui();if(!bx)return;var n=pending().n;bx.hidden=!(editOn&&n>0);
+  document.getElementById("draftmsg").textContent=n+(n===1?" change":" changes")+" saved on this computer only. Nobody else sees them until you tell Claude you're done."}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",ui);else ui();
+setInterval(function(){var a=document.activeElement;if(!document.hidden&&!editOn&&!(a&&a.tagName==="TEXTAREA"))location.reload()},300000);
 })();</script>
 <script>
 (function(){
@@ -443,6 +480,5 @@ render();
 boot();
 })();
 </script>
-<script>setInterval(function(){if(!document.hidden)location.reload()},300000)</script>
 </body>
 </html>
