@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797273471759,
+ "updatedAt": 1797274284495,
  "appliedThrough": 1797273326761,
  "tasks": {
   "g-jackie-dns": {
@@ -352,17 +352,6 @@
    "createdAt": 1797098000000,
    "updatedAt": 1797098000000,
    "due": "2026-12-14"
-  },
-  "sp-old-replay": {
-   "key": "plan:old-replay",
-   "title": "Check the old orientation replay Dina spotted (Dec 9); make sure it is removed or clearly a placeholder",
-   "status": "todo",
-   "note": "Vickee is recording the new one.",
-   "source": "manual",
-   "from": "Success Plan Rebuild",
-   "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
-   "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
   },
   "sp-login": {
    "key": "plan:login",
