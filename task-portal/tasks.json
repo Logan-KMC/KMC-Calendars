@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797283503805,
+ "updatedAt": 1797305279200,
  "appliedThrough": 1797273326761,
  "tasks": {
   "g-jackie-dns": {
@@ -145,14 +145,15 @@
   "sp-l4-boss-homework": {
    "key": "plan:l4-boss-homework",
    "title": "Record the BOSS homework-help videos for Lesson 4 (5 videos)",
-   "status": "working",
-   "note": "Scripts written: My-Work/BOSS-Homework-Help-Video-Scripts.md. Videos: Dream Client Blueprint, Brand Kit, Why Choose You, Pick Your Neighborhood, Daily Sheet. R.O.A.D.S. and R.A.C.E.S. was cut, so no video. Test each phrase on a student BOSS install first.",
+   "status": "done",
+   "note": "All 5 videos recorded and sent to the team in Slack (Dec 14). Scripts: My-Work/BOSS-Homework-Help-Video-Scripts.md. R.O.A.D.S. and R.A.C.E.S. was cut, so no video.",
    "source": "manual",
    "from": "Success Plan Rebuild",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000,
-   "due": "2026-12-14"
+   "updatedAt": 1797290000000,
+   "due": "2026-12-14",
+   "doneAt": 1797290000000
   },
   "sp-l29-intro": {
    "key": "plan:l29-intro",
