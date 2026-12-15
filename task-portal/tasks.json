@@ -1,6 +1,6 @@
 {
- "updatedAt": 1797305279200,
- "appliedThrough": 1797273326761,
+ "updatedAt": 1797346226308,
+ "appliedThrough": 1797345575196,
  "tasks": {
   "g-jackie-dns": {
    "title": "Message Jerry about Jackie Tidmarsh's DNS records (Measure Method to Vercel)",
@@ -54,13 +54,13 @@
   },
   "s-brittany-login": {
    "title": "Look into Brittany's academy login: she says her email isn't registered",
-   "status": "working",
+   "status": "done",
    "note": "",
    "source": "slack",
    "from": "Sheril Ackley",
    "createdAt": 1797005127000,
-   "doneAt": null,
-   "updatedAt": 1797271514420
+   "doneAt": 1797279209192,
+   "updatedAt": 1797279209192
   },
   "sp-reply-worksheets": {
    "key": "plan:reply-worksheets",
@@ -100,14 +100,15 @@
   "sp-l16-submit-team": {
    "key": "plan:l16-submit-team",
    "title": "Record Lesson 16 video: how to submit for our editing team (separate so it can be removed later)",
-   "status": "help",
+   "status": "working",
    "note": "Blocked: needs a payment link added to the video submission form (Jerry) before I record.",
    "source": "manual",
    "from": "Success Plan Rebuild",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797277000000,
-   "due": "2026-12-14"
+   "updatedAt": 1797345575196,
+   "due": "2026-12-14",
+   "doneAt": null
   },
   "sp-l15-editor-install": {
    "key": "plan:l15-editor-install",
@@ -219,13 +220,14 @@
   "sp-film-send-jerry": {
    "key": "plan:film-send-jerry",
    "title": "Send the How to Film link to Jerry and tick it on the Task Force doc",
-   "status": "todo",
+   "status": "done",
    "note": "Video: https://share.voomly.com/v/Zp1IgV7gnh7O0lnNAosztIjVCkgYgTO9DIx0GTd2AMagFiVsa",
    "source": "manual",
    "from": "Success Plan Rebuild",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "createdAt": 1797098000000,
-   "updatedAt": 1797098000000
+   "updatedAt": 1797284062105,
+   "doneAt": 1797284062105
   },
   "sp-l14-most-asked": {
    "key": "plan:l14-most-asked",
@@ -512,6 +514,16 @@
    "from": "Success Plan Rebuild",
    "sourceUrl": "https://kmchbk.slack.com/archives/C0CFDLYMUG3",
    "due": "2026-12-14"
+  },
+  "m-module-renovation": {
+   "key": "manual:module-renovation",
+   "title": "Module update/renovation",
+   "status": "working",
+   "note": "Pulling video transcripts and documents from the portal and updating the content. For example: Premier Listing System and Location Domination.",
+   "source": "manual",
+   "from": "Logan",
+   "createdAt": 1797345600000,
+   "updatedAt": 1797345600000
   }
  },
  "events": {
