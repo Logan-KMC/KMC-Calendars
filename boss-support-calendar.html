@@ -74,6 +74,18 @@ html,body{background:linear-gradient(160deg,#E9EEFF 0%,#F5ECFA 55%,#FFEFF7 100%)
 .cwk-announce h3{font-weight:800;color:#7A4B00;}
 .cwk-announcements-hd{font-weight:800;color:#2E3192;}
 .cwk-foot{border-top:3px solid;border-image:linear-gradient(90deg,#EC1C82,#2E3192 55%,#29ABE2) 1;font-weight:700;color:#475467;}
+
+/* TEMPORARY holiday banner (Dec 2026) - remove the block below and this CSS when told to */
+.cwk-xmas{margin:14px 0 0;border-radius:16px;border:2px solid #B42318;background:linear-gradient(180deg,#FFF5F3,#FDE4E0);box-shadow:0 3px 0 #8E1B12,0 8px 18px rgba(180,35,24,.18);padding:0;overflow:hidden;font-family:Poppins,"Segoe UI",Helvetica,Arial,sans-serif;}
+.cwk-xmas-hd{background:linear-gradient(90deg,#B42318,#0B6B3A);color:#fff;font-weight:800;font-size:15px;line-height:1.35;letter-spacing:.02em;padding:11px 16px;text-align:center;}
+.cwk-xmas-bd{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px 16px 6px;}
+.cwk-xmas-col{background:#fff;border:1px solid #F3C2BC;border-radius:12px;padding:10px 14px;}
+.cwk-xmas-col h4{margin:0 0 6px;font-size:14px;font-weight:800;color:#0B6B3A;}
+.cwk-xmas-col ul{margin:0;padding-left:18px;}
+.cwk-xmas-col li{font-size:13.5px;line-height:1.5;color:#344054;margin:3px 0;}
+.cwk-xmas-col li b{font-weight:800;color:#B42318;}
+.cwk-xmas-ft{padding:6px 16px 14px;text-align:center;font-size:13px;line-height:1.5;font-weight:600;color:#7A271A;}
+@media (max-width:700px){.cwk-xmas-bd{grid-template-columns:1fr;padding:12px 12px 4px;} .cwk-xmas-hd{font-size:13px;padding:10px 12px;} .cwk-xmas-col li{font-size:13px;} .cwk-xmas-ft{font-size:12px;padding:6px 12px 12px;}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
@@ -89,6 +101,20 @@ html,body{background:linear-gradient(160deg,#E9EEFF 0%,#F5ECFA 55%,#FFEFF7 100%)
       <p class="cwk-sub">Every call is a shortcut. Click any call to join.</p>
     </div>
     <div class="cwk-brand"><b>Krista Mashore</b><em>COACHING</em></div>
+  </div>
+
+  <!-- TEMPORARY HOLIDAY BANNER (added Dec 16, 2026). Keep until told to remove it. -->
+  <div class="cwk-xmas" role="note">
+    <div class="cwk-xmas-hd">&#127876; IMPORTANT: HOLIDAY COACHING SCHEDULE &amp; OFFICE CLOSURES</div>
+    <div class="cwk-xmas-bd">
+      <div class="cwk-xmas-col"><h4>Christmas Week</h4><ul>
+        <li><b>Wednesday, December 23</b> &mdash; No Coaching Calls</li>
+        <li><b>December 24 &amp; 25</b> &mdash; Offices Closed | No Coaching Calls</li></ul></div>
+      <div class="cwk-xmas-col"><h4>New Year&rsquo;s Week</h4><ul>
+        <li><b>Wednesday, December 30</b> &mdash; No Coaching Calls</li>
+        <li><b>December 31 &amp; January 1</b> &mdash; Offices Closed | No Coaching Calls</li></ul></div>
+    </div>
+    <div class="cwk-xmas-ft">Wishing you and your families a very Merry Christmas and a Happy New Year from your KMC Team!</div>
   </div>
 
   <!-- ANNOUNCEMENTS: To add a new pinned announcement, copy one entire "cwk-announce" block below (from <div class="cwk-announce"> to its closing </div>), paste it, and edit the text. Put the newest/most important announcement first. -->
