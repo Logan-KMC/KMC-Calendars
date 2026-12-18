@@ -320,7 +320,6 @@ function render(){
     var vis=items;
     var moreBtn=l.querySelector(".more");if(moreBtn)moreBtn.remove();
     var emp=l.querySelector(".empty");if(emp)emp.remove();
-    if(col.id==="done"&&!showAllDone&&items.length>10)vis=items.slice(0,10);
     var keep=new Set(vis.map(function(x){return x[0]}));
     Array.prototype.slice.call(l.children).forEach(function(ch){if(ch.dataset&&ch.dataset.id&&!keep.has(ch.dataset.id))ch.remove()});
     vis.forEach(function(x,i){
@@ -330,10 +329,6 @@ function render(){
     if(!items.length){
       var msg={todo:"Nothing waiting. Add a task above.",working:"Nothing in progress right now.",help:"Nothing stuck. Nice.",done:"Finished tasks land here."}[col.id];
       l.appendChild(el("div","empty",msg));
-    }
-    if(col.id==="done"&&items.length>10){
-      var b=el("button","more",showAllDone?"Show fewer":"Show all "+items.length);b.type="button";
-      b.onclick=function(){showAllDone=!showAllDone;render()};l.appendChild(b);
     }
   });
   var wk=Date.now()-7*864e5,doneWk=by.done.filter(function(x){return (x[1].doneAt||0)>wk}).length;

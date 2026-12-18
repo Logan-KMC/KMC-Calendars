@@ -1,6 +1,6 @@
 {
- "updatedAt": 1797603169921,
- "appliedThrough": 1797370092787,
+ "updatedAt": 1797603824580,
+ "appliedThrough": 1797603691393,
  "tasks": {
   "g-jackie-dns": {
    "createdAt": 1796920227000,
@@ -34,9 +34,10 @@
    "note": "Soft final session Dec 17. Promote it first.",
    "source": "granola",
    "sourceUrl": "https://notes.granola.ai/d/not_3piwujwe2gnv2o",
-   "status": "todo",
+   "status": "done",
    "title": "Decide what happens to the One-to-Many Marketing call after next Thursday's session (drop for the break or keep to end of Feb)",
-   "updatedAt": 1797010527000
+   "updatedAt": 1797603494626,
+   "doneAt": 1797603494626
   },
   "g-success-cal": {
    "createdAt": 1796945068000,
@@ -53,15 +54,15 @@
   },
   "g-zoom-links": {
    "createdAt": 1796417188000,
-   "doneAt": null,
+   "doneAt": 1797603510304,
    "from": "Dina, Dec 4",
    "key": "granola:not_49c4x9qyl2ioja:zoom-links",
    "note": "From Dec 4. Confirm whether this is already done.",
    "source": "granola",
    "sourceUrl": "https://notes.granola.ai/d/not_49c4x9qyl2ioja",
-   "status": "working",
+   "status": "done",
    "title": "Audit and renew the Zoom links that expire at the end of the month, ahead of January",
-   "updatedAt": 1797271430007
+   "updatedAt": 1797603510304
   },
   "m-module-renovation": {
    "createdAt": 1797345600000,
@@ -92,9 +93,10 @@
    "note": "Dina asked in a group DM on Dec 14. No owner was named, so confirm this one is mine.",
    "source": "slack",
    "sourceUrl": "https://kmchbk.slack.com/archives/C0CQ35UKLDR/p1797270255877439",
-   "status": "todo",
+   "status": "done",
    "title": "Add the boss-setup lesson 18-1 link with the 12/14 Mastermind recording replay",
-   "updatedAt": 1797271702000
+   "updatedAt": 1797603685223,
+   "doneAt": 1797603685223
   },
   "s-sandiego-ads": {
    "createdAt": 1797271701000,
@@ -115,9 +117,10 @@
    "note": "Tue Dec 15 or Wed Dec 16; time not set yet. Anthony is bringing a checklist: access, tracking, the ads, pages, follow-up and budget decisions. I'm free Tue except 11-12 PT and Wed after 10 PT.",
    "source": "slack",
    "sourceUrl": "https://kmchbk.slack.com/archives/C0CSCBS3TNJ/p1797262628348499",
-   "status": "todo",
+   "status": "done",
    "title": "Meet with Chelsea, Kerri and Anthony on Zoom to plan the micro-budget ads for the San Diego in-person event",
-   "updatedAt": 1797271700000
+   "updatedAt": 1797603659558,
+   "doneAt": 1797603659558
   },
   "sp-attach-files": {
    "createdAt": 1797098000000,
@@ -127,9 +130,10 @@
    "note": "Red/Blue Ocean Part 1 slides are made and posted (Dec 17). Still to attach: Daily Sheet, Stop Snap & Switch book, budget spreadsheet, blank Dream Client prompt doc, slogan slides.",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
-   "status": "todo",
+   "status": "working",
    "title": "Attach the files the videos promise (Daily Sheet, Stop Snap & Switch book, Red/Blue Ocean part 1 slides, Dream Client prompt doc, slogan slides, budget spreadsheet) and Vickee's worksheets once she approves them",
-   "updatedAt": 1797561100000
+   "updatedAt": 1797603505043,
+   "doneAt": null
   },
   "sp-dupes": {
    "createdAt": 1797098000000,
@@ -207,6 +211,7 @@
   },
   "sp-fb-rename": {
    "createdAt": 1797271705000,
+   "doneAt": null,
    "due": "2026-12-14",
    "from": "Success Plan Rebuild",
    "key": "plan:fb-rename",
@@ -215,8 +220,7 @@
    "sourceUrl": "https://kmchbk.slack.com/archives/C0CFDLYMUG3",
    "status": "help",
    "title": "Rename the Facebook group page to \"The KMC Success Plan\" (with Amanda)",
-   "updatedAt": 1797370092787,
-   "doneAt": null
+   "updatedAt": 1797370092787
   },
   "sp-film-send-jerry": {
    "createdAt": 1797098000000,
@@ -282,9 +286,10 @@
    "note": "It is still on Jerry's Dec 10 list.",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
-   "status": "todo",
+   "status": "done",
    "title": "Tell Jerry and Vickee the editor install video is on hold and why",
-   "updatedAt": 1797098000000
+   "updatedAt": 1797603577259,
+   "doneAt": 1797603577259
   },
   "sp-l16-submit-self": {
    "createdAt": 1797098000000,
@@ -301,16 +306,16 @@
   },
   "sp-l16-submit-team": {
    "createdAt": 1797098000000,
-   "doneAt": null,
+   "doneAt": 1797603525358,
    "due": "2026-12-14",
    "from": "Success Plan Rebuild",
    "key": "plan:l16-submit-team",
    "note": "Blocked: needs a payment link added to the video submission form (Jerry) before I record.",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
-   "status": "working",
+   "status": "done",
    "title": "Record Lesson 16 video: how to submit for our editing team (separate so it can be removed later)",
-   "updatedAt": 1797345575196
+   "updatedAt": 1797603525358
   },
   "sp-l29-intro": {
    "createdAt": 1797098000000,
@@ -369,9 +374,10 @@
    "note": "",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
-   "status": "todo",
+   "status": "done",
    "title": "Meet with Amanda to split How to Film (she records her half)",
-   "updatedAt": 1797098000000
+   "updatedAt": 1797603588616,
+   "doneAt": 1797603588616
   },
   "sp-mindset-link": {
    "createdAt": 1797098000000,
@@ -495,18 +501,6 @@
    "title": "Update the Scripts doc: \"Choose any 8 of these 12\", one set of placeholders ([Name], [Brokerage], [City]), label every hook",
    "updatedAt": 1797561100000
   },
-  "sp-send-jimmy": {
-   "createdAt": 1797271704000,
-   "due": "2026-12-14",
-   "from": "Success Plan Rebuild",
-   "key": "plan:send-jimmy-scripts",
-   "note": "On Vickee's Dec 14 list for me.",
-   "source": "slack",
-   "sourceUrl": "https://kmchbk.slack.com/archives/C0CFDLYMUG3",
-   "status": "todo",
-   "title": "Send Jimmy the 12 scripts so he can check that Krista's example videos are still current",
-   "updatedAt": 1797271704000
-  },
   "sp-submit-link": {
    "createdAt": 1797098000000,
    "from": "Success Plan Rebuild",
@@ -514,9 +508,10 @@
    "note": "",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
-   "status": "todo",
+   "status": "done",
    "title": "Make \"Submit Videos Here\" easy to find on the submit lesson and in the Resource Links tile",
-   "updatedAt": 1797098000000
+   "updatedAt": 1797603618173,
+   "doneAt": 1797603618173
   },
   "sp-success-calendar": {
    "createdAt": 1797098000000,
@@ -537,9 +532,10 @@
    "note": "",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
-   "status": "todo",
+   "status": "done",
    "title": "Check whether Vickee's four Dec 3 Zoom recordings were uploaded to Mashore Method; if not, upload them or tell her",
-   "updatedAt": 1797098000000
+   "updatedAt": 1797603637340,
+   "doneAt": 1797603637340
   }
  },
  "events": {
