@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mastery Support Calendar (Jan 4 weekly-tab draft)</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#F6F4FA;}
+.kmcal-stage, .kmcal-stage * { box-sizing: border-box; }
+.kmcal-stage { position: relative; overflow: hidden; width: 100%;
+  padding: clamp(10px,1.4vw,22px); background: #F6F4FA; isolation: isolate; }
+.kmcal-stage::before, .kmcal-stage::after { content: ""; position: absolute; inset: -30%; z-index: 0; pointer-events: none; }
+.kmcal-stage::before {
+  background:
+    radial-gradient(38% 46% at 16% 26%, rgba(236,28,130,.30), transparent 64%),
+    radial-gradient(34% 44% at 80% 20%, rgba(41,171,226,.28), transparent 64%),
+    radial-gradient(40% 48% at 64% 84%, rgba(123,90,166,.28), transparent 66%);
+  animation: kmcalDriftA 26s ease-in-out infinite alternate; }
+.kmcal-stage::after {
+  background:
+    radial-gradient(32% 40% at 84% 70%, rgba(247,134,31,.24), transparent 64%),
+    radial-gradient(36% 42% at 26% 80%, rgba(124,185,41,.22), transparent 64%),
+    radial-gradient(30% 38% at 50% 8%, rgba(46,49,146,.22), transparent 64%);
+  animation: kmcalDriftB 34s ease-in-out infinite alternate; }
+@keyframes kmcalDriftA {
+  0%   { transform: translate3d(-4%, -3%, 0) scale(1.05) rotate(0deg); }
+  50%  { transform: translate3d(5%, 4%, 0) scale(1.14) rotate(6deg); }
+  100% { transform: translate3d(-2%, 6%, 0) scale(1.06) rotate(-5deg); } }
+@keyframes kmcalDriftB {
+  0%   { transform: translate3d(4%, 5%, 0) scale(1.10) rotate(3deg); }
+  50%  { transform: translate3d(-6%, -4%, 0) scale(1.18) rotate(-7deg); }
+  100% { transform: translate3d(3%, -6%, 0) scale(1.08) rotate(5deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .kmcal-stage::before, .kmcal-stage::after { animation: none; } }
+.kmcal-note { display: block; width: 100%; margin: clamp(8px,1vw,14px) 0 0;
+  padding: clamp(7px,.8vw,11px) clamp(9px,1vw,14px); border-radius: 11px;
+  background: rgba(236,28,130,.09); border: 1px solid rgba(236,28,130,.24);
+  font-size: clamp(9.5px,.88vw,11.5px); line-height: 1.5; font-weight: 600; color: #1D2939; text-wrap: pretty; }
+.kmcal-note b { font-weight: 800; color: #EC1C82; letter-spacing: .02em; }
+.kmcal-announce { background: #FFF9E6; border: 1px solid #F3D98B; border-radius: 12px; padding: 12px 16px; margin: 14px 0 0; }
+.kmcal-announce p { margin: 0; font-size: 12.5px; line-height: 1.5; font-weight: 600; color: #344054; }
+.kmcal-announce p b { font-weight: 800; color: #101828; }
+.kmcal, .kmcal * { box-sizing: border-box; }
+.kmcal { position: relative; z-index: 1; font-family: Poppins, "Segoe UI", Helvetica, Arial, sans-serif; color: #101828;
+  max-width: 1440px; margin: 0 auto; padding: clamp(12px,1.5vw,22px) clamp(12px,1.5vw,22px) clamp(14px,1.7vw,24px);
+  background: #ffffff; border: 1px solid rgba(23,11,46,.06); border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(23,11,46,.05), 0 22px 48px -26px rgba(23,11,46,.30); }
+.kmcal-top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+  gap: 12px; padding-bottom: clamp(6px,.8vw,12px); border-bottom: 3px solid #101828; }
+.kmcal-eyebrow { display: flex; align-items: center; gap: 7px; }
+.kmcal-eyebrow i { display: block; width: clamp(18px,1.8vw,28px); height: 4px; border-radius: 3px; background: #EC1C82; }
+.kmcal-eyebrow span { font-size: clamp(8.5px,.78vw,10.5px); font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #344054; }
+.kmcal h1 { margin: 4px 0 2px; font-size: clamp(19px,2.3vw,30px); line-height: 1.05; font-weight: 800; letter-spacing: -.02em; }
+.kmcal-sub { margin: 2px 0 0; font-size: clamp(14px,1.7vw,19px); line-height: 1.3; font-weight: 800; color: #EC1C82; }
+.kmcal-brand { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.kmcal-brand b { font-size: clamp(10.5px,.95vw,13px); font-weight: 800; letter-spacing: -.01em; }
+.kmcal-brand em { font-style: normal; font-size: clamp(8.5px,.78vw,10.5px); font-weight: 700; letter-spacing: .2em; color: #29ABE2; }
+.kmcal-banner { display: flex; align-items: center; flex-wrap: wrap; gap: clamp(7px,.9vw,12px);
+  margin-top: clamp(8px,1vw,14px); padding: clamp(7px,.85vw,11px) clamp(10px,1.3vw,18px);
+  border-radius: 12px; background: #4B2270; text-decoration: none; transition: transform .16s ease, box-shadow .16s ease; }
+.kmcal-banner:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(75,34,112,.3); }
+.kmcal-banner .kmcal-tag { font-size: clamp(8.5px,.76vw,10.5px); font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  white-space: nowrap; color: #fff; background: rgba(255,255,255,.18); padding: 4px 9px; border-radius: 999px; }
+.kmcal-banner .kmcal-ttl { font-size: clamp(12px,1.2vw,16px); font-weight: 700; color: #fff; letter-spacing: -.01em; }
+.kmcal-banner .kmcal-txt { font-size: clamp(9.5px,.92vw,12px); font-weight: 500; color: rgba(255,255,255,.82); }
+/* 3D look for the Skin in the Game banner */
+.kmcal-banner { position: relative; overflow: hidden; border-radius: 14px; background: linear-gradient(180deg,#6A3AA0 0%,#4B2270 55%,#341650 100%);
+  box-shadow: 0 4px 0 #24103A, 0 12px 18px -8px rgba(40,15,70,.55), inset 0 1px 0 rgba(255,255,255,.35), inset 0 -6px 10px rgba(0,0,0,.14); }
+.kmcal-banner::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 46%; background: linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0)); pointer-events: none; }
+.kmcal-banner > * { position: relative; z-index: 1; }
+.kmcal-banner:hover { transform: translateY(-2px); box-shadow: 0 6px 0 #24103A, 0 14px 20px -8px rgba(40,15,70,.55), inset 0 1px 0 rgba(255,255,255,.35), inset 0 -6px 10px rgba(0,0,0,.14); }
+.kmcal-week { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(6px,.7vw,11px);
+  margin-top: clamp(8px,1.1vw,16px); align-items: start; }
+.kmcal-day { display: flex; flex-direction: column; gap: clamp(6px,.7vw,9px); }
+/* 3D glossy look (Dec 2026): raised gradient call blocks + navy day bars, same style as the Marketing BOSS page */
+.kmcal-dayhd { display: flex; align-items: center; justify-content: space-between; gap: 4px;
+  padding: clamp(6px,.8vw,10px) clamp(8px,1vw,12px); border-radius: 10px; color: #fff;
+  background: linear-gradient(180deg,#27508F 0%,#0F2B5C 55%,#0A1D45 100%);
+  box-shadow: 0 3px 0 #061330, 0 8px 14px -6px rgba(10,29,69,.55), inset 0 1px 0 rgba(255,255,255,.28); text-shadow: 0 1px 2px rgba(0,0,0,.35); }
+.kmcal-dayhd b { font-size: clamp(12px,1.35vw,17px); font-weight: 800; letter-spacing: .06em; }
+.kmcal-dayhd i { font-style: normal; font-size: clamp(9px,.8vw,11px); font-weight: 700; letter-spacing: .06em; color: rgba(255,255,255,.8); }
+.kmcal-call { position: relative; display: block; overflow: hidden; text-align: center; padding: clamp(8px,.95vw,12px) clamp(8px,.9vw,12px) clamp(9px,1.1vw,14px);
+  border-radius: 14px; text-decoration: none; color: #fff; --c1:#4FC3F2; --c2:#1A8CC4; --edge:#0F6490;
+  background: linear-gradient(180deg,var(--c1) 0%,var(--c2) 100%);
+  box-shadow: 0 4px 0 var(--edge), 0 12px 18px -8px rgba(15,30,70,.55), inset 0 1px 0 rgba(255,255,255,.5), inset 0 -6px 10px rgba(0,0,0,.14);
+  transition: transform .12s ease, box-shadow .12s ease; }
+.kmcal-call::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 46%;
+  background: linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,0)); border-radius: 14px 14px 40% 40% / 14px 14px 18px 18px; pointer-events: none; }
+.kmcal-call > * { position: relative; z-index: 1; }
+a.kmcal-call:hover { transform: translateY(-2px); }
+a.kmcal-call:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge), 0 6px 10px -6px rgba(15,30,70,.5), inset 0 1px 0 rgba(255,255,255,.5), inset 0 -6px 10px rgba(0,0,0,.14); }
+.kmcal-call .kmcal-n { font-size: clamp(10.5px,1.02vw,13.5px); line-height: 1.2; font-weight: 800; letter-spacing: -.01em; text-shadow: 0 1px 2px rgba(0,0,0,.3); }
+.kmcal-call .kmcal-t { font-size: clamp(9.5px,.9vw,11.5px); line-height: 1.35; font-weight: 500; margin-top: 3px; color: rgba(255,255,255,.92); }
+.kmcal-call .kmcal-badge { display: inline-block; margin-top: 6px; padding: 2px 9px; border-radius: 10px; background: rgba(255,255,255,.95); color: #12285E;
+  font-size: clamp(8.5px,.76vw,10px); line-height: 1.35; font-weight: 800; letter-spacing: .02em; text-shadow: none; box-shadow: 0 1px 2px rgba(0,0,0,.2); }
+.kmcal-blue{--c1:#4FC3F2;--c2:#1A8CC4;--edge:#0F6490;} .kmcal-pink{--c1:#FF4DA6;--c2:#D4107A;--edge:#98085A;} .kmcal-navy{--c1:#4A4FC4;--c2:#272A87;--edge:#181A5C;} .kmcal-green{--c1:#9BD43E;--c2:#5E9A12;--edge:#437008;} .kmcal-purple{--c1:#9877C4;--c2:#5E3F8A;--edge:#3F2862;} .kmcal-orange{--c1:#FFA03F;--c2:#EE6F0A;--edge:#B24E00;} .kmcal-indigo{--c1:#6A3AA0;--c2:#4B2270;--edge:#2C1346;} .kmcal-red{--c1:#FF6A55;--c2:#D12E19;--edge:#8F1B0C;} .kmcal-lime{--c1:#C3DE3A;--c2:#8FAE0E;--edge:#637A07;}
+.kmcal-call.kmcal-soon::before { display: none; }
+.kmcal-call.kmcal-soon { background: #F2F2F4; border: 1px dashed #C9CDD4; color: #475467; box-shadow: none; }
+.kmcal-call.kmcal-soon:hover { transform: none; }
+.kmcal-call.kmcal-soon .kmcal-n { color: #344054; }
+.kmcal-call.kmcal-soon .kmcal-t { color: #667085; }
+.kmcal-call.kmcal-soon .kmcal-badge { background: #E4E7EC; color: #475467; text-transform: uppercase; letter-spacing: .03em; }
+.kmcal-foot { margin: clamp(10px,1.2vw,18px) 0 0; padding-top: clamp(6px,.8vw,12px); border-top: 2px solid #EAECF0;
+  font-size: clamp(9px,.82vw,11px); line-height: 1.5; font-weight: 600; color: #344054; }
+@media (max-width: 620px) {
+  .kmcal-week { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .kmcal-top { align-items: flex-start; }
+  .kmcal-brand { align-items: flex-start; }
+}
+@media (max-width: 400px) { .kmcal-week { grid-template-columns: 1fr; } }
+.kmcal-banner-btn { border: 0; width: 100%; text-align: left; }
+.kmcal-modal-overlay { display: none; position: fixed; inset: 0; background: rgba(16,24,40,.55); z-index: 999;
+  align-items: center; justify-content: center; padding: 20px; }
+.kmcal-modal-overlay.kmcal-open { display: flex; }
+.kmcal-modal { position: relative; width: 100%; max-width: 640px; max-height: 86vh; overflow-y: auto;
+  background: #fff; border-radius: 16px; padding: clamp(18px,2.4vw,28px);
+  font-family: Poppins, "Segoe UI", Helvetica, Arial, sans-serif;
+  box-shadow: 0 30px 60px -20px rgba(16,24,40,.5); }
+.kmcal-modal-close { position: absolute; top: 14px; right: 14px; width: 32px; height: 32px; border-radius: 999px;
+  border: none; background: #F2F4F7; color: #344054; font-size: 18px; font-weight: 700; cursor: pointer; line-height: 1; }
+.kmcal-modal-close:hover { background: #EAECF0; }
+.kmcal-modal h2 { margin: 0 0 4px; font-size: clamp(17px,2vw,22px); font-weight: 800; letter-spacing: -.01em; color: #101828; }
+.kmcal-modal p.kmcal-modal-sub { margin: 0 0 16px; font-size: 12.5px; font-weight: 600; color: #475467; }
+.kmcal-host-list { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr; gap: 6px; }
+.kmcal-host-list li { display: flex; justify-content: space-between; gap: 8px; padding: 8px 10px;
+  border-radius: 8px; background: #F9FAFB; font-size: 12.5px; font-weight: 600; color: #1D2939; }
+.kmcal-host-list li span.kmcal-host-time { font-weight: 700; color: #EC1C82; white-space: nowrap; }
+.kmcal-join-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%;
+  padding: 13px 18px; border-radius: 12px; background: #EC1C82; color: #fff; font-weight: 800; font-size: 14px;
+  text-decoration: none; box-shadow: 0 12px 24px rgba(236,28,130,.32); transition: transform .16s ease; margin-bottom: 16px; }
+.kmcal-join-btn:hover { transform: translateY(-2px); }
+/* Cool titles + text (Dec 2026): gradient headline, raised brand badge, glossy reminder and announcement cards */
+.kmcal::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; border-radius: 16px 16px 0 0; background: linear-gradient(90deg,#EC1C82 0%,#7B5AA6 45%,#29ABE2 100%); }
+.kmcal { box-shadow: inset 0 2px 0 rgba(255,255,255,.9), 0 1px 2px rgba(23,11,46,.05), 0 26px 50px -26px rgba(23,11,46,.38); }
+.kmcal-top { border-bottom: 4px solid; border-image: linear-gradient(90deg,#EC1C82,#2E3192 55%,#29ABE2) 1; padding-bottom: clamp(8px,1vw,14px); }
+.kmcal-eyebrow i { height: 5px; background: linear-gradient(90deg,#EC1C82,#FF6FB5); box-shadow: 0 2px 0 #98085A; }
+.kmcal-eyebrow span { font-weight: 800; color: #2E3192; background: linear-gradient(90deg,#2E3192,#EC1C82); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.kmcal h1 { font-size: clamp(22px,2.6vw,34px); font-weight: 800; letter-spacing: -.025em; color: #0F2B5C; background: linear-gradient(180deg,#27508F 0%,#0F2B5C 60%,#0A1D45 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 2px 0 rgba(10,29,69,.18)); }
+.kmcal-sub { font-weight: 800; color: #EC1C82; background: linear-gradient(90deg,#EC1C82,#C2127A 55%,#7B5AA6); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 1px 0 rgba(152,8,90,.2)); }
+.kmcal-brand { padding: 9px 16px; border-radius: 14px; background: linear-gradient(180deg,#FFFFFF,#EEF0FB); box-shadow: 0 4px 0 #CFCFEA, 0 10px 16px -8px rgba(40,40,110,.35), inset 0 1px 0 #fff; }
+.kmcal-brand b { font-weight: 800; color: #0F2B5C; }
+.kmcal-brand em { font-weight: 800; letter-spacing: .28em; color: #1A8CC4; }
+.kmcal-note { border-radius: 14px; background: linear-gradient(180deg,#FFF0F8,#FFE1F1); border: 1px solid rgba(236,28,130,.3); box-shadow: 0 3px 0 rgba(236,28,130,.22), inset 0 1px 0 rgba(255,255,255,.9); }
+.kmcal-note b { display: inline-block; margin-right: 6px; padding: 2px 10px; border-radius: 999px; background: linear-gradient(180deg,#FF4DA6,#D4107A); color: #fff; font-size: clamp(9px,.82vw,10.5px); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; box-shadow: 0 2px 0 #98085A; text-shadow: 0 1px 1px rgba(0,0,0,.25); }
+.kmcal-announce { border-radius: 14px; background: linear-gradient(180deg,#FFFBEA,#FFF1C2); border: 1px solid #F0CF6E; box-shadow: 0 3px 0 #E4BC4B, inset 0 1px 0 rgba(255,255,255,.9); }
+.kmcal-foot { border-top: 3px solid; border-image: linear-gradient(90deg,#EC1C82,#2E3192 55%,#29ABE2) 1; font-weight: 700; color: #475467; }
+
+/* Weekly tabs (draft for Jan 4, 2027): same idea as the Marketing BOSS calendar */
+.kmcal-r { position: absolute; opacity: 0; pointer-events: none; }
+.kmcal-tablist { display: flex; flex-wrap: wrap; gap: 10px; margin-top: clamp(10px,1.2vw,16px); }
+.kmcal-tablist label { cursor: pointer; display: flex; flex-direction: column; gap: 1px; padding: 9px 20px; border-radius: 14px;
+  border: 2px solid #D0D5DD; background: linear-gradient(180deg,#fff,#F2F4F7); color: #344054; transition: all .15s ease;
+  box-shadow: 0 3px 0 #D0D5DD; }
+.kmcal-tablist label b { font-size: clamp(12px,1.2vw,15px); font-weight: 800; }
+.kmcal-tablist label span { font-size: clamp(9.5px,.9vw,11.5px); font-weight: 600; }
+.kmcal-tablist label em { font-style: normal; font-size: clamp(8.5px,.76vw,10px); font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #EC1C82; }
+#kmcal-wk1:checked ~ .kmcal-tablist label[for="kmcal-wk1"], #kmcal-wk2:checked ~ .kmcal-tablist label[for="kmcal-wk2"] {
+  background: linear-gradient(180deg,#27508F 0%,#0F2B5C 100%); border-color: #0A1D45; color: #fff; box-shadow: 0 3px 0 #061330; }
+#kmcal-wk1:checked ~ .kmcal-tablist label[for="kmcal-wk1"] em, #kmcal-wk2:checked ~ .kmcal-tablist label[for="kmcal-wk2"] em { color: #FFB3DA; }
+#kmcal-wk1:focus-visible ~ .kmcal-tablist label[for="kmcal-wk1"], #kmcal-wk2:focus-visible ~ .kmcal-tablist label[for="kmcal-wk2"] { outline: 3px solid #EC1C82; outline-offset: 2px; }
+.kmcal-pane { display: none; }
+#kmcal-wk1:checked ~ .kmcal-p1, #kmcal-wk2:checked ~ .kmcal-p2 { display: block; }
+
+</style>
+</head>
+<body>
+
+<div class="kmcal-stage">
+<div class="kmcal">
+
+
+  <div class="kmcal-top">
+    <div>
+      <div class="kmcal-eyebrow"><i></i><span>The Mashore Blueprint</span></div>
+      <h1>Mastery Support Calendar</h1>
+      <p class="kmcal-sub">Every call is a shortcut. Click any call to join.</p>
+    </div>
+    <div class="kmcal-brand"><b>Krista Mashore</b><em>COACHING</em></div>
+  </div>
+
+  <p class="kmcal-note"><b>Reminder:</b> Have your camera on or full name displayed to avoid removal. Names like &ldquo;iPhone,&rdquo; and AI notetakers are not allowed. Raise your hand for help and have the platform you need open and ready.</p>
+
+  <a class="kmcal-banner kmcal-banner-btn" href="#" onclick="kmcalOpenSkinModal(event)">
+    <span class="kmcal-tag">Every Day</span>
+    <span class="kmcal-ttl">Skin in the Game</span>
+    <span class="kmcal-txt">Click to see today's hosts &amp; join the call</span>
+  </a>
+
+  <div class="kmcal-modal-overlay" id="kmcalSkinModal" onclick="if(event.target===this){kmcalCloseSkinModal();}">
+    <div class="kmcal-modal" role="dialog" aria-modal="true" aria-labelledby="kmcalSkinModalTitle">
+      <button type="button" class="kmcal-modal-close" onclick="kmcalCloseSkinModal()" aria-label="Close">&times;</button>
+      <h2 id="kmcalSkinModalTitle">Skin in the Game &ndash; Host Schedule</h2>
+      <p class="kmcal-modal-sub">All times Pacific. Find your host below, then join the call.</p>
+      <a class="kmcal-join-btn" href="https://zoom.us/j/96062300372#success" target="_blank" rel="noopener noreferrer">Join Call</a>
+      <ul class="kmcal-host-list">
+        <li><span>Mary Ellen Triolo</span><span class="kmcal-host-time">3:15&ndash;3:45 am</span></li>
+        <li><span>Mary Ellen Triolo</span><span class="kmcal-host-time">3:45 am</span></li>
+        <li><span>Sumin Acquavella</span><span class="kmcal-host-time">4:00 am</span></li>
+        <li><span>Sumin Acquavella</span><span class="kmcal-host-time">4:15 am</span></li>
+        <li><span>Katrina Carter</span><span class="kmcal-host-time">4:30 am</span></li>
+        <li><span>Katrina Carter</span><span class="kmcal-host-time">4:45 am</span></li>
+        <li><span>Shanara Carter</span><span class="kmcal-host-time">5:00&ndash;5:15 am</span></li>
+        <li><span>Shanara Carter</span><span class="kmcal-host-time">5:15&ndash;5:30 am</span></li>
+        <li><span>Todd Porter</span><span class="kmcal-host-time">5:30&ndash;5:45 am</span></li>
+        <li><span>Todd Porter</span><span class="kmcal-host-time">5:45&ndash;6:00 am</span></li>
+        <li><span>Tara Roy</span><span class="kmcal-host-time">6:00&ndash;6:30 am</span></li>
+        <li><span>Lisa Pinder</span><span class="kmcal-host-time">6:30 am</span></li>
+        <li><span>Lisa Pinder</span><span class="kmcal-host-time">6:45 am</span></li>
+        <li><span>Duane Newberry</span><span class="kmcal-host-time">7:00 am</span></li>
+        <li><span>Duane Newberry</span><span class="kmcal-host-time">7:15 am</span></li>
+        <li><span>Duane Newberry</span><span class="kmcal-host-time">7:30 am</span></li>
+        <li><span>Duane Newberry</span><span class="kmcal-host-time">7:45 am</span></li>
+        <li><span>Susan Gorden Ryan</span><span class="kmcal-host-time">9:00 am</span></li>
+        <li><span>Heather Jones</span><span class="kmcal-host-time">2:00 pm</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="kmcal-tabs">
+    <input type="radio" name="kmcal-wk" id="kmcal-wk1" class="kmcal-r" checked>
+    <input type="radio" name="kmcal-wk" id="kmcal-wk2" class="kmcal-r">
+    <div class="kmcal-tablist">
+      <label for="kmcal-wk1"><em id="kmcal-tag1"></em><b>Week of Jan 4</b><span>Jan 4 &ndash; 8</span></label>
+      <label for="kmcal-wk2"><em id="kmcal-tag2"></em><b>Week of Jan 11</b><span>Jan 11 &ndash; 15</span></label>
+    </div>
+<div class="kmcal-pane kmcal-p1">
+  <div class="kmcal-week">
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>MON</b><i>Jan 4</i></div>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer"><div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">6:00 &ndash; 7:00 am PT</div></a>
+      <a class="kmcal-call kmcal-pink" href="https://us06web.zoom.us/meeting/register/mxvDqUyzSSanXupCRnj-kg" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Coaching Call</div><div class="kmcal-t">8:00 &ndash; 9:00 am PT</div></a>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-purple" href="https://us02web.zoom.us/meeting/register/tZwoceqsqz4oGtfq7xZIh39Pvvj6vuog8YFx" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Video Script School</div><div class="kmcal-t">12:00 pm PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86844179805?pwd=On5nHkpOf3qHA5IB93THUnhE9T3WEq.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:30 &ndash; 1:30 pm PT</div></a>
+    </div>
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>TUE</b><i>Jan 5</i></div>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/85181544892" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Managing Your Mind with Vickee</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85717972212?pwd=MrdEQwIfxsQ98YZfUSh0AuDFYpdAQ6.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
+    </div>
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>WED</b><i>Jan 6</i></div>
+      <a class="kmcal-call kmcal-pink" href="https://us06web.zoom.us/meeting/register/BWPaEGBqRIiTfA58KcTVxg" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mastery Coaching Call</div><div class="kmcal-t">8:00 &ndash; 9:15 am PT</div></a>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">10:15 &ndash; 11:15 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86034246898?pwd=TnHkmXK7avImUqxLUMlOuaJYIfoKiv.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:00 &ndash; 1:00 pm PT</div></a>
+    </div>
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>THU</b><i>Jan 7</i></div>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85781260004?pwd=ctyeaN7Na598vBeTKIHWwOcFqojOXx.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">6:00 &ndash; 7:00 am PT</div></a>
+      <div class="kmcal-call kmcal-blue">
+        <div class="kmcal-n">Group Accountability</div><div class="kmcal-t">8:00 &ndash; 9:00 am PT</div>
+        <div class="kmcal-t" style="margin-top:8px;">Reach out to your advisor through Voxer to get a link:<br>Dina: Dina KMC<br>Jennifer: jnew1972</div></div>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85717972212?pwd=MrdEQwIfxsQ98YZfUSh0AuDFYpdAQ6.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
+    </div>
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>FRI</b><i>Jan 8</i></div>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/88321885201?pwd=ixDeR9u36l8E3T7GHUJTFgbbHlG77v.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">9:30 &ndash; 11:00 am PT</div></a>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/88119010649?pwd=err0fWRwlzTzTgFWBKDs2mZGwgMgEw.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">1:00 &ndash; 2:00 pm PT</div></a>
+    </div>
+
+  </div>
+
+</div>
+<div class="kmcal-pane kmcal-p2">
+  <div class="kmcal-week">
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>MON</b><i>Jan 11</i></div>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer"><div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">6:00 &ndash; 7:00 am PT</div></a>
+      <a class="kmcal-call kmcal-pink" href="https://us06web.zoom.us/meeting/register/mxvDqUyzSSanXupCRnj-kg" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Coaching Call</div><div class="kmcal-t">8:00 &ndash; 9:00 am PT</div></a>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-purple" href="https://us02web.zoom.us/meeting/register/tZwoceqsqz4oGtfq7xZIh39Pvvj6vuog8YFx" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Video Script School</div><div class="kmcal-t">12:00 pm PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86844179805?pwd=On5nHkpOf3qHA5IB93THUnhE9T3WEq.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:30 &ndash; 1:30 pm PT</div></a>
+    </div>
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>TUE</b><i>Jan 12</i></div>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/85181544892" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Managing Your Mind with Vickee</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85717972212?pwd=MrdEQwIfxsQ98YZfUSh0AuDFYpdAQ6.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
+    </div>
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>WED</b><i>Jan 13</i></div>
+      <a class="kmcal-call kmcal-pink" href="https://us06web.zoom.us/meeting/register/BWPaEGBqRIiTfA58KcTVxg" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mastery Coaching Call</div><div class="kmcal-t">8:00 &ndash; 9:15 am PT</div></a>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">10:15 &ndash; 11:15 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86034246898?pwd=TnHkmXK7avImUqxLUMlOuaJYIfoKiv.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:00 &ndash; 1:00 pm PT</div></a>
+    </div>
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>THU</b><i>Jan 14</i></div>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85781260004?pwd=ctyeaN7Na598vBeTKIHWwOcFqojOXx.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">6:00 &ndash; 7:00 am PT</div></a>
+      <div class="kmcal-call kmcal-blue">
+        <div class="kmcal-n">Group Accountability</div><div class="kmcal-t">8:00 &ndash; 9:00 am PT</div>
+        <div class="kmcal-t" style="margin-top:8px;">Reach out to your advisor through Voxer to get a link:<br>Dina: Dina KMC<br>Jennifer: jnew1972</div></div>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85717972212?pwd=MrdEQwIfxsQ98YZfUSh0AuDFYpdAQ6.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
+    </div>
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>FRI</b><i>Jan 15</i></div>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/88321885201?pwd=ixDeR9u36l8E3T7GHUJTFgbbHlG77v.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">9:30 &ndash; 11:00 am PT</div></a>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/88119010649?pwd=err0fWRwlzTzTgFWBKDs2mZGwgMgEw.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">1:00 &ndash; 2:00 pm PT</div></a>
+    </div>
+
+  </div>
+
+</div>
+  </div>
+
+  <p class="kmcal-foot">All times are Pacific. All calls are subject to change or removal at any time based on student need and team capacity.</p>
+
+</div>
+</div>
+
+<script>
+function kmcalOpenSkinModal(e){
+  if (e) { e.preventDefault(); }
+  document.getElementById('kmcalSkinModal').classList.add('kmcal-open');
+  document.body.style.overflow = 'hidden';
+}
+function kmcalCloseSkinModal(){
+  document.getElementById('kmcalSkinModal').classList.remove('kmcal-open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', function(e){
+  if (e.key === 'Escape') { kmcalCloseSkinModal(); }
+});
+
+// Weekly tabs: open the week we are in (before Jan 4 opens the first week) and tag This Week / Next Week.
+(function(){
+  var weeks=[{r:'kmcal-wk1',tag:'kmcal-tag1',start:new Date(2027,0,4)},{r:'kmcal-wk2',tag:'kmcal-tag2',start:new Date(2027,0,11)}];
+  var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate()), DAY=864e5, cur=0, found=false;
+  weeks.forEach(function(w,i){ var diff=Math.floor((today-w.start)/DAY);
+    if(diff>=0&&diff<7){cur=i;found=true;}
+    else if(!found&&diff>=7){cur=Math.min(i+1,weeks.length-1);} });
+  weeks.forEach(function(w,i){ var t=document.getElementById(w.tag); if(!t)return;
+    var inWeek=Math.floor((today-w.start)/DAY); 
+    if(inWeek>=0&&inWeek<7) t.textContent='This Week';
+    else if(inWeek>=-7&&inWeek<0&&today>=new Date(2027,0,4)) t.textContent='Next Week';
+    else if(inWeek<-7||inWeek<0) t.textContent='Coming Up'; });
+  document.getElementById(weeks[cur].r).checked=true;
+})();
+</script>
+</body>
+</html>
