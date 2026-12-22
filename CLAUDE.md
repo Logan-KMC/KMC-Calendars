@@ -31,7 +31,7 @@ Several people edit this repo from their own computers, so your local copy may b
 | `mashore-blueprint-cab-support-calendar.html` | CAB Support Calendar (since Dec 22, 2026 it has dated week tabs like Mastery: Dec 21-25, Dec 28-Jan 1, Jan 4-8, `cwk-pane`/`cwk-tablist`; holiday closures are cards in the tabs; no holiday banner) |
 | `Elite-blueprint-support-calendar.html` | Elite Support Calendar (since Dec 22, 2026 it has dated week tabs like Mastery: Dec 21-25, Dec 28-Jan 1, Jan 4-8; holiday closures are cards in the tabs; no holiday banner) |
 | `mastery-calendar-updated.html` | Mastery Support Calendar (uses `kmcal-` class prefix; since Dec 22, 2026 it has dated WEEK TABS like Marketing BOSS: Dec 21-25, Dec 28-Jan 1, Jan 4-8; holiday closures are cards inside the tabs, so it has NO holiday banner; Wed Power Hour is off the Dec 23 and Dec 30 Wednesdays only; a script opens the current week and tags This Week / Next Week; add new weeks by copying a `kmcal-pane` plus its radio and label) |
-| `ai-for-agents-blueprint-support-calendar.html` | AI For Agents Blueprint Support Calendar |
+| `ai-for-agents-blueprint-support-calendar.html` | AI For Agents Blueprint Support Calendar (**NOT an active calendar, user said Dec 22, 2026: do not update it anymore and do not include it in all-calendar changes**) |
 | `ai-mastermind-call-calendar.html` | AI Mastermind Call Calendar |
 | `kmo-calendar.html` | KMO Calendar (since Dec 22, 2026 it has dated week tabs like Mastery: Dec 21-25, Dec 28-Jan 1, Jan 4-8; holiday closures are cards in the tabs; no holiday banner; page height is 950-975 px, still under the 1000 px iframe) |
 | `30-day-success-plan.html` | 30 Day Success Plan |
