@@ -30,7 +30,7 @@ Several people edit this repo from their own computers, so your local copy may b
 |---|---|
 | `mashore-blueprint-cab-support-calendar.html` | CAB Support Calendar |
 | `Elite-blueprint-support-calendar.html` | Elite Support Calendar |
-| `mastery-calendar-updated.html` | Mastery Support Calendar (uses `kmcal-` class prefix) |
+| `mastery-calendar-updated.html` | Mastery Support Calendar (uses `kmcal-` class prefix; since Dec 22, 2026 it has dated WEEK TABS like Marketing BOSS: Dec 21-25, Dec 28-Jan 1, Jan 4-8; holiday closures are cards inside the tabs, so it has NO holiday banner; Wed Power Hour is off the Dec 23 and Dec 30 Wednesdays only; a script opens the current week and tags This Week / Next Week; add new weeks by copying a `kmcal-pane` plus its radio and label) |
 | `ai-for-agents-blueprint-support-calendar.html` | AI For Agents Blueprint Support Calendar |
 | `ai-mastermind-call-calendar.html` | AI Mastermind Call Calendar |
 | `kmo-calendar.html` | KMO Calendar |
@@ -87,7 +87,8 @@ Memory does not carry between people or computers, so track anything dated here.
 
 - **Retreat week (Nov 10-13, 2026) is over; cleaned up Nov 15, 2026.** The "Modified Coaching Schedule" banner was removed from Mastery, Elite, CAB, Boss, AI Mastermind and BOSS Training and Support, and the Tue-Fri calls that had been trimmed were restored on Mastery, Elite, CAB, Boss and AI Mastermind (with the new Mashore Method Office Hours links). The old yellow retreat announcement stays removed.
 
-- **Thanksgiving week 2026: REMOVED on Nov 30, 2026 from Success Plan, Mastery, Elite, CAB, Boss, AI Mastermind and KMO (banner reverted, Wed-Fri calls restored); the Wed BOSS training link on Boss + AI Mastermind was updated to `…register/eG2Y5JwWSRytxmp54sIL1g`. On the two Marketing Boss pages the banner was removed and only the Week 3 (Nov 23-27) 'No Classes Thanksgiving' cards and note remain, since that week is past. Still carrying the Thanksgiving banner and trimmed Wed-Fri (not requested yet): AI For Agents and BOSS Training and Support. Ask the user.** UPDATE Dec 2, 2026: the Wed BOSS training link on Boss + AI Mastermind was changed BACK to `…register/LxdyHKZWTqG7dDr0asiMug` (the Nov 23 `…eG2Y5…` link is no longer used).
+- **Thanksgiving week 2026: REMOVED on Nov 30, 2026 from Success Plan, Mastery, Elite, CAB, Boss, AI Mastermind and KMO (banner reverted, Wed-Fri calls restored); the Wed BOSS training link on Boss + AI Mastermind was updated to `…register/eG2Y5JwWSRytxmp54sIL1g`. On the two Marketing Boss pages the banner was removed and only the Week 3 (Nov 23-27) 'No Classes Thanksgiving' cards and note remain, since that week is past. Still carrying the Thanksgiving banner and trimmed Wed-Fri (not requested yet): AI For Agents and BOSS Training and Support. Ask the user.**
+ UPDATE Dec 2, 2026: the Wed BOSS training link on Boss + AI Mastermind was changed BACK to `…register/LxdyHKZWTqG7dDr0asiMug` (the Nov 23 `…eG2Y5…` link is no longer used).
 
 - **Marketing BOSS: no Monday Advanced Office Hours (Nov 30, 2026).** Warren's Monday 3-5 pm PT Advanced Office Hours was removed from Week 4 on both Marketing BOSS pages, and the user said it stays off all future Mondays. When adding new weeks, do NOT include it on Mondays (Beginner Office Hours Monday and Advanced on Wed/Thu are unchanged). The past Week 3 (Nov 23) Monday card was left as is.
 
@@ -125,7 +126,7 @@ A live, read-only page showing what Logan Vertiz (KMC Support) is working on: a 
 
 **This repo is public**, so anyone with the link can read the page. Logan decided (Dec 14, 2026) that Dina, his boss, should see everything, including notes and source links, so nothing is hidden on purpose. Still keep passwords and anything truly sensitive out of task titles and notes.
 
-- **TEMPORARY holiday banner (added Dec 16, 2026, on KMO, CAB, Elite, Mastery, AI Mastermind, Boss and 30 Day Success Plan).** A red/green "IMPORTANT: HOLIDAY COACHING SCHEDULE & OFFICE CLOSURES" box near the top (class `cwk-xmas`, `kmcal-xmas` on Mastery; its CSS is a block at the end of each `<style>`, marked TEMPORARY). It says: Wed Dec 23, Mon Dec 28 (added Dec 21) and Wed Dec 30 no coaching calls; Dec 24 & 25 and Dec 31 & Jan 1 offices closed. Keep it until the user says to remove it (delete the HTML block and the CSS block, then this line). The user said the actual calls on those days will be changed separately the following week; the banner did not touch any calls.
+- **TEMPORARY holiday banner (added Dec 16, 2026, on KMO, CAB, Elite, AI Mastermind, Boss and 30 Day Success Plan; removed from Mastery Dec 22, 2026 because its week tabs show the closures).** A red/green "IMPORTANT: HOLIDAY COACHING SCHEDULE & OFFICE CLOSURES" box near the top (class `cwk-xmas`, `kmcal-xmas` on Mastery; its CSS is a block at the end of each `<style>`, marked TEMPORARY). It says: Wed Dec 23, Mon Dec 28 (added Dec 21) and Wed Dec 30 no coaching calls; Dec 24 & 25 and Dec 31 & Jan 1 offices closed. Keep it until the user says to remove it (delete the HTML block and the CSS block, then this line). The user said the actual calls on those days will be changed separately the following week; the banner did not touch any calls.
 
 - **TEMPORARY, Wed Dec 16, 2026 only: Wednesday Office Hours moved from 11:00 am-12:00 pm PT to 12:00-1:00 pm PT** on Elite (`Elite-blueprint-support-calendar.html`) and Mastery (`mastery-calendar-updated.html`), link `...j/86034246898`. These pages are not dated, so revert both to 11:00 am-12:00 pm PT after today (Dec 16), then delete this line.
 
