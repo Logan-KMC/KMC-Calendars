@@ -1,7 +1,70 @@
 {
- "updatedAt": 1797603824580,
+ "updatedAt": 1797948821410,
  "appliedThrough": 1797603691393,
  "tasks": {
+  "ad-anthony-access": {
+   "createdAt": 1797949000000,
+   "from": "San Diego ads",
+   "note": "",
+   "source": "granola",
+   "sourceUrl": "https://notes.granola.ai/d/not_bg7jasn4ysd2xq",
+   "status": "todo",
+   "title": "Get Anthony set up: Meta Business admin permissions (ask Kerri to approve the token request) and a GoHighLevel account",
+   "updatedAt": 1797949000000
+  },
+  "ad-anthony-images": {
+   "createdAt": 1797949000000,
+   "due": "2026-12-22",
+   "from": "Anthony",
+   "note": "",
+   "source": "slack",
+   "sourceUrl": "https://kmchbk.slack.com/archives/D0CSBEWAJDB/p1797892802261519",
+   "status": "todo",
+   "title": "Give Anthony feedback on his San Diego ad images",
+   "updatedAt": 1797949000000
+  },
+  "ad-keyword-dm": {
+   "createdAt": 1797949000000,
+   "due": "2026-12-22",
+   "from": "San Diego ads",
+   "note": "Add keyword spellings, shorten the DM, add the real link.",
+   "source": "granola",
+   "sourceUrl": "https://notes.granola.ai/d/not_bg7jasn4ysd2xq",
+   "status": "todo",
+   "title": "Review Chelsea's videos against Meta rules and finalize the SoCal comment keyword and DM message",
+   "updatedAt": 1797949000000
+  },
+  "ad-ticket-price": {
+   "createdAt": 1797949000000,
+   "due": "2026-12-22",
+   "from": "San Diego ads",
+   "note": "Past range was $230 to $860.",
+   "source": "granola",
+   "sourceUrl": "https://notes.granola.ai/d/not_bg7jasn4ysd2xq",
+   "status": "todo",
+   "title": "Confirm the max ticket price for the San Diego ads",
+   "updatedAt": 1797949000000
+  },
+  "dina-boss-tiles": {
+   "createdAt": 1797949000000,
+   "from": "Dina",
+   "note": "Use the 16:9 thumbnails from Dina's second email.",
+   "source": "gmail",
+   "sourceUrl": "https://mail.google.com/mail/#all/1a29975eea26ab0f",
+   "status": "todo",
+   "title": "Rebuild the BOSS-only Academy into 6 tiles: Workbook, Calendar, Resources, Training Replays, Authority Website Hub, Share a Skill (with Amanda)",
+   "updatedAt": 1797949000000
+  },
+  "dina-referral-tile": {
+   "createdAt": 1797949000000,
+   "from": "Dina",
+   "note": "Test the links and access on all five, then tell Dina so she can review before rollout.",
+   "source": "gmail",
+   "sourceUrl": "https://mail.google.com/mail/#all/1a29a14ea0201fa7",
+   "status": "todo",
+   "title": "Create the Community Market Leader Referral Network tile for KMO, CAB, Elite, Mastery and Mastermind (with Amanda)",
+   "updatedAt": 1797949000000
+  },
   "g-jackie-dns": {
    "createdAt": 1796920227000,
    "doneAt": 1797271444510,
@@ -28,6 +91,7 @@
   },
   "g-onetomany": {
    "createdAt": 1796945071000,
+   "doneAt": 1797603494626,
    "due": "2026-12-17",
    "from": "Dina",
    "key": "granola:not_3piwujwe2gnv2o:one-to-many",
@@ -36,8 +100,7 @@
    "sourceUrl": "https://notes.granola.ai/d/not_3piwujwe2gnv2o",
    "status": "done",
    "title": "Decide what happens to the One-to-Many Marketing call after next Thursday's session (drop for the break or keep to end of Feb)",
-   "updatedAt": 1797603494626,
-   "doneAt": 1797603494626
+   "updatedAt": 1797603494626
   },
   "g-success-cal": {
    "createdAt": 1796945068000,
@@ -64,6 +127,36 @@
    "title": "Audit and renew the Zoom links that expire at the end of the month, ahead of January",
    "updatedAt": 1797603510304
   },
+  "huddle-amanda-thumbs": {
+   "createdAt": 1797949000000,
+   "from": "Monday huddle",
+   "note": "",
+   "source": "granola",
+   "sourceUrl": "https://notes.granola.ai/d/not_pwo99kjq9eethg",
+   "status": "todo",
+   "title": "Show Amanda how to upload thumbnails and manage Academy content",
+   "updatedAt": 1797949000000
+  },
+  "huddle-recording": {
+   "createdAt": 1797949000000,
+   "from": "Monday huddle",
+   "note": "Was uploading it during the Dec 21 huddle.",
+   "source": "granola",
+   "sourceUrl": "https://notes.granola.ai/d/not_pwo99kjq9eethg",
+   "status": "working",
+   "title": "Upload the Dec 17 Marketing Boss recording with the right title",
+   "updatedAt": 1797949000000
+  },
+  "huddle-resubmit": {
+   "createdAt": 1797949000000,
+   "from": "Monday huddle",
+   "note": "Vincent is processing the refund.",
+   "source": "granola",
+   "sourceUrl": "https://notes.granola.ai/d/not_pwo99kjq9eethg",
+   "status": "todo",
+   "title": "Tell Stephanie to resubmit her video under Market Update",
+   "updatedAt": 1797949000000
+  },
   "m-module-renovation": {
    "createdAt": 1797345600000,
    "from": "Logan",
@@ -73,6 +166,16 @@
    "status": "working",
    "title": "Module update/renovation",
    "updatedAt": 1797345600000
+  },
+  "rhica-seminar": {
+   "createdAt": 1797949000000,
+   "from": "Rhica",
+   "note": "",
+   "source": "slack",
+   "sourceUrl": "https://kmchbk.slack.com/archives/D0A42A58VHR/p1797874405413479",
+   "status": "todo",
+   "title": "Reply to Rhica about details for Jaylin's January home seller and buyer seminar",
+   "updatedAt": 1797949000000
   },
   "s-brittany-login": {
    "createdAt": 1797005127000,
@@ -87,6 +190,7 @@
   },
   "s-replay-link": {
    "createdAt": 1797271702000,
+   "doneAt": 1797603685223,
    "due": "2026-12-14",
    "from": "Dina",
    "key": "slack:C0CQ35UKLDR:replay-link-1214",
@@ -95,22 +199,22 @@
    "sourceUrl": "https://kmchbk.slack.com/archives/C0CQ35UKLDR/p1797270255877439",
    "status": "done",
    "title": "Add the boss-setup lesson 18-1 link with the 12/14 Mastermind recording replay",
-   "updatedAt": 1797603685223,
-   "doneAt": 1797603685223
+   "updatedAt": 1797603685223
   },
   "s-sandiego-ads": {
    "createdAt": 1797271701000,
    "from": "Chelsea Hilt",
    "key": "slack:C0CSCBS3TNJ:sandiego-ads-run",
-   "note": "Starts after the planning meeting. Access, tracking, the ads, pages, follow-up and budget decisions need to be in place first.",
+   "note": "Dec 21: campaigns to be ready for the Dec 22 meeting. Ad launch target Dec 26. Testing image vs. video, AI vs. real reel, plus comment keyword to DM.",
    "source": "slack",
    "sourceUrl": "https://kmchbk.slack.com/archives/C0CSCBS3TNJ/p1797262628348499",
-   "status": "todo",
+   "status": "working",
    "title": "Run the micro-budget ads for the San Diego event (Jan 28-29)",
-   "updatedAt": 1797271701000
+   "updatedAt": 1797949000000
   },
   "s-sandiego-meeting": {
    "createdAt": 1797271700000,
+   "doneAt": 1797603659558,
    "due": "2026-12-16",
    "from": "Chelsea Hilt",
    "key": "slack:C0CSCBS3TNJ:sandiego-ads-meeting",
@@ -119,11 +223,11 @@
    "sourceUrl": "https://kmchbk.slack.com/archives/C0CSCBS3TNJ/p1797262628348499",
    "status": "done",
    "title": "Meet with Chelsea, Kerri and Anthony on Zoom to plan the micro-budget ads for the San Diego in-person event",
-   "updatedAt": 1797603659558,
-   "doneAt": 1797603659558
+   "updatedAt": 1797603659558
   },
   "sp-attach-files": {
    "createdAt": 1797098000000,
+   "doneAt": null,
    "due": "2026-12-14",
    "from": "Success Plan Rebuild",
    "key": "plan:attach-files",
@@ -132,8 +236,29 @@
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "status": "working",
    "title": "Attach the files the videos promise (Daily Sheet, Stop Snap & Switch book, Red/Blue Ocean part 1 slides, Dream Client prompt doc, slogan slides, budget spreadsheet) and Vickee's worksheets once she approves them",
-   "updatedAt": 1797603505043,
-   "doneAt": null
+   "updatedAt": 1797603505043
+  },
+  "sp-boss-tile-list": {
+   "createdAt": 1797949000000,
+   "due": "2027-01-04",
+   "from": "Success Plan Rebuild",
+   "note": "Only how students use BOSS during the Success Plan. Reshoot or add a video if needed.",
+   "source": "slack",
+   "sourceUrl": "https://docs.google.com/document/d/1BxF65qdCnbgvC-of6cHZ37MMhLBHIq68zmrBudhUQ-Y/edit",
+   "status": "todo",
+   "title": "Send Jerry the list for the Success Plan BOSS Resources tile (current videos, 5 \"Using BOSS\" videos, \"Now What?\")",
+   "updatedAt": 1797949000000
+  },
+  "sp-call-replays": {
+   "createdAt": 1797949000000,
+   "due": "2027-01-25",
+   "from": "Success Plan Rebuild",
+   "note": "No need to go back years.",
+   "source": "slack",
+   "sourceUrl": "https://docs.google.com/document/d/1BxF65qdCnbgvC-of6cHZ37MMhLBHIq68zmrBudhUQ-Y/edit",
+   "status": "todo",
+   "title": "Add Krista's Call Replays to the Success Plan, starting with the Jan 25 call",
+   "updatedAt": 1797949000000
   },
   "sp-dupes": {
    "createdAt": 1797098000000,
@@ -187,15 +312,15 @@
   },
   "sp-empty-lesson-files": {
    "createdAt": 1797098000000,
-   "due": "2026-12-14",
+   "due": "2027-01-04",
    "from": "Success Plan Rebuild",
    "key": "plan:empty-lesson-files",
-   "note": "Confidence worksheet and 10-day thought log are DONE and posted Dec 17.",
+   "note": "Vickee's Final Checklist now puts the budget spreadsheet with Amanda and the graduation checklist with Dina and Jennifer.",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "status": "todo",
    "title": "Create the files for the two empty lessons still open: budget spreadsheet (with Amanda) and graduation checklist (with Dina and Jennifer)",
-   "updatedAt": 1797561100000
+   "updatedAt": 1797949000000
   },
   "sp-fb-link": {
    "createdAt": 1797098000000,
@@ -248,14 +373,15 @@
   },
   "sp-install-question": {
    "createdAt": 1797561100000,
+   "doneAt": 1797949000000,
    "due": "2026-12-18",
    "from": "Success Plan Rebuild",
-   "note": "I asked in #success-plan-rebuild Dec 17 at 8:30 PM. No reply yet.",
+   "note": "Answered in Vickee's Final Checklist: no install video needed, students already get the tutorials by email.",
    "source": "slack",
    "sourceUrl": "https://kmchbk.slack.com/archives/C0CFDLYMUG3",
-   "status": "todo",
+   "status": "done",
    "title": "Get an answer from Vickee/Jerry: is a \"how to install BOSS\" video still needed? (students already get an email with install tutorials)",
-   "updatedAt": 1797561100000
+   "updatedAt": 1797949000000
   },
   "sp-l15-ask-vincent": {
    "createdAt": 1797098000000,
@@ -281,6 +407,7 @@
   },
   "sp-l15-tell-hold": {
    "createdAt": 1797098000000,
+   "doneAt": 1797603577259,
    "from": "Success Plan Rebuild",
    "key": "plan:l15-tell-hold",
    "note": "It is still on Jerry's Dec 10 list.",
@@ -288,8 +415,7 @@
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "status": "done",
    "title": "Tell Jerry and Vickee the editor install video is on hold and why",
-   "updatedAt": 1797603577259,
-   "doneAt": 1797603577259
+   "updatedAt": 1797603577259
   },
   "sp-l16-submit-self": {
    "createdAt": 1797098000000,
@@ -345,15 +471,15 @@
   },
   "sp-l4-orientation": {
    "createdAt": 1797098000000,
-   "due": "2026-12-14",
+   "due": "2027-01-04",
    "from": "Success Plan Rebuild",
    "key": "plan:l4-orientation",
-   "note": "",
+   "note": "Amanda and I decide who records it.",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "status": "todo",
    "title": "Make Lesson 4: BOSS Orientation video (with Amanda; replaces Dina's stand-in tour)",
-   "updatedAt": 1797098000000
+   "updatedAt": 1797949000000
   },
   "sp-login": {
    "createdAt": 1797098000000,
@@ -369,6 +495,7 @@
   },
   "sp-meet-amanda-film": {
    "createdAt": 1797098000000,
+   "doneAt": 1797603588616,
    "from": "Success Plan Rebuild",
    "key": "plan:meet-amanda-film",
    "note": "",
@@ -376,8 +503,7 @@
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "status": "done",
    "title": "Meet with Amanda to split How to Film (she records her half)",
-   "updatedAt": 1797603588616,
-   "doneAt": 1797603588616
+   "updatedAt": 1797603588616
   },
   "sp-mindset-link": {
    "createdAt": 1797098000000,
@@ -415,17 +541,28 @@
    "title": "Orientation Zoom link and time (Amanda sent it: Monday 8 AM Pacific)",
    "updatedAt": 1797098000000
   },
+  "sp-payment-link": {
+   "createdAt": 1797949000000,
+   "due": "2027-01-04",
+   "from": "Success Plan Rebuild",
+   "note": "Vickee asked billing to send it to Jerry.",
+   "source": "slack",
+   "sourceUrl": "https://docs.google.com/document/d/1BxF65qdCnbgvC-of6cHZ37MMhLBHIq68zmrBudhUQ-Y/edit",
+   "status": "todo",
+   "title": "Make sure Jerry gets the payment link for the video submission form",
+   "updatedAt": 1797949000000
+  },
   "sp-remove-leftovers": {
    "createdAt": 1797098000000,
-   "due": "2026-12-14",
+   "due": "2027-01-04",
    "from": "Success Plan Rebuild",
    "key": "plan:remove-leftovers",
-   "note": "Fixed copies posted Dec 17: Lesson 37 Dream Client Blueprint, Lesson 16 Android guide, Lesson 50 slides (exported PDFs still need swapping in by Jerry). STILL OPEN: Lesson 30 slides (needs shared-drive access), Lessons 15, 18, 40, 47 (need source files; Lesson 18 depends on Vickee keeping it). Vickee: disregard the diet book link.",
+   "note": "From Vickee's Final Checklist. Lesson 18 is being removed, so no fix needed there. Lessons 37, 16 and 50 are sent.",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "status": "todo",
-   "title": "Remove leftovers students can see: \"ALEX ADD LINK HERE\", \"EDIT THIS ONE\", \"fillable PDF or Google Docs?\", the diet-book link, internal labels (Edison, Vincent, KMCV, KMRV), \"Copy of\" in file names",
-   "updatedAt": 1797561100000
+   "title": "File clean-up: Lesson 40 worksheet (\"ALEX ADD LINK HERE\" and numbering), Lesson 47 last line, Lesson 30 slides notes, Lesson 15 Daily Sheet (\"Skin in the Game\", AM/PM)",
+   "updatedAt": 1797949000000
   },
   "sp-reply-worksheets": {
    "createdAt": 1797098000000,
@@ -441,15 +578,15 @@
   },
   "sp-resource-list": {
    "createdAt": 1797098000000,
-   "due": "2026-12-14",
+   "due": "2027-01-04",
    "from": "Success Plan Rebuild",
    "key": "plan:resource-list",
-   "note": "Vickee assigned this to me in #success-plan-rebuild on Dec 9. Questions go to Jerry.",
+   "note": "Vickee: anything a student would want to get to quickly and grab a link for.",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "status": "todo",
-   "title": "Write the Resource Links & Downloads list",
-   "updatedAt": 1797098000000
+   "title": "Send Jerry the Resource Links & Downloads list",
+   "updatedAt": 1797949000000
   },
   "sp-resources-tile": {
    "createdAt": 1797271703000,
@@ -503,6 +640,7 @@
   },
   "sp-submit-link": {
    "createdAt": 1797098000000,
+   "doneAt": 1797603618173,
    "from": "Success Plan Rebuild",
    "key": "plan:submit-link",
    "note": "",
@@ -510,23 +648,23 @@
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "status": "done",
    "title": "Make \"Submit Videos Here\" easy to find on the submit lesson and in the Resource Links tile",
-   "updatedAt": 1797603618173,
-   "doneAt": 1797603618173
+   "updatedAt": 1797603618173
   },
   "sp-success-calendar": {
    "createdAt": 1797098000000,
-   "due": "2026-12-14",
+   "due": "2027-01-04",
    "from": "Success Plan Rebuild",
    "key": "plan:success-calendar",
-   "note": "",
+   "note": "With Dina and Jennifer: Orientation Mondays 8 AM PT, Graduation Fridays 10 AM PT, every other live call including office hours.",
    "source": "manual",
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "status": "todo",
    "title": "Add every live call and its Zoom link to the Success Calendar",
-   "updatedAt": 1797098000000
+   "updatedAt": 1797949000000
   },
   "sp-vickee-zoom-uploads": {
    "createdAt": 1797098000000,
+   "doneAt": 1797603637340,
    "from": "Success Plan Rebuild",
    "key": "plan:vickee-zoom-uploads",
    "note": "",
@@ -534,11 +672,134 @@
    "sourceUrl": "https://docs.google.com/document/d/15-pz4LS7vcNnlha52NddTNJG-NfdqQMwk0agSdu-BKY/edit",
    "status": "done",
    "title": "Check whether Vickee's four Dec 3 Zoom recordings were uploaded to Mashore Method; if not, upload them or tell her",
-   "updatedAt": 1797603637340,
-   "doneAt": 1797603637340
+   "updatedAt": 1797603637340
+  },
+  "vibe-csv": {
+   "createdAt": 1797949000000,
+   "due": "2026-12-22",
+   "from": "Vibe call",
+   "note": "Kerri forwarded it by email Dec 21.",
+   "source": "granola",
+   "sourceUrl": "https://notes.granola.ai/d/not_en3sjls09dju6k",
+   "status": "todo",
+   "title": "Upload the audience CSV into Vibe",
+   "updatedAt": 1797949000000
+  },
+  "vibe-signoff": {
+   "createdAt": 1797949000000,
+   "due": "2026-12-22",
+   "from": "Vibe call",
+   "note": "Call today 12:30 PM CT. Spend needs to reach $5K to unlock the matching credit.",
+   "source": "granola",
+   "sourceUrl": "https://notes.granola.ai/d/not_en3sjls09dju6k",
+   "status": "todo",
+   "title": "Confirm the Vibe campaign plan with Krista and Kristian, and the Boss landing page URL (loop in Rex for the pixel)",
+   "updatedAt": 1797949000000
   }
  },
  "events": {
+  "c1222-bossoh": {
+   "title": "BOSS Office Hours",
+   "start": 1797969600000,
+   "end": 1797973200000,
+   "hidden": false
+  },
+  "c1222-sandiego": {
+   "title": "Meet Up: San Diego",
+   "start": 1797966000000,
+   "end": 1797969600000,
+   "hidden": false
+  },
+  "c1222-vibe": {
+   "title": "Vibe | Mashore Group and Kristian",
+   "start": 1797964200000,
+   "end": 1797966000000,
+   "hidden": false
+  },
+  "c1223-otm": {
+   "title": "One-to-Many Marketing Training (with Amanda)",
+   "start": 1798056000000,
+   "end": 1798059600000,
+   "hidden": false
+  },
+  "c1223-power": {
+   "title": "Power Hour with Vickee (covering)",
+   "start": 1798049700000,
+   "end": 1798053300000,
+   "hidden": false
+  },
+  "c1224-align": {
+   "title": "AI Alignment",
+   "start": 1798128000000,
+   "end": 1798129800000,
+   "hidden": false
+  },
+  "c1224-bossoh": {
+   "title": "BOSS Office Hours",
+   "start": 1798138800000,
+   "end": 1798142400000,
+   "hidden": false
+  },
+  "c1224-handoff": {
+   "title": "Team Handoff",
+   "start": 1798129800000,
+   "end": 1798131600000,
+   "hidden": false
+  },
+  "c1224-mastery": {
+   "title": "Regular Mastery Office Hours",
+   "start": 1798135200000,
+   "end": 1798138800000,
+   "hidden": false
+  },
+  "c1224-mmqa": {
+   "title": "Mastermind Q&A",
+   "start": 1798131600000,
+   "end": 1798135200000,
+   "hidden": false
+  },
+  "c1225-huddle": {
+   "title": "Huddle",
+   "start": 1798214400000,
+   "end": 1798218000000,
+   "hidden": false
+  },
+  "c1225-magazine": {
+   "title": "Magazine Skill Follow-Up (Doug and Ronnie)",
+   "start": 1798225200000,
+   "end": 1798228800000,
+   "hidden": false
+  },
+  "c1225-mastery": {
+   "title": "Regular Mastery Office Hours",
+   "start": 1798219800000,
+   "end": 1798225200000,
+   "hidden": false
+  },
+  "c1225-mmoh": {
+   "title": "Mastermind BOSS Office Hours with Jerry",
+   "start": 1798214400000,
+   "end": 1798218000000,
+   "hidden": false
+  },
+  "c1228-ads": {
+   "title": "Ads setup training with Vibe",
+   "start": 1798484400000,
+   "end": 1798486200000,
+   "hidden": false
+  },
+  "c1228-huddle": {
+   "title": "Monday Huddle with Dina, Logan & Amanda",
+   "start": 1798473600000,
+   "end": 1798477200000,
+   "hidden": false
+  },
+  "c1228-power": {
+   "title": "Power Hour with Vickee (covering)",
+   "start": 1798466400000,
+   "end": 1798470000000,
+   "hidden": false
+  },
   "e1nferg6alm0ta0r9ellgp7l0jh20261217t180000z": {
    "title": "Regular Mastery Office Hours",
    "start": 1797530400000,
