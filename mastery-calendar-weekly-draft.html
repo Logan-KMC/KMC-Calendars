@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mastery Support Calendar (Jan 4 weekly-tab draft)</title>
+<title>Mastery Support Calendar (weekly-tab draft)</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 html,body{margin:0;padding:0;background:#F6F4FA;}
@@ -147,22 +147,27 @@ a.kmcal-call:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge
 .kmcal-announce { border-radius: 14px; background: linear-gradient(180deg,#FFFBEA,#FFF1C2); border: 1px solid #F0CF6E; box-shadow: 0 3px 0 #E4BC4B, inset 0 1px 0 rgba(255,255,255,.9); }
 .kmcal-foot { border-top: 3px solid; border-image: linear-gradient(90deg,#EC1C82,#2E3192 55%,#29ABE2) 1; font-weight: 700; color: #475467; }
 
-/* Weekly tabs (draft for Jan 4, 2027): same idea as the Marketing BOSS calendar */
+
+/* Weekly tabs (draft): same idea as the Marketing BOSS calendar */
 .kmcal-r { position: absolute; opacity: 0; pointer-events: none; }
 .kmcal-tablist { display: flex; flex-wrap: wrap; gap: 10px; margin-top: clamp(10px,1.2vw,16px); }
 .kmcal-tablist label { cursor: pointer; display: flex; flex-direction: column; gap: 1px; padding: 9px 20px; border-radius: 14px;
-  border: 2px solid #D0D5DD; background: linear-gradient(180deg,#fff,#F2F4F7); color: #344054; transition: all .15s ease;
-  box-shadow: 0 3px 0 #D0D5DD; }
+  border: 2px solid #D0D5DD; background: linear-gradient(180deg,#fff,#F2F4F7); color: #344054; transition: all .15s ease; box-shadow: 0 3px 0 #D0D5DD; }
 .kmcal-tablist label b { font-size: clamp(12px,1.2vw,15px); font-weight: 800; }
 .kmcal-tablist label span { font-size: clamp(9.5px,.9vw,11.5px); font-weight: 600; }
-.kmcal-tablist label em { font-style: normal; font-size: clamp(8.5px,.76vw,10px); font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #EC1C82; }
-#kmcal-wk1:checked ~ .kmcal-tablist label[for="kmcal-wk1"], #kmcal-wk2:checked ~ .kmcal-tablist label[for="kmcal-wk2"] {
+.kmcal-tablist label em { font-style: normal; font-size: clamp(8.5px,.76vw,10px); font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #EC1C82; min-height: 1.2em; }
+#kmcal-wk1:checked ~ .kmcal-tablist label[for="kmcal-wk1"], #kmcal-wk2:checked ~ .kmcal-tablist label[for="kmcal-wk2"], #kmcal-wk3:checked ~ .kmcal-tablist label[for="kmcal-wk3"] {
   background: linear-gradient(180deg,#27508F 0%,#0F2B5C 100%); border-color: #0A1D45; color: #fff; box-shadow: 0 3px 0 #061330; }
-#kmcal-wk1:checked ~ .kmcal-tablist label[for="kmcal-wk1"] em, #kmcal-wk2:checked ~ .kmcal-tablist label[for="kmcal-wk2"] em { color: #FFB3DA; }
-#kmcal-wk1:focus-visible ~ .kmcal-tablist label[for="kmcal-wk1"], #kmcal-wk2:focus-visible ~ .kmcal-tablist label[for="kmcal-wk2"] { outline: 3px solid #EC1C82; outline-offset: 2px; }
+#kmcal-wk1:checked ~ .kmcal-tablist label[for="kmcal-wk1"] em, #kmcal-wk2:checked ~ .kmcal-tablist label[for="kmcal-wk2"] em, #kmcal-wk3:checked ~ .kmcal-tablist label[for="kmcal-wk3"] em { color: #FFB3DA; }
+#kmcal-wk1:focus-visible ~ .kmcal-tablist label[for="kmcal-wk1"], #kmcal-wk2:focus-visible ~ .kmcal-tablist label[for="kmcal-wk2"], #kmcal-wk3:focus-visible ~ .kmcal-tablist label[for="kmcal-wk3"] { outline: 3px solid #EC1C82; outline-offset: 2px; }
 .kmcal-pane { display: none; }
-#kmcal-wk1:checked ~ .kmcal-p1, #kmcal-wk2:checked ~ .kmcal-p2 { display: block; }
-
+#kmcal-wk1:checked ~ .kmcal-p1, #kmcal-wk2:checked ~ .kmcal-p2, #kmcal-wk3:checked ~ .kmcal-p3 { display: block; }
+/* holiday cards */
+.kmcal-call.kmcal-holiday { text-align: center; padding: clamp(12px,1.3vw,18px) clamp(8px,.9vw,12px); color: #fff; }
+.kmcal-holiday .kmcal-e { font-size: clamp(22px,2.4vw,30px); line-height: 1; margin-bottom: 5px; }
+.kmcal-holiday.kmcal-xmasc{--c1:#2E9B4F;--c2:#0B6B3A;--edge:#064A27;}
+.kmcal-holiday.kmcal-nyc{--c1:#F3C233;--c2:#C98F0A;--edge:#8A5F00;}
+.kmcal-holiday.kmcal-nocoach{--c1:#E0554B;--c2:#B42318;--edge:#7A150D;}
 </style>
 </head>
 <body>
@@ -221,11 +226,118 @@ a.kmcal-call:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge
   <div class="kmcal-tabs">
     <input type="radio" name="kmcal-wk" id="kmcal-wk1" class="kmcal-r" checked>
     <input type="radio" name="kmcal-wk" id="kmcal-wk2" class="kmcal-r">
+    <input type="radio" name="kmcal-wk" id="kmcal-wk3" class="kmcal-r">
     <div class="kmcal-tablist">
-      <label for="kmcal-wk1"><em id="kmcal-tag1"></em><b>Week of Jan 4</b><span>Jan 4 &ndash; 8</span></label>
-      <label for="kmcal-wk2"><em id="kmcal-tag2"></em><b>Week of Jan 11</b><span>Jan 11 &ndash; 15</span></label>
+      <label for="kmcal-wk1"><em id="kmcal-tag1"></em><b>Dec 21 &ndash; 25</b><span>Christmas week</span></label>
+      <label for="kmcal-wk2"><em id="kmcal-tag2"></em><b>Dec 28 &ndash; Jan 1</b><span>New Year&rsquo;s week</span></label>
+      <label for="kmcal-wk3"><em id="kmcal-tag3"></em><b>Jan 4 &ndash; 8</b><span>Back to regular schedule</span></label>
     </div>
 <div class="kmcal-pane kmcal-p1">
+  <div class="kmcal-week">
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>MON</b><i>Dec 21</i></div>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer"><div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">6:00 &ndash; 7:00 am PT</div></a>
+      <a class="kmcal-call kmcal-pink" href="https://us06web.zoom.us/meeting/register/mxvDqUyzSSanXupCRnj-kg" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Coaching Call</div><div class="kmcal-t">8:00 &ndash; 9:00 am PT</div></a>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-purple" href="https://us02web.zoom.us/meeting/register/tZwoceqsqz4oGtfq7xZIh39Pvvj6vuog8YFx" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Video Script School</div><div class="kmcal-t">12:00 pm PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86844179805?pwd=On5nHkpOf3qHA5IB93THUnhE9T3WEq.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:30 &ndash; 1:30 pm PT</div></a>
+    </div>
+
+
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>TUE</b><i>Dec 22</i></div>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/85181544892" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Managing Your Mind with Vickee</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85717972212?pwd=MrdEQwIfxsQ98YZfUSh0AuDFYpdAQ6.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
+    </div>
+
+
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>WED</b><i>Dec 23</i></div>
+      <div class="kmcal-call kmcal-holiday kmcal-nocoach"><div class="kmcal-n">No Coaching Call</div><div class="kmcal-t">Holiday schedule</div></div>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">10:15 &ndash; 11:15 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86034246898?pwd=TnHkmXK7avImUqxLUMlOuaJYIfoKiv.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:00 &ndash; 1:00 pm PT</div></a>
+    </div>
+
+
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>THU</b><i>Dec 24</i></div>
+      <div class="kmcal-call kmcal-holiday kmcal-xmasc"><div class="kmcal-e">&#127876;</div><div class="kmcal-n">Offices Closed</div><div class="kmcal-t">Merry Christmas! No coaching calls.</div></div>
+    </div>
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>FRI</b><i>Dec 25</i></div>
+      <div class="kmcal-call kmcal-holiday kmcal-xmasc"><div class="kmcal-e">&#127876;</div><div class="kmcal-n">Offices Closed</div><div class="kmcal-t">Merry Christmas! No coaching calls.</div></div>
+    </div>
+
+  </div>
+</div>
+<div class="kmcal-pane kmcal-p2">
+  <div class="kmcal-week">
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>MON</b><i>Dec 28</i></div>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer"><div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">6:00 &ndash; 7:00 am PT</div></a>
+      <div class="kmcal-call kmcal-holiday kmcal-nocoach"><div class="kmcal-n">No Coaching Call</div><div class="kmcal-t">Holiday schedule</div></div>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-purple" href="https://us02web.zoom.us/meeting/register/tZwoceqsqz4oGtfq7xZIh39Pvvj6vuog8YFx" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Video Script School</div><div class="kmcal-t">12:00 pm PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86844179805?pwd=On5nHkpOf3qHA5IB93THUnhE9T3WEq.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:30 &ndash; 1:30 pm PT</div></a>
+    </div>
+
+
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>TUE</b><i>Dec 29</i></div>
+      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/85181544892" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Managing Your Mind with Vickee</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85717972212?pwd=MrdEQwIfxsQ98YZfUSh0AuDFYpdAQ6.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
+    </div>
+
+
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>WED</b><i>Dec 30</i></div>
+      <div class="kmcal-call kmcal-holiday kmcal-nocoach"><div class="kmcal-n">No Coaching Call</div><div class="kmcal-t">Holiday schedule</div></div>
+      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">10:15 &ndash; 11:15 am PT</div></a>
+      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86034246898?pwd=TnHkmXK7avImUqxLUMlOuaJYIfoKiv.1" target="_blank" rel="noopener noreferrer">
+        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:00 &ndash; 1:00 pm PT</div></a>
+    </div>
+
+
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>THU</b><i>Dec 31</i></div>
+      <div class="kmcal-call kmcal-holiday kmcal-nyc"><div class="kmcal-e">&#127881;</div><div class="kmcal-n">Offices Closed</div><div class="kmcal-t">Happy New Year! No coaching calls.</div></div>
+    </div>
+
+    <div class="kmcal-day">
+      <div class="kmcal-dayhd"><b>FRI</b><i>Jan 1</i></div>
+      <div class="kmcal-call kmcal-holiday kmcal-nyc"><div class="kmcal-e">&#127881;</div><div class="kmcal-n">Offices Closed</div><div class="kmcal-t">Happy New Year! No coaching calls.</div></div>
+    </div>
+
+  </div>
+</div>
+<div class="kmcal-pane kmcal-p3">
   <div class="kmcal-week">
 
     <div class="kmcal-day">
@@ -241,6 +353,8 @@ a.kmcal-call:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge
         <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:30 &ndash; 1:30 pm PT</div></a>
     </div>
 
+
+
     <div class="kmcal-day">
       <div class="kmcal-dayhd"><b>TUE</b><i>Jan 5</i></div>
       <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
@@ -251,6 +365,8 @@ a.kmcal-call:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge
         <div class="kmcal-n">Office Hours</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
     </div>
 
+
+
     <div class="kmcal-day">
       <div class="kmcal-dayhd"><b>WED</b><i>Jan 6</i></div>
       <a class="kmcal-call kmcal-pink" href="https://us06web.zoom.us/meeting/register/BWPaEGBqRIiTfA58KcTVxg" target="_blank" rel="noopener noreferrer">
@@ -260,6 +376,8 @@ a.kmcal-call:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge
       <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86034246898?pwd=TnHkmXK7avImUqxLUMlOuaJYIfoKiv.1" target="_blank" rel="noopener noreferrer">
         <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:00 &ndash; 1:00 pm PT</div></a>
     </div>
+
+
 
     <div class="kmcal-day">
       <div class="kmcal-dayhd"><b>THU</b><i>Jan 7</i></div>
@@ -274,6 +392,8 @@ a.kmcal-call:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge
         <div class="kmcal-n">Office Hours</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
     </div>
 
+
+
     <div class="kmcal-day">
       <div class="kmcal-dayhd"><b>FRI</b><i>Jan 8</i></div>
       <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer">
@@ -284,70 +404,8 @@ a.kmcal-call:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge
         <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">1:00 &ndash; 2:00 pm PT</div></a>
     </div>
 
-  </div>
-
-</div>
-<div class="kmcal-pane kmcal-p2">
-  <div class="kmcal-week">
-
-    <div class="kmcal-day">
-      <div class="kmcal-dayhd"><b>MON</b><i>Jan 11</i></div>
-      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer"><div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">6:00 &ndash; 7:00 am PT</div></a>
-      <a class="kmcal-call kmcal-pink" href="https://us06web.zoom.us/meeting/register/mxvDqUyzSSanXupCRnj-kg" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Coaching Call</div><div class="kmcal-t">8:00 &ndash; 9:00 am PT</div></a>
-      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
-      <a class="kmcal-call kmcal-purple" href="https://us02web.zoom.us/meeting/register/tZwoceqsqz4oGtfq7xZIh39Pvvj6vuog8YFx" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Video Script School</div><div class="kmcal-t">12:00 pm PT</div></a>
-      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86844179805?pwd=On5nHkpOf3qHA5IB93THUnhE9T3WEq.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:30 &ndash; 1:30 pm PT</div></a>
-    </div>
-
-    <div class="kmcal-day">
-      <div class="kmcal-dayhd"><b>TUE</b><i>Jan 12</i></div>
-      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
-      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/85181544892" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Managing Your Mind with Vickee</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
-      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85717972212?pwd=MrdEQwIfxsQ98YZfUSh0AuDFYpdAQ6.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
-    </div>
-
-    <div class="kmcal-day">
-      <div class="kmcal-dayhd"><b>WED</b><i>Jan 13</i></div>
-      <a class="kmcal-call kmcal-pink" href="https://us06web.zoom.us/meeting/register/BWPaEGBqRIiTfA58KcTVxg" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Mastery Coaching Call</div><div class="kmcal-t">8:00 &ndash; 9:15 am PT</div></a>
-      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">10:15 &ndash; 11:15 am PT</div></a>
-      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/86034246898?pwd=TnHkmXK7avImUqxLUMlOuaJYIfoKiv.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">12:00 &ndash; 1:00 pm PT</div></a>
-    </div>
-
-    <div class="kmcal-day">
-      <div class="kmcal-dayhd"><b>THU</b><i>Jan 14</i></div>
-      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85781260004?pwd=ctyeaN7Na598vBeTKIHWwOcFqojOXx.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">6:00 &ndash; 7:00 am PT</div></a>
-      <div class="kmcal-call kmcal-blue">
-        <div class="kmcal-n">Group Accountability</div><div class="kmcal-t">8:00 &ndash; 9:00 am PT</div>
-        <div class="kmcal-t" style="margin-top:8px;">Reach out to your advisor through Voxer to get a link:<br>Dina: Dina KMC<br>Jennifer: jnew1972</div></div>
-      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
-      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/85717972212?pwd=MrdEQwIfxsQ98YZfUSh0AuDFYpdAQ6.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">10:00 &ndash; 11:00 am PT</div></a>
-    </div>
-
-    <div class="kmcal-day">
-      <div class="kmcal-dayhd"><b>FRI</b><i>Jan 15</i></div>
-      <a class="kmcal-call kmcal-blue" href="https://us06web.zoom.us/j/84883700855?pwd=lCb08uvnuTdzAWG7HNtr8rBWlQM7ka.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Power Hour with Vickee</div><div class="kmcal-t">9:00 &ndash; 10:00 am PT</div></a>
-      <a class="kmcal-call kmcal-orange" href="https://us06web.zoom.us/j/88321885201?pwd=ixDeR9u36l8E3T7GHUJTFgbbHlG77v.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Office Hours</div><div class="kmcal-t">9:30 &ndash; 11:00 am PT</div></a>
-      <a class="kmcal-call kmcal-navy" href="https://us06web.zoom.us/j/88119010649?pwd=err0fWRwlzTzTgFWBKDs2mZGwgMgEw.1" target="_blank" rel="noopener noreferrer">
-        <div class="kmcal-n">Mashore Method Office Hours</div><div class="kmcal-t">1:00 &ndash; 2:00 pm PT</div></a>
-    </div>
 
   </div>
-
 </div>
   </div>
 
@@ -370,19 +428,17 @@ document.addEventListener('keydown', function(e){
   if (e.key === 'Escape') { kmcalCloseSkinModal(); }
 });
 
-// Weekly tabs: open the week we are in (before Jan 4 opens the first week) and tag This Week / Next Week.
+// Weekly tabs: open the week we are in (before the first week opens it; after the last opens the last) and tag This Week / Next Week.
 (function(){
-  var weeks=[{r:'kmcal-wk1',tag:'kmcal-tag1',start:new Date(2027,0,4)},{r:'kmcal-wk2',tag:'kmcal-tag2',start:new Date(2027,0,11)}];
-  var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate()), DAY=864e5, cur=0, found=false;
-  weeks.forEach(function(w,i){ var diff=Math.floor((today-w.start)/DAY);
-    if(diff>=0&&diff<7){cur=i;found=true;}
-    else if(!found&&diff>=7){cur=Math.min(i+1,weeks.length-1);} });
-  weeks.forEach(function(w,i){ var t=document.getElementById(w.tag); if(!t)return;
-    var inWeek=Math.floor((today-w.start)/DAY); 
-    if(inWeek>=0&&inWeek<7) t.textContent='This Week';
-    else if(inWeek>=-7&&inWeek<0&&today>=new Date(2027,0,4)) t.textContent='Next Week';
-    else if(inWeek<-7||inWeek<0) t.textContent='Coming Up'; });
-  document.getElementById(weeks[cur].r).checked=true;
+  var starts=[new Date(2026,11,21),new Date(2026,11,28),new Date(2027,0,4)];
+  var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate()), DAY=864e5, cur=-1, i;
+  for(i=0;i<starts.length;i++){ var d=Math.round((today-starts[i])/DAY); if(d>=0&&d<7){cur=i;} }
+  if(cur<0){ cur=(today<starts[0])?0:starts.length-1; }
+  for(i=0;i<starts.length;i++){ var t=document.getElementById('kmcal-tag'+(i+1)); if(!t)continue;
+    if(i===cur&&today>=starts[0]&&Math.round((today-starts[i])/DAY)<7) t.textContent='This Week';
+    else if(i===cur+1&&Math.round((today-starts[cur])/DAY)<7&&Math.round((today-starts[cur])/DAY)>=0) t.textContent='Next Week';
+    else if(i>cur) t.textContent='Coming Up'; }
+  document.getElementById('kmcal-wk'+(cur+1)).checked=true;
 })();
 </script>
 </body>
