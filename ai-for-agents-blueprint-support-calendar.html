@@ -174,7 +174,8 @@ html,body{background:linear-gradient(160deg,#E9EEFF 0%,#F5ECFA 55%,#FFEFF7 100%)
       <div class="cwk-dayhd">MON</div>
       <a class="cwk-call cwk-pink" href="https://us06web.zoom.us/meeting/register/mxvDqUyzSSanXupCRnj-kg" target="_blank" rel="noopener noreferrer"><div class="cwk-n">Coaching Call</div><div class="cwk-t">8:00 &ndash; 9:00 am PT</div></a>
       <a class="cwk-call cwk-navy" href="https://us06web.zoom.us/j/89184496885?pwd=OCBLIJQ2UimxIHB8glXrmxDxWQab8w.1" target="_blank" rel="noopener noreferrer"><div class="cwk-n">Mashore Method Office Hours</div><div class="cwk-t">9:00am &ndash; 10:00am PT</div></a>
-      <a class="cwk-call cwk-purple" href="https://us02web.zoom.us/meeting/register/tZwoceqsqz4oGtfq7xZIh39Pvvj6vuog8YFx" target="_blank" rel="noopener noreferrer"><div class="cwk-n">Video Script School</div><div class="cwk-t">12:00 pm PT</div></a>
+      <!-- TEMPORARY: Video Script School is hidden Dec 28, 2026 - Jan 3, 2027 by the script at the bottom; it returns on its own Jan 4. -->
+      <a id="cwk-vss" class="cwk-call cwk-purple" href="https://us02web.zoom.us/meeting/register/tZwoceqsqz4oGtfq7xZIh39Pvvj6vuog8YFx" target="_blank" rel="noopener noreferrer"><div class="cwk-n">Video Script School</div><div class="cwk-t">12:00 pm PT</div></a>
     </div>
 
     <div class="cwk-day">
@@ -219,6 +220,8 @@ function cwkCloseSkinModal(){
 document.addEventListener('keydown', function(e){
   if (e.key === 'Escape') { cwkCloseSkinModal(); }
 });
+// TEMPORARY: hide Video Script School for the week of Dec 28, 2026 (back automatically on Jan 4, 2027).
+(function(){var n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate()),a=new Date(2026,11,28),b=new Date(2027,0,4),e=document.getElementById('cwk-vss');if(e&&t>=a&&t<b){e.style.display='none';}})();
 </script>
 </body>
 </html>
